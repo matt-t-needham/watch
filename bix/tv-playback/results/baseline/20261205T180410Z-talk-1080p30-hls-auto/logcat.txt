@@ -1,0 +1,113 @@
+12-05 10:04:01.631  3358  3463 D SurfaceFlinger: Connected to Power Manager
+12-05 10:04:03.347   652   751 E libnvcpl_vendor: NvCplGetAppProfileSettingInt failed to get INvCplHalService
+12-05 10:04:03.350   652   751 E libnvcpl_vendor: NvCplGetAppProfileSettingInt failed to get INvCplHalService
+12-05 10:04:03.362  3358  3755 D SurfaceFlinger: Connected to Power Manager
+12-05 10:04:03.460  3358  3463 D SurfaceFlinger: Connected to Power Manager
+12-05 10:04:03.687  3358  3476 W SurfaceFlinger: Attempting to set client state on removed layer: Surface(name=e7d6809 InputMethod)/@0x18b7bc5 - animation-leash#0
+12-05 10:04:03.687  3358  3476 W SurfaceFlinger: Attempting to destroy on removed layer: Surface(name=e7d6809 InputMethod)/@0x18b7bc5 - animation-leash#0
+12-05 10:04:03.866   652   729 I KeyStore: computer.bix.materialious called getKeyCharacteristics
+12-05 10:04:03.869  3221  3221 I android.hardware.keymaster@3.0-service.tegra: Sending cmd 30: request size 194
+12-05 10:04:03.870  3221  3221 I android.hardware.keymaster@3.0-service.tegra: cmd 30 returned 125 bytes
+12-05 10:04:03.871   652   729 I KeyStore: computer.bix.materialious called begin
+12-05 10:04:03.873  3221  3221 I android.hardware.keymaster@3.0-service.tegra: Sending cmd 30: request size 194
+12-05 10:04:03.874  3221  3221 I android.hardware.keymaster@3.0-service.tegra: cmd 30 returned 125 bytes
+12-05 10:04:03.874  3221  3221 I android.hardware.keymaster@3.0-service.tegra: Sending cmd 16: request size 16
+12-05 10:04:03.875  3221  3221 I android.hardware.keymaster@3.0-service.tegra: cmd 16 returned 4 bytes
+12-05 10:04:03.877  3221  3221 I android.hardware.keymaster@3.0-service.tegra: Sending cmd 2: request size 311
+12-05 10:04:03.877  3221  3221 I android.hardware.keymaster@3.0-service.tegra: cmd 2 returned 48 bytes
+12-05 10:04:03.878  3221  3221 I android.hardware.keymaster@3.0-service.tegra: Sending cmd 4: request size 111
+12-05 10:04:03.878  3221  3221 I android.hardware.keymaster@3.0-service.tegra: cmd 4 returned 30 bytes
+12-05 10:04:03.879   652   729 I KeyStore: computer.bix.materialious called finish
+12-05 10:04:03.880  3221  3221 I android.hardware.keymaster@3.0-service.tegra: Sending cmd 6: request size 109
+12-05 10:04:03.880  3221  3221 I android.hardware.keymaster@3.0-service.tegra: cmd 6 returned 36 bytes
+12-05 10:04:03.886   652   729 I KeyStore: computer.bix.materialious called abort
+12-05 10:04:03.995  6497  6497 W sh      : type=1400 audit(0.0:206977): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:03.995  6497  6497 W sh      : type=1400 audit(0.0:206978): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:06.003  6509  6509 W sh      : type=1400 audit(0.0:206979): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:07.999  6520  6520 W sh      : type=1400 audit(0.0:206981): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:09.999  6531  6531 W sh      : type=1400 audit(0.0:206983): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:12.003  6547  6547 W sh      : type=1400 audit(0.0:206985): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:13.288   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 10:04:13.999  6564  6564 W sh      : type=1400 audit(0.0:206987): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:14.401   652   715 D         : PlayerBase::PlayerBase()
+12-05 10:04:14.402   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 10:04:14.402   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 10:04:15.572  3647  4128 I MediaFocusControl: requestAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086 callingPack=computer.bix.materialious req=1 flags=0x0 sdk=36
+12-05 10:04:16.091  6587  6587 W sh      : type=1400 audit(0.0:206989): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:16.095  6587  6587 W sh      : type=1400 audit(0.0:206990): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:18.007  6612  6612 W sh      : type=1400 audit(0.0:206991): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:20.003  6647  6647 W sh      : type=1400 audit(0.0:206993): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:22.003  6682  6682 W sh      : type=1400 audit(0.0:206995): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:23.999  6702  6702 W sh      : type=1400 audit(0.0:206997): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:26.007  6719  6719 W sh      : type=1400 audit(0.0:206999): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:28.003  6736  6736 W sh      : type=1400 audit(0.0:207001): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:28.007  6736  6736 W sh      : type=1400 audit(0.0:207002): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:30.011  6753  6753 W sh      : type=1400 audit(0.0:207003): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:32.015  6770  6770 W sh      : type=1400 audit(0.0:207005): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:34.011  6800  6800 W sh      : type=1400 audit(0.0:207007): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:36.011  6818  6818 W sh      : type=1400 audit(0.0:207009): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:38.019  6835  6835 W sh      : type=1400 audit(0.0:207011): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:40.007  6855  6855 W sh      : type=1400 audit(0.0:207013): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:40.011  6855  6855 W sh      : type=1400 audit(0.0:207014): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:42.023  6884  6884 W sh      : type=1400 audit(0.0:207015): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:44.007  6901  6901 W sh      : type=1400 audit(0.0:207017): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:46.019  6922  6922 W sh      : type=1400 audit(0.0:207019): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:48.015  6945  6945 W sh      : type=1400 audit(0.0:207021): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:50.019  6962  6962 W sh      : type=1400 audit(0.0:207023): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:52.015  6979  6979 W sh      : type=1400 audit(0.0:207025): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:54.007  6996  6996 W sh      : type=1400 audit(0.0:207027): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:56.011  7015  7015 W sh      : type=1400 audit(0.0:207029): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:04:58.015  7033  7033 W sh      : type=1400 audit(0.0:207031): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:00.023  7051  7051 W sh      : type=1400 audit(0.0:207033): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:02.023  7068  7068 W sh      : type=1400 audit(0.0:207035): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:04.007  7085  7085 W sh      : type=1400 audit(0.0:207037): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:06.023  7103  7103 W sh      : type=1400 audit(0.0:207039): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:08.027  7120  7120 W sh      : type=1400 audit(0.0:207041): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:10.011  7138  7138 W sh      : type=1400 audit(0.0:207043): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:12.007  7155  7155 W sh      : type=1400 audit(0.0:207045): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:12.011  7155  7155 W sh      : type=1400 audit(0.0:207046): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:14.007  7173  7173 W sh      : type=1400 audit(0.0:207047): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:16.007  7195  7195 W sh      : type=1400 audit(0.0:207049): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:18.003  7206  7206 W sh      : type=1400 audit(0.0:207051): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:20.003  7223  7223 W sh      : type=1400 audit(0.0:207053): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:22.007  7247  7247 W sh      : type=1400 audit(0.0:207055): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:24.007  7264  7264 W sh      : type=1400 audit(0.0:207057): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:24.271   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 10:05:24.271   652   715 D AudioTrack: stop() called with 3076422 frames delivered
+12-05 10:05:26.007  7282  7282 W sh      : type=1400 audit(0.0:207059): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:27.101   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 10:05:28.003  7302  7302 W sh      : type=1400 audit(0.0:207061): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:30.007  7320  7320 W sh      : type=1400 audit(0.0:207063): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:32.011  7338  7338 W sh      : type=1400 audit(0.0:207065): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:34.007  7356  7356 W sh      : type=1400 audit(0.0:207067): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:36.007  7373  7373 W sh      : type=1400 audit(0.0:207069): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:36.114   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 2 of 4
+12-05 10:05:36.126   652   734 E NodejsPlugin: PLAYBACK stall: picture not updating for 21s while the clock runs (t=59.6, frames=1793, seeking=false)
+12-05 10:05:38.059  7397  7397 W sh      : type=1400 audit(0.0:207071): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:38.184  3647  4128 I MediaFocusControl: abandonAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086
+12-05 10:05:38.353   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 10:05:38.845   652   715 D         : PlayerBase::PlayerBase()
+12-05 10:05:38.845   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 10:05:38.849   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 10:05:39.620  3647  3675 I MediaFocusControl: requestAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086 callingPack=computer.bix.materialious req=1 flags=0x0 sdk=36
+12-05 10:05:40.143  7428  7428 W sh      : type=1400 audit(0.0:207073): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:42.127  7456  7456 W sh      : type=1400 audit(0.0:207075): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:42.135  7456  7456 W sh      : type=1400 audit(0.0:207076): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:44.031  7473  7473 W sh      : type=1400 audit(0.0:207077): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:46.031  7490  7490 W sh      : type=1400 audit(0.0:207079): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:48.015  7507  7507 W sh      : type=1400 audit(0.0:207081): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:50.015  7526  7526 W sh      : type=1400 audit(0.0:207083): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:52.019  7543  7543 W sh      : type=1400 audit(0.0:207085): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:52.023  7543  7543 W sh      : type=1400 audit(0.0:207086): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:54.015  7560  7560 W sh      : type=1400 audit(0.0:207087): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:56.015  7578  7578 W sh      : type=1400 audit(0.0:207089): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:05:58.019  7595  7595 W sh      : type=1400 audit(0.0:207091): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:06:00.023  7612  7612 W sh      : type=1400 audit(0.0:207093): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:06:02.015  7630  7630 W sh      : type=1400 audit(0.0:207095): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:06:04.015  7648  7648 W sh      : type=1400 audit(0.0:207097): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:06:06.019  7665  7665 W sh      : type=1400 audit(0.0:207099): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:06:08.015  7682  7682 W sh      : type=1400 audit(0.0:207101): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:06:10.015  7699  7699 W sh      : type=1400 audit(0.0:207103): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:06:10.019  7699  7699 W sh      : type=1400 audit(0.0:207104): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:06:12.019  7716  7716 W sh      : type=1400 audit(0.0:207105): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 10:06:14.019  7733  7733 W sh      : type=1400 audit(0.0:207107): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0

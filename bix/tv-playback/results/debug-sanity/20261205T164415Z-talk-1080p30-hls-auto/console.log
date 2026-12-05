@@ -1,0 +1,83 @@
+2026-12-05T16:44:23.766+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:23.844+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:23.844+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:23.844+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:23.844+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:23.910+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:23.935+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:23.963+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:23.963+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:24.043+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:24.055+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:24.067+00:00 error Failed to load resource: the server responded with a status of 400 (Bad Request)
+2026-12-05T16:44:24.088+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:24.098+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:24.148+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:24.148+00:00 error Failed to load resource: the server responded with a status of 400 (Bad Request)
+2026-12-05T16:44:24.190+00:00 error Failed to load resource: the server responded with a status of 400 (Bad Request)
+2026-12-05T16:44:24.199+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:24.204+00:00 error Failed to load resource: the server responded with a status of 404 (Not Found)
+2026-12-05T16:44:29.318+00:00 warning [YOUTUBEJS][Parser]: Q: CommentFilterContextView not found!
+This is a bug, want to help us fix it? Follow the instructions at https://github.com/LuanRT/YouTube.js/blob/main/docs/updating-the-parser.md or report it at https://github.com/LuanRT/YouTube.js/issues!
+Introspected and JIT generated this class in the meantime:
+class CommentFilterContextView extends YTNode {
+  static type = 'CommentFilterContextView';
+
+  text: {
+    content: string
+  };
+
+  constructor(data: RawNode) {
+    super();
+    this.text = {
+      content: data.text.content
+    };
+  }
+}
+
+    at hx (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:17:16970)
+    at Nb (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:13:247311)
+    at Pb (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:13:248054)
+    at X (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:17:23932)
+    at Ex (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:17:24610)
+    at new Yb (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:17:6497)
+    at https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:17:26008
+    at Array.map (<anonymous>)
+    at Px (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:17:25839)
+    at Tx (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:17:18369)
+2026-12-05T16:44:30.467+00:00 warning No available adapters.
+2026-12-05T16:44:30.997+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T16:44:31.000+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T16:44:31.000+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction
+2026-12-05T16:44:31.174+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T16:44:32.252+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T16:44:32.255+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T16:44:37.670+00:00 warning No available adapters.
+2026-12-05T16:44:45.244+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T16:44:45.244+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T16:44:47.219+00:00 warning No available adapters.
+2026-12-05T16:44:47.499+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T16:44:47.499+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T16:44:47.500+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction
+2026-12-05T16:44:47.564+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T16:45:00.618+00:00 warning [Player] Playback stalled, recovery attempt 3
+2026-12-05T16:45:00.619+00:00 error [playback] stall recovery attempt 3 of 4
+2026-12-05T16:45:00.619+00:00 error [playback] stall: lowering the picture to 720p and reloading at the same point
+2026-12-05T16:45:02.634+00:00 warning No available adapters.
+2026-12-05T16:45:02.888+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T16:45:02.897+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T16:45:02.897+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction
+2026-12-05T16:45:02.943+00:00 debug [SABR] Stream protection status: 1
+2026-12-05T16:46:32.843+00:00 error [playback] playback paused without a viewer action; checking for a stall

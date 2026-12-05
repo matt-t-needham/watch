@@ -1,0 +1,83 @@
+12-05 09:30:59.615  3358  3476 D SurfaceFlinger: Connected to Power Manager
+12-05 09:31:01.028   652   751 E libnvcpl_vendor: NvCplGetAppProfileSettingInt failed to get INvCplHalService
+12-05 09:31:01.028   652   751 E libnvcpl_vendor: NvCplGetAppProfileSettingInt failed to get INvCplHalService
+12-05 09:31:01.051  3358  3463 D SurfaceFlinger: Connected to Power Manager
+12-05 09:31:01.142  3358  3463 D SurfaceFlinger: Connected to Power Manager
+12-05 09:31:01.492   652   729 I KeyStore: computer.bix.materialious called getKeyCharacteristics
+12-05 09:31:01.493  3221  3221 I android.hardware.keymaster@3.0-service.tegra: Sending cmd 30: request size 194
+12-05 09:31:01.494  3221  3221 I android.hardware.keymaster@3.0-service.tegra: cmd 30 returned 125 bytes
+12-05 09:31:01.495   652   729 I KeyStore: computer.bix.materialious called begin
+12-05 09:31:01.497  3221  3221 I android.hardware.keymaster@3.0-service.tegra: Sending cmd 30: request size 194
+12-05 09:31:01.499  3221  3221 I android.hardware.keymaster@3.0-service.tegra: cmd 30 returned 125 bytes
+12-05 09:31:01.499  3221  3221 I android.hardware.keymaster@3.0-service.tegra: Sending cmd 16: request size 16
+12-05 09:31:01.500  3221  3221 I android.hardware.keymaster@3.0-service.tegra: cmd 16 returned 4 bytes
+12-05 09:31:01.500  3221  3221 I android.hardware.keymaster@3.0-service.tegra: Sending cmd 2: request size 311
+12-05 09:31:01.500  3221  3221 I android.hardware.keymaster@3.0-service.tegra: cmd 2 returned 48 bytes
+12-05 09:31:01.501  3221  3221 I android.hardware.keymaster@3.0-service.tegra: Sending cmd 4: request size 111
+12-05 09:31:01.502  3221  3221 I android.hardware.keymaster@3.0-service.tegra: cmd 4 returned 30 bytes
+12-05 09:31:01.502   652   729 I KeyStore: computer.bix.materialious called finish
+12-05 09:31:01.505  3221  3221 I android.hardware.keymaster@3.0-service.tegra: Sending cmd 6: request size 109
+12-05 09:31:01.505  3221  3221 I android.hardware.keymaster@3.0-service.tegra: cmd 6 returned 36 bytes
+12-05 09:31:01.510   652   729 I KeyStore: computer.bix.materialious called abort
+12-05 09:31:01.627 19659 19659 W sh      : type=1400 audit(0.0:205053): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:03.627 19671 19671 W sh      : type=1400 audit(0.0:205055): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:05.631 19682 19682 W sh      : type=1400 audit(0.0:205057): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:07.631 19693 19693 W sh      : type=1400 audit(0.0:205059): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:09.715 19710 19710 W sh      : type=1400 audit(0.0:205061): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:09.719 19710 19710 W sh      : type=1400 audit(0.0:205062): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:10.620   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:31:10.981   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:31:10.981   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:31:10.982   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:31:11.631 19730 19730 W sh      : type=1400 audit(0.0:205063): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:11.859   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 09:31:13.635 19741 19741 W sh      : type=1400 audit(0.0:205065): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:13.863   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 2 of 4
+12-05 09:31:15.671 19755 19755 W sh      : type=1400 audit(0.0:205067): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:15.679 19755 19755 W sh      : type=1400 audit(0.0:205068): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:16.244   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:31:16.244   652   715 D AudioTrack: stop() called with 230032 frames delivered
+12-05 09:31:16.320   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:31:17.635 19774 19774 W sh      : type=1400 audit(0.0:205069): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:19.631 19785 19785 W sh      : type=1400 audit(0.0:205071): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:21.635 19801 19801 W sh      : type=1400 audit(0.0:205073): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:23.635 19812 19812 W sh      : type=1400 audit(0.0:205075): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:25.635 19823 19823 W sh      : type=1400 audit(0.0:205077): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:26.634   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:31:26.634   652   715 D AudioTrack: stop() called with 437478 frames delivered
+12-05 09:31:27.639 19834 19834 W sh      : type=1400 audit(0.0:205079): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:29.635 19845 19845 W sh      : type=1400 audit(0.0:205081): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:31.639 19856 19856 W sh      : type=1400 audit(0.0:205083): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:33.639 19867 19867 W sh      : type=1400 audit(0.0:205085): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:35.525   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 3 of 4
+12-05 09:31:35.536   652   734 E NodejsPlugin: PLAYBACK stall: lowering the picture to 720p and reloading at the same point
+12-05 09:31:35.631 19879 19879 W sh      : type=1400 audit(0.0:205087): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:37.639 19894 19894 W sh      : type=1400 audit(0.0:205089): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:37.820   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:31:38.013   652   734 E NodejsPlugin: Proxy request error: socket hang up
+12-05 09:31:38.067   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:31:38.068   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:31:38.068   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:31:39.635 19913 19913 W sh      : type=1400 audit(0.0:205091): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:41.635 19924 19924 W sh      : type=1400 audit(0.0:205093): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:43.639 19935 19935 W sh      : type=1400 audit(0.0:205095): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:45.639 19946 19946 W sh      : type=1400 audit(0.0:205097): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:47.639 19957 19957 W sh      : type=1400 audit(0.0:205099): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:48.041   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:31:48.041   652   715 D AudioTrack: stop() called with 437478 frames delivered
+12-05 09:31:49.639 19968 19968 W sh      : type=1400 audit(0.0:205101): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:51.639 19979 19979 W sh      : type=1400 audit(0.0:205103): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:53.635 19991 19991 W sh      : type=1400 audit(0.0:205105): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:53.639 19991 19991 W sh      : type=1400 audit(0.0:205106): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:55.635 20002 20002 W sh      : type=1400 audit(0.0:205107): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:56.958   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 4 of 4
+12-05 09:31:56.964   652   734 E NodejsPlugin: PLAYBACK stall playback failed: Likely cause: the video server stopped answering the stream. Try Retry, or start the video again from the grid. A lower quality in the player settings can also help.
+12-05 09:31:57.643 20013 20013 W sh      : type=1400 audit(0.0:205109): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:57.647 20013 20013 W sh      : type=1400 audit(0.0:205110): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:31:59.639 20024 20024 W sh      : type=1400 audit(0.0:205111): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:32:01.639 20035 20035 W sh      : type=1400 audit(0.0:205113): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:32:03.643 20048 20048 W sh      : type=1400 audit(0.0:205115): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:32:05.639 20060 20060 W sh      : type=1400 audit(0.0:205117): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:32:07.639 20071 20071 W sh      : type=1400 audit(0.0:205119): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:32:09.643 20087 20087 W sh      : type=1400 audit(0.0:205121): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:32:11.643 20098 20098 W sh      : type=1400 audit(0.0:205123): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0

@@ -1,0 +1,271 @@
+12-05 09:23:09.758  3358  3463 D SurfaceFlinger: Connected to Power Manager
+12-05 09:23:11.201   652   751 E libnvcpl_vendor: NvCplGetAppProfileSettingInt failed to get INvCplHalService
+12-05 09:23:11.202   652   751 E libnvcpl_vendor: NvCplGetAppProfileSettingInt failed to get INvCplHalService
+12-05 09:23:11.213  3358  4881 D SurfaceFlinger: Connected to Power Manager
+12-05 09:23:11.306  3358  3463 D SurfaceFlinger: Connected to Power Manager
+12-05 09:23:11.775 15618 15618 W sh      : type=1400 audit(0.0:204599): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:13.779 15629 15629 W sh      : type=1400 audit(0.0:204601): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:15.779 15640 15640 W sh      : type=1400 audit(0.0:204603): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:17.779 15651 15651 W sh      : type=1400 audit(0.0:204605): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:19.795 15668 15668 W sh      : type=1400 audit(0.0:204607): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:20.792   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:23:21.171   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:23:21.171   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:23:21.171   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:23:21.899 15692 15692 W sh      : type=1400 audit(0.0:204609): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:22.029   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 09:23:22.279  3647  8141 I MediaFocusControl: requestAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086 callingPack=computer.bix.materialious req=1 flags=0x0 sdk=36
+12-05 09:23:23.791 15706 15706 W sh      : type=1400 audit(0.0:204611): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:25.795 15723 15723 W sh      : type=1400 audit(0.0:204613): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:27.775 15740 15740 W sh      : type=1400 audit(0.0:204615): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:29.783 15757 15757 W sh      : type=1400 audit(0.0:204617): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:31.779 15774 15774 W sh      : type=1400 audit(0.0:204619): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:33.779 15791 15791 W sh      : type=1400 audit(0.0:204621): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:35.783 15808 15808 W sh      : type=1400 audit(0.0:204623): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:37.779 15825 15825 W sh      : type=1400 audit(0.0:204625): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:39.775 15846 15846 W sh      : type=1400 audit(0.0:204627): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:41.779 15857 15857 W sh      : type=1400 audit(0.0:204629): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:43.779 15881 15881 W sh      : type=1400 audit(0.0:204631): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:45.779 15898 15898 W sh      : type=1400 audit(0.0:204633): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:45.783 15898 15898 W sh      : type=1400 audit(0.0:204634): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:47.783 15915 15915 W sh      : type=1400 audit(0.0:204635): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:48.339   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:23:48.339   652   715 D AudioTrack: stop() called with 1188024 frames delivered
+12-05 09:23:49.779 15932 15932 W sh      : type=1400 audit(0.0:204637): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:51.031   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 09:23:51.803 15952 15952 W sh      : type=1400 audit(0.0:204639): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:51.815 15952 15952 W sh      : type=1400 audit(0.0:204640): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:53.779 15971 15971 W sh      : type=1400 audit(0.0:204641): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:55.783 15988 15988 W sh      : type=1400 audit(0.0:204643): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:57.783 16005 16005 W sh      : type=1400 audit(0.0:204645): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:23:59.783 16022 16022 W sh      : type=1400 audit(0.0:204647): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:00.042   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 2 of 4
+12-05 09:24:00.053   652   734 E NodejsPlugin: PLAYBACK stall: picture not updating for 21s while the clock runs (t=65.0, frames=428, seeking=false)
+12-05 09:24:01.787 16043 16043 W sh      : type=1400 audit(0.0:204649): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:01.791 16043 16043 W sh      : type=1400 audit(0.0:204650): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:02.007  3647  8141 I MediaFocusControl: abandonAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086
+12-05 09:24:02.089   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:24:02.305   652   734 E NodejsPlugin: Proxy request error: socket hang up
+12-05 09:24:02.307   652   734 E NodejsPlugin: Proxy request error: socket hang up
+12-05 09:24:02.349   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:24:02.349   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:24:02.350   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:24:03.502  3647  3969 I MediaFocusControl: requestAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086 callingPack=computer.bix.materialious req=1 flags=0x0 sdk=36
+12-05 09:24:03.803 16079 16079 W sh      : type=1400 audit(0.0:204651): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:03.807 16079 16079 W sh      : type=1400 audit(0.0:204652): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:05.807 16090 16090 W sh      : type=1400 audit(0.0:204653): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:07.799 16102 16102 W sh      : type=1400 audit(0.0:204655): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:09.783 16123 16123 W sh      : type=1400 audit(0.0:204657): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:11.783 16134 16134 W sh      : type=1400 audit(0.0:204659): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:13.791 16155 16155 W sh      : type=1400 audit(0.0:204661): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:15.803 16166 16166 W sh      : type=1400 audit(0.0:204663): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:17.803 16187 16187 W sh      : type=1400 audit(0.0:204665): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:19.783 16198 16198 W sh      : type=1400 audit(0.0:204667): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:21.779 16219 16219 W sh      : type=1400 audit(0.0:204669): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:21.783 16219 16219 W sh      : type=1400 audit(0.0:204670): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:23.783 16267 16267 W sh      : type=1400 audit(0.0:204671): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:25.783 16284 16284 W sh      : type=1400 audit(0.0:204673): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:27.783 16301 16301 W sh      : type=1400 audit(0.0:204675): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:29.468   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:24:29.469   652   715 D AudioTrack: stop() called with 1189912 frames delivered
+12-05 09:24:29.783 16318 16318 W sh      : type=1400 audit(0.0:204677): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:31.787 16335 16335 W sh      : type=1400 audit(0.0:204679): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:32.228   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 09:24:33.783 16356 16356 W sh      : type=1400 audit(0.0:204681): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:35.787 16373 16373 W sh      : type=1400 audit(0.0:204683): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:37.787 16390 16390 W sh      : type=1400 audit(0.0:204685): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:39.783 16407 16407 W sh      : type=1400 audit(0.0:204687): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:41.234   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 2 of 4
+12-05 09:24:41.249   652   734 E NodejsPlugin: PLAYBACK stall: picture not updating for 21s while the clock runs (t=64.9, frames=426, seeking=false)
+12-05 09:24:41.783 16426 16426 W sh      : type=1400 audit(0.0:204689): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:43.239  3647  3969 I MediaFocusControl: abandonAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086
+12-05 09:24:43.309   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:24:43.514   652   734 E NodejsPlugin: Proxy request error: socket hang up
+12-05 09:24:43.557   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:24:43.558   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:24:43.558   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:24:43.987 16458 16458 W sh      : type=1400 audit(0.0:204691): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:44.690  3647  8141 I MediaFocusControl: requestAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086 callingPack=computer.bix.materialious req=1 flags=0x0 sdk=36
+12-05 09:24:45.787 16477 16477 W sh      : type=1400 audit(0.0:204693): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:47.787 16494 16494 W sh      : type=1400 audit(0.0:204695): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:49.795 16511 16511 W sh      : type=1400 audit(0.0:204697): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:49.799 16511 16511 W sh      : type=1400 audit(0.0:204698): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:51.795 16528 16528 W sh      : type=1400 audit(0.0:204699): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:53.791 16546 16546 W sh      : type=1400 audit(0.0:204701): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:55.783 16563 16563 W sh      : type=1400 audit(0.0:204703): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:57.787 16580 16580 W sh      : type=1400 audit(0.0:204705): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:24:59.787 16597 16597 W sh      : type=1400 audit(0.0:204707): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:01.787 16614 16614 W sh      : type=1400 audit(0.0:204709): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:03.783 16633 16633 W sh      : type=1400 audit(0.0:204711): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:05.787 16654 16654 W sh      : type=1400 audit(0.0:204713): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:07.787 16671 16671 W sh      : type=1400 audit(0.0:204715): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:09.787 16688 16688 W sh      : type=1400 audit(0.0:204717): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:10.679   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:25:10.679   652   715 D AudioTrack: stop() called with 1188024 frames delivered
+12-05 09:25:11.787 16705 16705 W sh      : type=1400 audit(0.0:204719): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:13.429   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 09:25:13.795 16724 16724 W sh      : type=1400 audit(0.0:204721): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:15.787 16743 16743 W sh      : type=1400 audit(0.0:204723): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:17.787 16760 16760 W sh      : type=1400 audit(0.0:204725): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:17.791 16760 16760 W sh      : type=1400 audit(0.0:204726): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:19.787 16777 16777 W sh      : type=1400 audit(0.0:204727): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:21.791 16796 16796 W sh      : type=1400 audit(0.0:204729): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:22.435   652   734 E NodejsPlugin: PLAYBACK stall: picture not updating for 21s while the clock runs (t=64.9, frames=426, seeking=false)
+12-05 09:25:22.447   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 2 of 4
+12-05 09:25:23.795 16817 16817 W sh      : type=1400 audit(0.0:204731): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:24.530  3647  3969 I MediaFocusControl: abandonAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086
+12-05 09:25:24.603   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:25:24.814   652   734 E NodejsPlugin: Proxy request error: socket hang up
+12-05 09:25:24.834   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:25:24.837   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:25:24.837   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:25:25.839 16851 16851 W sh      : type=1400 audit(0.0:204733): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:25.843 16851 16851 W sh      : type=1400 audit(0.0:204734): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:25.926  3647  8141 I MediaFocusControl: requestAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086 callingPack=computer.bix.materialious req=1 flags=0x0 sdk=36
+12-05 09:25:27.799 16868 16868 W sh      : type=1400 audit(0.0:204735): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:27.803 16868 16868 W sh      : type=1400 audit(0.0:204736): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:29.795 16885 16885 W sh      : type=1400 audit(0.0:204737): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:29.799 16885 16885 W sh      : type=1400 audit(0.0:204738): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:31.799 16902 16902 W sh      : type=1400 audit(0.0:204739): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:33.811 16919 16919 W sh      : type=1400 audit(0.0:204741): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:35.815 16936 16936 W sh      : type=1400 audit(0.0:204743): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:37.815 16953 16953 W sh      : type=1400 audit(0.0:204745): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:37.819 16953 16953 W sh      : type=1400 audit(0.0:204746): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:39.843 16970 16970 W sh      : type=1400 audit(0.0:204747): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:41.795 16987 16987 W sh      : type=1400 audit(0.0:204749): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:43.791 17008 17008 W sh      : type=1400 audit(0.0:204751): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:45.799 17019 17019 W sh      : type=1400 audit(0.0:204753): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:47.795 17044 17044 W sh      : type=1400 audit(0.0:204755): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:49.791 17061 17061 W sh      : type=1400 audit(0.0:204757): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:51.795 17078 17078 W sh      : type=1400 audit(0.0:204759): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:51.971   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:25:51.971   652   715 D AudioTrack: stop() called with 1194160 frames delivered
+12-05 09:25:53.795 17096 17096 W sh      : type=1400 audit(0.0:204761): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:54.714   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 09:25:55.791 17117 17117 W sh      : type=1400 audit(0.0:204763): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:57.795 17134 17134 W sh      : type=1400 audit(0.0:204765): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:25:59.791 17151 17151 W sh      : type=1400 audit(0.0:204767): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:01.795 17168 17168 W sh      : type=1400 audit(0.0:204769): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:03.707   652   734 E NodejsPlugin: PLAYBACK stall: picture not updating for 21s while the clock runs (t=65.0, frames=428, seeking=false)
+12-05 09:26:03.718   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 2 of 4
+12-05 09:26:03.795 17186 17186 W sh      : type=1400 audit(0.0:204771): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:05.795 17208 17208 W sh      : type=1400 audit(0.0:204773): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:05.858  3647 12241 I MediaFocusControl: abandonAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086
+12-05 09:26:05.925   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:26:06.119   652   734 E NodejsPlugin: Proxy request error: socket hang up
+12-05 09:26:06.121   652   734 E NodejsPlugin: Proxy request error: socket hang up
+12-05 09:26:06.172   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:26:06.173   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:26:06.173   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:26:07.250  3647  8141 I MediaFocusControl: requestAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086 callingPack=computer.bix.materialious req=1 flags=0x0 sdk=36
+12-05 09:26:07.795 17239 17239 W sh      : type=1400 audit(0.0:204775): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:09.799 17256 17256 W sh      : type=1400 audit(0.0:204777): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:11.799 17273 17273 W sh      : type=1400 audit(0.0:204779): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:13.799 17290 17290 W sh      : type=1400 audit(0.0:204781): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:15.807 17307 17307 W sh      : type=1400 audit(0.0:204783): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:17.815 17325 17325 W sh      : type=1400 audit(0.0:204785): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:19.811 17342 17342 W sh      : type=1400 audit(0.0:204787): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:19.815 17342 17342 W sh      : type=1400 audit(0.0:204788): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:21.815 17359 17359 W sh      : type=1400 audit(0.0:204789): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:23.795 17376 17376 W sh      : type=1400 audit(0.0:204791): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:23.799 17376 17376 W sh      : type=1400 audit(0.0:204792): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:25.795 17395 17395 W sh      : type=1400 audit(0.0:204793): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:27.795 17416 17416 W sh      : type=1400 audit(0.0:204795): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:29.799 17433 17433 W sh      : type=1400 audit(0.0:204797): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:31.799 17450 17450 W sh      : type=1400 audit(0.0:204799): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:33.309   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:26:33.309   652   715 D AudioTrack: stop() called with 1192272 frames delivered
+12-05 09:26:33.799 17467 17467 W sh      : type=1400 audit(0.0:204801): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:33.803 17467 17467 W sh      : type=1400 audit(0.0:204802): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:35.799 17484 17484 W sh      : type=1400 audit(0.0:204803): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:36.032   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 09:26:37.799 17505 17505 W sh      : type=1400 audit(0.0:204805): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:39.799 17522 17522 W sh      : type=1400 audit(0.0:204807): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:41.799 17539 17539 W sh      : type=1400 audit(0.0:204809): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:41.803 17539 17539 W sh      : type=1400 audit(0.0:204810): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:43.803 17556 17556 W sh      : type=1400 audit(0.0:204811): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:45.044   652   734 E NodejsPlugin: PLAYBACK stall: picture not updating for 21s while the clock runs (t=65.0, frames=428, seeking=false)
+12-05 09:26:45.045   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 2 of 4
+12-05 09:26:45.803 17575 17575 W sh      : type=1400 audit(0.0:204813): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:46.994  3647 12241 I MediaFocusControl: abandonAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086
+12-05 09:26:47.063   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:26:47.267   652   734 E NodejsPlugin: Proxy request error: socket hang up
+12-05 09:26:47.321   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:26:47.322   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:26:47.322   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:26:47.915 17608 17608 W sh      : type=1400 audit(0.0:204815): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:49.803 17627 17627 W sh      : type=1400 audit(0.0:204817): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:51.803 17638 17638 W sh      : type=1400 audit(0.0:204819): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:51.807 17638 17638 W sh      : type=1400 audit(0.0:204820): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:53.811 17655 17655 W sh      : type=1400 audit(0.0:204821): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:55.819 17675 17675 W sh      : type=1400 audit(0.0:204823): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:57.815 17686 17686 W sh      : type=1400 audit(0.0:204825): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:26:59.819 17708 17708 W sh      : type=1400 audit(0.0:204827): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:01.803 17729 17729 W sh      : type=1400 audit(0.0:204829): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:03.855 17740 17740 W sh      : type=1400 audit(0.0:204831): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:05.799 17761 17761 W sh      : type=1400 audit(0.0:204833): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:07.799 17772 17772 W sh      : type=1400 audit(0.0:204835): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:09.803 17820 17820 W sh      : type=1400 audit(0.0:204837): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:11.803 17837 17837 W sh      : type=1400 audit(0.0:204839): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:13.803 17854 17854 W sh      : type=1400 audit(0.0:204841): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:14.452   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:27:14.452   652   715 D AudioTrack: stop() called with 1193176 frames delivered
+12-05 09:27:15.803 17871 17871 W sh      : type=1400 audit(0.0:204843): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:17.169   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 09:27:17.803 17891 17891 W sh      : type=1400 audit(0.0:204845): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:19.803 17909 17909 W sh      : type=1400 audit(0.0:204847): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:19.807 17909 17909 W sh      : type=1400 audit(0.0:204848): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:21.807 17926 17926 W sh      : type=1400 audit(0.0:204849): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:23.803 17943 17943 W sh      : type=1400 audit(0.0:204851): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:25.807 17961 17961 W sh      : type=1400 audit(0.0:204853): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:26.167   652   734 E NodejsPlugin: PLAYBACK stall: picture not updating for 21s while the clock runs (t=64.9, frames=426, seeking=false)
+12-05 09:27:26.175   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 2 of 4
+12-05 09:27:27.803 17982 17982 W sh      : type=1400 audit(0.0:204855): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:28.177  3647  8141 I MediaFocusControl: abandonAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086
+12-05 09:27:28.243   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:27:28.639   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:27:28.640   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:27:28.640   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:27:29.664  3647  3969 I MediaFocusControl: requestAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086 callingPack=computer.bix.materialious req=1 flags=0x0 sdk=36
+12-05 09:27:29.823 18012 18012 W sh      : type=1400 audit(0.0:204857): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:31.811 18030 18030 W sh      : type=1400 audit(0.0:204859): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:33.811 18047 18047 W sh      : type=1400 audit(0.0:204861): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:35.819 18064 18064 W sh      : type=1400 audit(0.0:204863): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:37.811 18081 18081 W sh      : type=1400 audit(0.0:204865): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:37.815 18081 18081 W sh      : type=1400 audit(0.0:204866): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:39.807 18098 18098 W sh      : type=1400 audit(0.0:204867): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:39.811 18098 18098 W sh      : type=1400 audit(0.0:204868): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:41.807 18115 18115 W sh      : type=1400 audit(0.0:204869): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:41.811 18115 18115 W sh      : type=1400 audit(0.0:204870): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:43.811 18132 18132 W sh      : type=1400 audit(0.0:204871): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:45.811 18149 18149 W sh      : type=1400 audit(0.0:204873): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:47.803 18171 18171 W sh      : type=1400 audit(0.0:204875): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:49.803 18184 18184 W sh      : type=1400 audit(0.0:204877): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:51.807 18208 18208 W sh      : type=1400 audit(0.0:204879): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:53.815 18226 18226 W sh      : type=1400 audit(0.0:204881): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:55.758   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:27:55.758   652   715 D AudioTrack: stop() called with 1188942 frames delivered
+12-05 09:27:55.807 18243 18243 W sh      : type=1400 audit(0.0:204883): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:57.811 18261 18261 W sh      : type=1400 audit(0.0:204885): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:27:59.491   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 09:27:59.811 18280 18280 W sh      : type=1400 audit(0.0:204887): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:28:01.811 18299 18299 W sh      : type=1400 audit(0.0:204889): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:28:03.807 18316 18316 W sh      : type=1400 audit(0.0:204891): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:28:05.811 18333 18333 W sh      : type=1400 audit(0.0:204893): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:28:07.493   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 2 of 4
+12-05 09:28:07.509   652   734 E NodejsPlugin: PLAYBACK stall: picture not updating for 21s while the clock runs (t=65.1, frames=429, seeking=false)
+12-05 09:28:07.807 18352 18352 W sh      : type=1400 audit(0.0:204895): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:28:09.472  3647 12241 I MediaFocusControl: abandonAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086
+12-05 09:28:09.547   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:28:09.713   652   734 E NodejsPlugin: Proxy request error: socket hang up
+12-05 09:28:09.754   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:28:09.755   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:28:09.755   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:28:09.911 18382 18382 W sh      : type=1400 audit(0.0:204897): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:28:10.839  3647 12241 I MediaFocusControl: requestAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086 callingPack=computer.bix.materialious req=1 flags=0x0 sdk=36
+12-05 09:28:11.819 18401 18401 W sh      : type=1400 audit(0.0:204899): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:28:13.811 18418 18418 W sh      : type=1400 audit(0.0:204901): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:28:15.815 18435 18435 W sh      : type=1400 audit(0.0:204903): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:28:17.815 18452 18452 W sh      : type=1400 audit(0.0:204905): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:28:19.819 18469 18469 W sh      : type=1400 audit(0.0:204907): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:28:21.815 18486 18486 W sh      : type=1400 audit(0.0:204909): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0

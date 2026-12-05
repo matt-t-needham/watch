@@ -17,10 +17,24 @@ const ATTESTATION_RETRIES = 3;
 const PLAYER_RELOAD_RETRIES = 3;
 const PO_TOKEN_REFRESH_COOLDOWN_MS = 15_000;
 
+// bix: test builds only (BIX_WEBVIEW_DEBUG=1): the TV playback harness
+// (bix/tv-playback/) sets localStorage bixDebugPlaybackPath=sabr to measure the
+// SABR path on videos that have an HLS manifest. Release builds compile it to false.
+export function bixDebugForceSabr(): boolean {
+	if (import.meta.env.VITE_BIX_PLAYBACK_DEBUG !== '1') return false;
+	try {
+		return localStorage.getItem('bixDebugPlaybackPath') === 'sabr';
+	} catch (error) {
+		console.error('bix playback debug: reading the playback path failed:', error);
+		return false;
+	}
+}
+
 // bix experiment: VOD on Android uses the HLS manifest when YouTube provides one.
 export function usesHlsForVod(video: VideoPlay): boolean {
 	return (
 		Capacitor.getPlatform() === 'android' &&
+		!bixDebugForceSabr() &&
 		!video.liveNow &&
 		!video.ytjs?.video.basic_info.is_live &&
 		!!video.ytjs?.video.streaming_data?.hls_manifest_url

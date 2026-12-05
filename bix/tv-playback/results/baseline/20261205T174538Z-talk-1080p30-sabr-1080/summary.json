@@ -1,0 +1,140 @@
+{
+ "video": "talk-1080p30",
+ "video_id": "PHFYRSwQcM0",
+ "fresh": true,
+ "mode": "sabr-1080",
+ "mode_what": "SABR/DASH path, default quality fixed at 1080p",
+ "label": "baseline",
+ "build": "1.18.35-bix.202612051632-webviewdebug",
+ "started_utc": "20261205T174538Z",
+ "start_s": 1.0,
+ "cdp": true,
+ "sponsorblock_segments": {
+  "skipped_categories": [],
+  "not_skipped_categories": []
+ },
+ "error": null,
+ "playback_log": {
+  "lines": 13,
+  "stall_lines": 9,
+  "recovery_attempts": 6,
+  "jerky_lines": 0,
+  "playback_failed": 0,
+  "paused_without_viewer": 0,
+  "proxy_http_errors": 0
+ },
+ "logcat_lines_kept": 551,
+ "cpu": {
+  "device_busy_avg": 26.9,
+  "device_busy_max": 74.1,
+  "app_avg": 33.5,
+  "renderer_avg": 28.1,
+  "media.codec_avg": 0.0,
+  "mediaserver_avg": 0.0,
+  "surfaceflinger_avg": 6.7,
+  "mem_avail_min_mb": 1079,
+  "max_temp_c": 0
+ },
+ "result": "FAIL",
+ "reasons": [
+  "3 backwards step(s)",
+  "9 stall(s): 9 buffering episode(s), 0 Shaka stall detection(s)",
+  "3 freeze(s) >= 1.5s seen by the harness (longest 25.0s)",
+  "played 43.3s of media in 300.1s of wall time"
+ ],
+ "startup_s": 3.57,
+ "stalls": 9,
+ "buffering_episodes": 9,
+ "shaka_stalls_detected": 0,
+ "freezes": [
+  {
+   "at_ct": 62.0,
+   "length_s": 25.0
+  },
+  {
+   "at_ct": 62.05,
+   "length_s": 24.0
+  },
+  {
+   "at_ct": 62.06,
+   "length_s": 23.0
+  }
+ ],
+ "rebuffer_s": 0.08,
+ "max_jump_s": 61.1,
+ "jumps": [],
+ "backwards": [
+  {
+   "at_ct": 62.0,
+   "step_s": -60.95
+  },
+  {
+   "at_ct": 62.1,
+   "step_s": -61.1
+  },
+  {
+   "at_ct": 62.06,
+   "step_s": -61.06
+  }
+ ],
+ "unasked_pauses": 0,
+ "screensavers": 0,
+ "dropped_pct": 0.0,
+ "popup_seen": false,
+ "popup_texts": [],
+ "video_codecs": [
+  "vp9"
+ ],
+ "heights": [
+  1080
+ ],
+ "variants_seen": [
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 1877955,
+   "frameRate": 30,
+   "height": 1080,
+   "mimeType": "video/webm",
+   "videoCodec": "vp9",
+   "width": 1920
+  }
+ ],
+ "manifest": [
+  "dash-data (SABR)"
+ ],
+ "media_played_s": 43.3,
+ "measured_wall_s": 300.1,
+ "planned_s": 300,
+ "ended": false,
+ "sponsorblock": {
+  "segments_total": 0,
+  "reached": [],
+  "missed": [],
+  "bad_landing": [],
+  "extra_skips": [],
+  "wrong_category_skips": [],
+  "log_skips": [],
+  "log_disagrees": [],
+  "app_segment_counts": [
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   }
+  ],
+  "verdict": "n/a (no segment in the run)",
+  "ok": true
+ },
+ "skips_seen": []
+}

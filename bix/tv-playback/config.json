@@ -1,0 +1,48 @@
+{
+  "_comment": "TV playback harness config: modes and the matrix for run.py. Videos come from pools.json (build_pools.py): each run plays a video of its category that the TV has never played (results/used-ids.jsonl).",
+  "_not_modes": {
+    "proxyVideos": "no effect on the TV: the YouTube.js path sets fallbackPatch, and both proxy branches need !fallbackPatch",
+    "backend": "no Invidious instance is configured; the TV uses the YouTube backend",
+    "bixMatchFrameRate": "TV-local and off; frame-rate matching is a separate experiment",
+    "path": "HLS vs SABR/DASH is automatic in the app (HLS when YouTube offers an HLS URL); the test build forces SABR with localStorage bixDebugPlaybackPath=sabr, which is how the sabr-* modes work"
+  },
+  "modes": {
+    "hls-auto": {
+      "what": "The current default on Android TV: YouTube's HLS manifest (VOD with an HLS URL), quality Auto",
+      "path": "hls",
+      "settings": { "defaultQuality": "auto" }
+    },
+    "hls-1080": {
+      "what": "HLS, default quality fixed at 1080p",
+      "path": "hls",
+      "settings": { "defaultQuality": "1080" }
+    },
+    "sabr-auto": {
+      "what": "SABR/DASH path (YouTube.js), forced with the test build's bixDebugPlaybackPath=sabr, quality Auto",
+      "path": "sabr",
+      "settings": { "defaultQuality": "auto" }
+    },
+    "sabr-1080": {
+      "what": "SABR/DASH path, default quality fixed at 1080p",
+      "path": "sabr",
+      "settings": { "defaultQuality": "1080" }
+    }
+  },
+  "extra_modes": {
+    "hls-720": {
+      "what": "Validation: HLS at fixed 720p, expected to play cleanly",
+      "path": "hls",
+      "settings": { "defaultQuality": "720" }
+    },
+    "sabr-720": {
+      "what": "Validation: SABR at fixed 720p",
+      "path": "sabr",
+      "settings": { "defaultQuality": "720" }
+    }
+  },
+  "matrix": {
+    "videos": ["talk-1080p30", "game-1080p60", "4k-source", "film-24fps", "long-soak"],
+    "modes": ["hls-auto", "hls-1080", "sabr-auto", "sabr-1080"],
+    "seconds": 300
+  }
+}

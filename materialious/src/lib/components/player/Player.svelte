@@ -1218,7 +1218,7 @@
 		// bix: test builds only (BIX_WEBVIEW_DEBUG=1): hand the player to the TV
 		// playback harness (bix/tv-playback/). Release builds drop this branch.
 		if (import.meta.env.VITE_BIX_PLAYBACK_DEBUG === '1') {
-			import('$lib/player/bixPlaybackDebug')
+			import('#lib/player/bixPlaybackDebug')
 				.then(({ exposePlayer }) => exposePlayer(player, playerElement, data.video.videoId))
 				.catch((error) => console.error('bix playback debug hook failed:', error));
 		}

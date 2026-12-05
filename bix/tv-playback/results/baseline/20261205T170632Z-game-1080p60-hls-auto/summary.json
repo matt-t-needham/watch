@@ -1,0 +1,139 @@
+{
+ "video": "game-1080p60",
+ "video_id": "_GP6HOGtvSk",
+ "fresh": true,
+ "mode": "hls-auto",
+ "mode_what": "The current default on Android TV: YouTube's HLS manifest (VOD with an HLS URL), quality Auto",
+ "label": "baseline",
+ "build": "1.18.35-bix.202612051632-webviewdebug",
+ "started_utc": "20261205T170632Z",
+ "start_s": 115.0,
+ "cdp": true,
+ "sponsorblock_segments": {
+  "skipped_categories": [
+   {
+    "category": "intro",
+    "start": 0,
+    "end": 7.21
+   },
+   {
+    "category": "sponsor",
+    "start": 134.81,
+    "end": 225.27
+   },
+   {
+    "category": "selfpromo",
+    "start": 3443.32,
+    "end": 3474.86
+   }
+  ],
+  "not_skipped_categories": [
+   {
+    "category": "filler",
+    "start": 2018.2,
+    "end": 2049.21
+   },
+   {
+    "category": "filler",
+    "start": 2448.1,
+    "end": 2453.61
+   }
+  ]
+ },
+ "error": "no first frame within 60s of the press",
+ "playback_log": {
+  "lines": 9,
+  "stall_lines": 6,
+  "recovery_attempts": 4,
+  "jerky_lines": 0,
+  "playback_failed": 1,
+  "paused_without_viewer": 0,
+  "proxy_http_errors": 0
+ },
+ "logcat_lines_kept": 65,
+ "cpu": {
+  "device_busy_avg": 33.1,
+  "device_busy_max": 61.4,
+  "app_avg": 35.9,
+  "renderer_avg": 35.5,
+  "media.codec_avg": 0.0,
+  "mediaserver_avg": 0.0,
+  "surfaceflinger_avg": 12.6,
+  "mem_avail_min_mb": 1161,
+  "max_temp_c": 0
+ },
+ "result": "FAIL",
+ "reasons": [
+  "no first frame within 60s of the press",
+  "no first frame: playback never started",
+  "error UI shown: refresh Retry",
+  "codec not hardware-decodable on the Shield: av01"
+ ],
+ "startup_s": null,
+ "stalls": 0,
+ "buffering_episodes": 0,
+ "shaka_stalls_detected": 0,
+ "freezes": [],
+ "rebuffer_s": null,
+ "max_jump_s": 0.0,
+ "jumps": [],
+ "backwards": [],
+ "unasked_pauses": 0,
+ "screensavers": 0,
+ "dropped_pct": null,
+ "popup_seen": true,
+ "popup_texts": [
+  "refresh Retry",
+  "refresh Retry Playback failed Playback stopped: the picture stopped updating while the video kept running. Likely cause: the video server stopped answering the "
+ ],
+ "video_codecs": [
+  "av01"
+ ],
+ "heights": [
+  1080
+ ],
+ "variants_seen": [
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 4930066,
+   "frameRate": 60,
+   "height": 1080,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.09M.08",
+   "width": 1920
+  }
+ ],
+ "manifest": [
+  "dash-data (SABR)"
+ ],
+ "media_played_s": 0,
+ "measured_wall_s": 0,
+ "planned_s": 300,
+ "ended": false,
+ "sponsorblock": {
+  "segments_total": 3,
+  "reached": [],
+  "missed": [],
+  "bad_landing": [],
+  "extra_skips": [],
+  "wrong_category_skips": [],
+  "log_skips": [],
+  "log_disagrees": [],
+  "app_segment_counts": [
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   }
+  ],
+  "verdict": "n/a (no playback)"
+ },
+ "skips_seen": []
+}

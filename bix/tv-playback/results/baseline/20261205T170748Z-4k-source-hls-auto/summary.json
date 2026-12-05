@@ -1,0 +1,143 @@
+{
+ "video": "4k-source",
+ "video_id": "qsBU0bcpONA",
+ "fresh": true,
+ "mode": "hls-auto",
+ "mode_what": "The current default on Android TV: YouTube's HLS manifest (VOD with an HLS URL), quality Auto",
+ "label": "baseline",
+ "build": "1.18.35-bix.202612051632-webviewdebug",
+ "started_utc": "20261205T170748Z",
+ "start_s": 83.0,
+ "cdp": true,
+ "sponsorblock_segments": {
+  "skipped_categories": [
+   {
+    "category": "intro",
+    "start": 0,
+    "end": 6.22
+   },
+   {
+    "category": "sponsor",
+    "start": 103.41,
+    "end": 194.3
+   }
+  ],
+  "not_skipped_categories": [
+   {
+    "category": "filler",
+    "start": 6.22,
+    "end": 33.47
+   },
+   {
+    "category": "filler",
+    "start": 194.26,
+    "end": 207.11
+   }
+  ]
+ },
+ "error": null,
+ "playback_log": {
+  "lines": 7,
+  "stall_lines": 4,
+  "recovery_attempts": 3,
+  "jerky_lines": 0,
+  "playback_failed": 0,
+  "paused_without_viewer": 0,
+  "proxy_http_errors": 0
+ },
+ "logcat_lines_kept": 470,
+ "cpu": {
+  "device_busy_avg": 50.2,
+  "device_busy_max": 94.1,
+  "app_avg": 76.6,
+  "renderer_avg": 42.6,
+  "media.codec_avg": 0.0,
+  "mediaserver_avg": 0.0,
+  "surfaceflinger_avg": 13.1,
+  "mem_avail_min_mb": 987,
+  "max_temp_c": 0
+ },
+ "result": "FAIL",
+ "reasons": [
+  "startup 33.03s >= 8.0s",
+  "SponsorBlock: 1 missed"
+ ],
+ "startup_s": 33.03,
+ "stalls": 0,
+ "buffering_episodes": 0,
+ "shaka_stalls_detected": 0,
+ "freezes": [],
+ "rebuffer_s": 0.0,
+ "max_jump_s": 0.01,
+ "jumps": [],
+ "backwards": [],
+ "unasked_pauses": 0,
+ "screensavers": 0,
+ "dropped_pct": 0.039,
+ "popup_seen": false,
+ "popup_texts": [],
+ "video_codecs": [
+  "avc1"
+ ],
+ "heights": [
+  1080
+ ],
+ "variants_seen": [
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 7454433,
+   "frameRate": 60,
+   "height": 1080,
+   "mimeType": "video/mp4",
+   "videoCodec": "avc1.64002A",
+   "width": 1920
+  }
+ ],
+ "manifest": [
+  "dash-data (SABR)",
+  "none"
+ ],
+ "media_played_s": 300.1,
+ "measured_wall_s": 300.1,
+ "planned_s": 300,
+ "ended": false,
+ "sponsorblock": {
+  "segments_total": 2,
+  "reached": [
+   {
+    "category": "sponsor",
+    "start": 103.41,
+    "end": 194.3
+   }
+  ],
+  "missed": [
+   {
+    "category": "sponsor",
+    "start": 103.41,
+    "end": 194.3
+   }
+  ],
+  "bad_landing": [],
+  "extra_skips": [],
+  "wrong_category_skips": [],
+  "log_skips": [],
+  "log_disagrees": [],
+  "app_segment_counts": [
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   }
+  ],
+  "verdict": "0/1 ok FAIL",
+  "ok": false
+ },
+ "skips_seen": []
+}

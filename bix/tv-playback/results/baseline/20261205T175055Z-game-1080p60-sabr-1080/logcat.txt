@@ -1,0 +1,654 @@
+12-05 09:50:47.195  3358  3463 D SurfaceFlinger: Connected to Power Manager
+12-05 09:50:48.622   652   751 E libnvcpl_vendor: NvCplGetAppProfileSettingInt failed to get INvCplHalService
+12-05 09:50:48.623   652   751 E libnvcpl_vendor: NvCplGetAppProfileSettingInt failed to get INvCplHalService
+12-05 09:50:48.652  3358  3476 D SurfaceFlinger: Connected to Power Manager
+12-05 09:50:48.723  3358  3476 D SurfaceFlinger: Connected to Power Manager
+12-05 09:50:49.243 30862 30862 W sh      : type=1400 audit(0.0:206209): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:50:51.247 30873 30873 W sh      : type=1400 audit(0.0:206211): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:50:53.247 30884 30884 W sh      : type=1400 audit(0.0:206213): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:50:55.247 30896 30896 W sh      : type=1400 audit(0.0:206215): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:50:57.283 30913 30913 W sh      : type=1400 audit(0.0:206217): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:50:57.997   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:50:58.395   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:50:58.395   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:50:58.395   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:50:59.056   652   707 I cr_MediaCodecBridge: create MediaCodec video decoder, mime video/avc, decoder name OMX.Nvidia.h264.decode, block_model=false
+12-05 09:50:59.063   652 30933 I OMXClient: IOmx service obtained
+12-05 09:50:59.063  3490  3490 I OMXMaster: makeComponentInstance(OMX.Nvidia.h264.decode) in omx@1.0-service process
+12-05 09:50:59.075   652 30932 I MediaCodec: MediaCodec will operate in async mode
+12-05 09:50:59.076   652 30932 D SurfaceUtils: connecting to surface 0x20a5663010, reason connectToSurface
+12-05 09:50:59.076   652 30932 I MediaCodec: [OMX.Nvidia.h264.decode] setting surface generation to 667667
+12-05 09:50:59.076   652 30932 D SurfaceUtils: disconnecting from surface 0x20a5663010, reason connectToSurface(reconnect)
+12-05 09:50:59.076   652 30932 D SurfaceUtils: connecting to surface 0x20a5663010, reason connectToSurface(reconnect)
+12-05 09:50:59.076  3490  3490 D NvOsDebugPrintf: NVX_IndexParamAllocateNativeHandle : Using Native Handles
+12-05 09:50:59.077  3490 30934 D NvOsDebugPrintf: NvMMLiteOpen : Block : BlockType = 261 
+12-05 09:50:59.077  3490 30934 D NvOsDebugPrintf: NVMEDIA: NvMMLiteTVMRDecBlockOpen: 3584: NvMMLiteBlockOpen 
+12-05 09:50:59.081  3490 30934 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:50:59.081  3490 30934 D NvOsDebugPrintf: NVMEDIA: Reading vendor.tegra.display-size : status: 0 
+12-05 09:50:59.081  3490 30934 D NvOsDebugPrintf: NVMEDIA: DisplayWidth = 3840, DisplayHeight = 2160 
+12-05 09:50:59.089  3490 30934 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:50:59.089  3490 30934 D NvOsDebugPrintf: NvMMLiteBlockCreate : Block : BlockType = 261 
+12-05 09:50:59.094  3490 30934 D NvOsDebugPrintf: WARNING! HDRStatic info being set, even for non SMPTE 2084 case
+12-05 09:50:59.094  3490 30934 D NvOsDebugPrintf: WARNING! This media may play as non HDR
+12-05 09:50:59.094   652 30933 I ACodec  : Enable timestamp filtering for Video Decoder
+12-05 09:50:59.095  3490 12010 E OMXNodeInstance: getConfig(0x4b7a7a20:Nvidia.h264.decode, ConfigAndroidVendorExtension(0x6f100004)) ERROR: UnsupportedIndex(0x8000101a)
+12-05 09:50:59.095   652 30933 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:50:59.096   652 30933 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:50:59.106   652 30933 D SurfaceUtils: set up nativeWindow 0x20a5663010 for 1920x1080, color 0x106, rotation 0, usage 0x2900
+12-05 09:50:59.126  3490 30936 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:50:59.126  3490 30936 D NvOsDebugPrintf: NVMEDIA: bEnableVideoSmootheningbEnable = 0 
+12-05 09:50:59.126  3490 30936 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 169: BeginSequence  1920x1088, bVPR = 0
+12-05 09:50:59.126  3490 30936 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 516: DecodeBuffers = 4, pnvsi->eCodec = 0
+12-05 09:50:59.135  3490 30936 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 595: Display Resolution : (1920x1080) 
+12-05 09:50:59.135  3490 30936 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 596: Display Aspect Ratio : (1920x1080) 
+12-05 09:50:59.135  3490 30936 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 674: ColorFormat : 5 
+12-05 09:50:59.135  3490 30936 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence:685 ColorSpace = NvColorSpace_YCbCr709
+12-05 09:50:59.135  3490 30936 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 804: SurfaceLayout = 3
+12-05 09:50:59.135  3490 30936 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 942: NumOfSurfaces = 10, InteraceStream = 0, InterlaceEnabled = 0, bSecure = 0, MVC = 0 Semiplanar = 1, bReinit = 1, BitDepthForSurface = 8 LumaBitDepth = 8, ChromaBitDepth = 8, ChromaFormat = 5
+12-05 09:50:59.135  3490 30936 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 944: BeginSequence  ColorPrimaries = 1, TransferCharacteristics = 1, MatrixCoefficients = 1
+12-05 09:50:59.135  3490 30936 D NvOsDebugPrintf: Allocating new output: 1920x1088 (x 10), ThumbnailMode = 0
+12-05 09:50:59.135  3490 30936 D NvOsDebugPrintf: 
+12-05 09:50:59.135  3490 30936 D NvOsDebugPrintf:                          bitDepth ========================================> 8 
+12-05 09:50:59.135  3490 30936 D NvOsDebugPrintf:                          NewStreamInfo->bValidMasteringDispData ==========> 0 
+12-05 09:50:59.135  3490 30936 D NvOsDebugPrintf:                          bAllowClientValues ==============================> 0 
+12-05 09:50:59.135  3490 30936 D NvOsDebugPrintf:                          NewStreamInfo->bValidContentLightLevelInfo ======> 0 
+12-05 09:50:59.135  3490 30936 D NvOsDebugPrintf: OPENMAX: HandleNewStreamFormat: 3614: Send OMX_EventPortSettingsChanged: nFrameWidth = 1920, nFrameHeight = 1080 
+12-05 09:50:59.138   652 30933 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:50:59.138   652 30933 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:50:59.141   652 30933 D SurfaceUtils: set up nativeWindow 0x20a5663010 for 1920x1080, color 0x146, rotation 0, usage 0x2900
+12-05 09:50:59.163   652 30933 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:50:59.163   652 30933 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:50:59.166  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate = 59 
+12-05 09:50:59.363 30946 30946 W sh      : type=1400 audit(0.0:206219): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:50:59.367 30946 30946 W sh      : type=1400 audit(0.0:206220): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:50:59.679  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:50:59.696  3647  4128 I MediaFocusControl: requestAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086 callingPack=computer.bix.materialious req=1 flags=0x0 sdk=36
+12-05 09:51:01.403 30967 30967 W sh      : type=1400 audit(0.0:206221): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:01.407 30967 30967 W sh      : type=1400 audit(0.0:206222): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:01.628  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:03.259 30986 30986 W sh      : type=1400 audit(0.0:206223): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:03.646  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:05.255 31003 31003 W sh      : type=1400 audit(0.0:206225): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:05.259 31003 31003 W sh      : type=1400 audit(0.0:206226): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:05.652  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:07.251 31020 31020 W sh      : type=1400 audit(0.0:206227): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:07.670  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:09.251 31037 31037 W sh      : type=1400 audit(0.0:206229): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:09.640  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:11.255 31054 31054 W sh      : type=1400 audit(0.0:206231): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:11.644  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:13.255 31071 31071 W sh      : type=1400 audit(0.0:206233): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:13.657  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:15.251 31089 31089 W sh      : type=1400 audit(0.0:206235): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:15.640  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:17.255 31106 31106 W sh      : type=1400 audit(0.0:206237): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:17.259 31106 31106 W sh      : type=1400 audit(0.0:206238): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:17.674  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:19.255 31123 31123 W sh      : type=1400 audit(0.0:206239): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:19.680  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:21.259 31140 31140 W sh      : type=1400 audit(0.0:206241): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:21.648  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:23.259 31157 31157 W sh      : type=1400 audit(0.0:206243): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:23.668  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:25.251 31174 31174 W sh      : type=1400 audit(0.0:206245): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:25.652  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:27.255 31191 31191 W sh      : type=1400 audit(0.0:206247): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:27.654  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:29.259 31208 31208 W sh      : type=1400 audit(0.0:206249): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:29.661  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:31.251 31225 31225 W sh      : type=1400 audit(0.0:206251): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:31.656  3490 30936 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:33.251 31242 31242 W sh      : type=1400 audit(0.0:206253): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:35.247 31262 31262 W sh      : type=1400 audit(0.0:206255): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:37.247 31273 31273 W sh      : type=1400 audit(0.0:206257): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:39.251 31300 31300 W sh      : type=1400 audit(0.0:206259): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:41.251 31317 31317 W sh      : type=1400 audit(0.0:206261): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:41.908   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:51:41.908   652   715 D AudioTrack: stop() called with 1913960 frames delivered
+12-05 09:51:43.251 31334 31334 W sh      : type=1400 audit(0.0:206263): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:44.243   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 09:51:45.279 31355 31355 W sh      : type=1400 audit(0.0:206265): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:47.251 31372 31372 W sh      : type=1400 audit(0.0:206267): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:49.251 31389 31389 W sh      : type=1400 audit(0.0:206269): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:51.255 31406 31406 W sh      : type=1400 audit(0.0:206271): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:53.249   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 2 of 4
+12-05 09:51:53.255 31423 31423 W sh      : type=1400 audit(0.0:206273): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:53.267   652   734 E NodejsPlugin: PLAYBACK stall: picture not updating for 21s while the clock runs (t=62.2, frames=1953, seeking=false)
+12-05 09:51:55.131   652   707 W cr_MediaCodecBridge: Releasing: OMX.Nvidia.h264.decode
+12-05 09:51:55.136  3647  3969 I MediaFocusControl: abandonAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086
+12-05 09:51:55.139  3490 30938 D NvOsDebugPrintf: NVMEDIA: NVMEDIAFrameStatusReporting: 2011: Closing NVMEDIA Frame Status Thread -------------
+12-05 09:51:55.139  3490 30939 D NvOsDebugPrintf: NVMEDIA: NVMEDIAVPRFloorSizeSettingThread: 1830: Closing NVMEDIAVPRFloorSizeSettingThread -------------
+12-05 09:51:55.139  3490 30937 D NvOsDebugPrintf: NVMEDIA: NVMEDIAFrameDelivery: 1866: Closing NVMEDIA Frame Delivery Thread -------------
+12-05 09:51:55.142  3490 30934 D NvOsDebugPrintf: NVMEDIA: NvMMLiteTVMRDecBlockClose: 3703: Done 
+12-05 09:51:55.143   652 30932 D SurfaceUtils: disconnecting from surface 0x20a5663010, reason disconnectFromSurface
+12-05 09:51:55.148   652   707 W cr_MediaCodecBridge: Codec released
+12-05 09:51:55.204   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:51:55.259 31460 31460 W sh      : type=1400 audit(0.0:206275): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:55.497   652   734 E NodejsPlugin: Proxy request error: socket hang up
+12-05 09:51:55.503   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:51:55.504   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:51:55.504   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:51:56.020   652   707 I cr_MediaCodecBridge: create MediaCodec video decoder, mime video/avc, decoder name OMX.Nvidia.h264.decode, block_model=false
+12-05 09:51:56.024   652 31480 I OMXClient: IOmx service obtained
+12-05 09:51:56.028  3490  3490 I OMXMaster: makeComponentInstance(OMX.Nvidia.h264.decode) in omx@1.0-service process
+12-05 09:51:56.050   652 31479 I MediaCodec: MediaCodec will operate in async mode
+12-05 09:51:56.052   652 31479 D SurfaceUtils: connecting to surface 0x20a5663010, reason connectToSurface
+12-05 09:51:56.052   652 31479 I MediaCodec: [OMX.Nvidia.h264.decode] setting surface generation to 667668
+12-05 09:51:56.052   652 31479 D SurfaceUtils: disconnecting from surface 0x20a5663010, reason connectToSurface(reconnect)
+12-05 09:51:56.052   652 31479 D SurfaceUtils: connecting to surface 0x20a5663010, reason connectToSurface(reconnect)
+12-05 09:51:56.052  3490  3554 D NvOsDebugPrintf: NVX_IndexParamAllocateNativeHandle : Using Native Handles
+12-05 09:51:56.054  3490 31481 D NvOsDebugPrintf: NvMMLiteOpen : Block : BlockType = 261 
+12-05 09:51:56.054  3490 31481 D NvOsDebugPrintf: NVMEDIA: NvMMLiteTVMRDecBlockOpen: 3584: NvMMLiteBlockOpen 
+12-05 09:51:56.057  3490 31481 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:51:56.057  3490 31481 D NvOsDebugPrintf: NVMEDIA: Reading vendor.tegra.display-size : status: 0 
+12-05 09:51:56.057  3490 31481 D NvOsDebugPrintf: NVMEDIA: DisplayWidth = 3840, DisplayHeight = 2160 
+12-05 09:51:56.064  3490 31481 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:51:56.064  3490 31481 D NvOsDebugPrintf: NvMMLiteBlockCreate : Block : BlockType = 261 
+12-05 09:51:56.064  3490 31481 D NvOsDebugPrintf: WARNING! HDRStatic info being set, even for non SMPTE 2084 case
+12-05 09:51:56.064  3490 31481 D NvOsDebugPrintf: WARNING! This media may play as non HDR
+12-05 09:51:56.064   652 31480 I ACodec  : Enable timestamp filtering for Video Decoder
+12-05 09:51:56.065  3490 12010 E OMXNodeInstance: getConfig(0x4b7a7ba0:Nvidia.h264.decode, ConfigAndroidVendorExtension(0x6f100004)) ERROR: UnsupportedIndex(0x8000101a)
+12-05 09:51:56.065   652 31480 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:51:56.065   652 31480 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:51:56.080   652 31480 D SurfaceUtils: set up nativeWindow 0x20a5663010 for 1920x1080, color 0x106, rotation 0, usage 0x2900
+12-05 09:51:56.088  3490 31483 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:51:56.089  3490 31483 D NvOsDebugPrintf: NVMEDIA: bEnableVideoSmootheningbEnable = 0 
+12-05 09:51:56.089  3490 31483 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 169: BeginSequence  1920x1088, bVPR = 0
+12-05 09:51:56.089  3490 31483 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 516: DecodeBuffers = 4, pnvsi->eCodec = 0
+12-05 09:51:56.092  3490 31483 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 595: Display Resolution : (1920x1080) 
+12-05 09:51:56.092  3490 31483 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 596: Display Aspect Ratio : (1920x1080) 
+12-05 09:51:56.092  3490 31483 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 674: ColorFormat : 5 
+12-05 09:51:56.092  3490 31483 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence:685 ColorSpace = NvColorSpace_YCbCr709
+12-05 09:51:56.092  3490 31483 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 804: SurfaceLayout = 3
+12-05 09:51:56.092  3490 31483 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 942: NumOfSurfaces = 10, InteraceStream = 0, InterlaceEnabled = 0, bSecure = 0, MVC = 0 Semiplanar = 1, bReinit = 1, BitDepthForSurface = 8 LumaBitDepth = 8, ChromaBitDepth = 8, ChromaFormat = 5
+12-05 09:51:56.092  3490 31483 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 944: BeginSequence  ColorPrimaries = 1, TransferCharacteristics = 1, MatrixCoefficients = 1
+12-05 09:51:56.092  3490 31483 D NvOsDebugPrintf: Allocating new output: 1920x1088 (x 10), ThumbnailMode = 0
+12-05 09:51:56.092  3490 31483 D NvOsDebugPrintf: 
+12-05 09:51:56.092  3490 31483 D NvOsDebugPrintf:                          bitDepth ========================================> 8 
+12-05 09:51:56.092  3490 31483 D NvOsDebugPrintf:                          NewStreamInfo->bValidMasteringDispData ==========> 0 
+12-05 09:51:56.092  3490 31483 D NvOsDebugPrintf:                          bAllowClientValues ==============================> 0 
+12-05 09:51:56.092  3490 31483 D NvOsDebugPrintf:                          NewStreamInfo->bValidContentLightLevelInfo ======> 0 
+12-05 09:51:56.092  3490 31483 D NvOsDebugPrintf: OPENMAX: HandleNewStreamFormat: 3614: Send OMX_EventPortSettingsChanged: nFrameWidth = 1920, nFrameHeight = 1080 
+12-05 09:51:56.095   652 31480 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:51:56.095   652 31480 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:51:56.098   652 31480 D SurfaceUtils: set up nativeWindow 0x20a5663010 for 1920x1080, color 0x146, rotation 0, usage 0x2900
+12-05 09:51:56.120   652 31480 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:51:56.121   652 31480 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:51:56.122  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate = 59 
+12-05 09:51:56.541  3647  3969 I MediaFocusControl: requestAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086 callingPack=computer.bix.materialious req=1 flags=0x0 sdk=36
+12-05 09:51:56.552  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:57.351 31500 31500 W sh      : type=1400 audit(0.0:206277): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:57.355 31500 31500 W sh      : type=1400 audit(0.0:206278): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:51:58.556  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:51:59.263 31519 31519 W sh      : type=1400 audit(0.0:206279): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:00.551  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:01.255 31536 31536 W sh      : type=1400 audit(0.0:206281): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:02.526  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:03.259 31553 31553 W sh      : type=1400 audit(0.0:206283): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:04.556  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:05.259 31570 31570 W sh      : type=1400 audit(0.0:206285): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:06.510  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:07.259 31587 31587 W sh      : type=1400 audit(0.0:206287): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:08.542  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:09.255 31604 31604 W sh      : type=1400 audit(0.0:206289): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:10.561  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:11.255 31621 31621 W sh      : type=1400 audit(0.0:206291): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:12.512  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:13.263 31638 31638 W sh      : type=1400 audit(0.0:206293): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:14.553  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:15.263 31656 31656 W sh      : type=1400 audit(0.0:206295): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:16.543  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:17.255 31673 31673 W sh      : type=1400 audit(0.0:206297): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:18.525  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:19.259 31691 31691 W sh      : type=1400 audit(0.0:206299): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:20.542  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:21.259 31708 31708 W sh      : type=1400 audit(0.0:206301): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:21.263 31708 31708 W sh      : type=1400 audit(0.0:206302): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:22.525  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:23.255 31728 31728 W sh      : type=1400 audit(0.0:206303): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:24.525  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:25.263 31746 31746 W sh      : type=1400 audit(0.0:206305): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:26.577  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:27.255 31763 31763 W sh      : type=1400 audit(0.0:206307): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:28.550  3490 31483 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:29.251 31780 31780 W sh      : type=1400 audit(0.0:206309): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:31.251 31802 31802 W sh      : type=1400 audit(0.0:206311): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:33.251 31813 31813 W sh      : type=1400 audit(0.0:206313): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:35.255 31838 31838 W sh      : type=1400 audit(0.0:206315): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:37.255 31855 31855 W sh      : type=1400 audit(0.0:206317): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:38.966   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:52:38.966   652   715 D AudioTrack: stop() called with 1912888 frames delivered
+12-05 09:52:39.255 31872 31872 W sh      : type=1400 audit(0.0:206319): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:41.259 31889 31889 W sh      : type=1400 audit(0.0:206321): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:41.361   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 09:52:43.259 31910 31910 W sh      : type=1400 audit(0.0:206323): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:45.255 31927 31927 W sh      : type=1400 audit(0.0:206325): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:47.255 31944 31944 W sh      : type=1400 audit(0.0:206327): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:49.255 31963 31963 W sh      : type=1400 audit(0.0:206329): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:49.372   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 2 of 4
+12-05 09:52:49.381   652   734 E NodejsPlugin: PLAYBACK stall: picture not updating for 20s while the clock runs (t=62.4, frames=1967, seeking=false)
+12-05 09:52:51.251 31986 31986 W sh      : type=1400 audit(0.0:206331): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:51.277   652   709 W cr_MediaCodecBridge: Releasing: OMX.Nvidia.h264.decode
+12-05 09:52:51.278  3647  3969 I MediaFocusControl: abandonAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086
+12-05 09:52:51.280  3490 31485 D NvOsDebugPrintf: NVMEDIA: NVMEDIAFrameStatusReporting: 2011: Closing NVMEDIA Frame Status Thread -------------
+12-05 09:52:51.280  3490 31486 D NvOsDebugPrintf: NVMEDIA: NVMEDIAVPRFloorSizeSettingThread: 1830: Closing NVMEDIAVPRFloorSizeSettingThread -------------
+12-05 09:52:51.281  3490 31484 D NvOsDebugPrintf: NVMEDIA: NVMEDIAFrameDelivery: 1866: Closing NVMEDIA Frame Delivery Thread -------------
+12-05 09:52:51.290  3490 31481 D NvOsDebugPrintf: NVMEDIA: NvMMLiteTVMRDecBlockClose: 3703: Done 
+12-05 09:52:51.292   652 31479 D SurfaceUtils: disconnecting from surface 0x20a5663010, reason disconnectFromSurface
+12-05 09:52:51.298   652   709 W cr_MediaCodecBridge: Codec released
+12-05 09:52:51.355   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:52:51.620   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:52:51.620   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:52:51.620   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:52:52.221   652   707 I cr_MediaCodecBridge: create MediaCodec video decoder, mime video/avc, decoder name OMX.Nvidia.h264.decode, block_model=false
+12-05 09:52:52.226   652 32005 I OMXClient: IOmx service obtained
+12-05 09:52:52.227  3490 12010 I OMXMaster: makeComponentInstance(OMX.Nvidia.h264.decode) in omx@1.0-service process
+12-05 09:52:52.245   652 32004 I MediaCodec: MediaCodec will operate in async mode
+12-05 09:52:52.248   652 32004 D SurfaceUtils: connecting to surface 0x20a5629010, reason connectToSurface
+12-05 09:52:52.248   652 32004 I MediaCodec: [OMX.Nvidia.h264.decode] setting surface generation to 667669
+12-05 09:52:52.248   652 32004 D SurfaceUtils: disconnecting from surface 0x20a5629010, reason connectToSurface(reconnect)
+12-05 09:52:52.248   652 32004 D SurfaceUtils: connecting to surface 0x20a5629010, reason connectToSurface(reconnect)
+12-05 09:52:52.252  3490 12010 D NvOsDebugPrintf: NVX_IndexParamAllocateNativeHandle : Using Native Handles
+12-05 09:52:52.254  3490 32006 D NvOsDebugPrintf: NvMMLiteOpen : Block : BlockType = 261 
+12-05 09:52:52.254  3490 32006 D NvOsDebugPrintf: NVMEDIA: NvMMLiteTVMRDecBlockOpen: 3584: NvMMLiteBlockOpen 
+12-05 09:52:52.258  3490 32006 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:52:52.258  3490 32006 D NvOsDebugPrintf: NVMEDIA: Reading vendor.tegra.display-size : status: 0 
+12-05 09:52:52.258  3490 32006 D NvOsDebugPrintf: NVMEDIA: DisplayWidth = 3840, DisplayHeight = 2160 
+12-05 09:52:52.259  3490 32006 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:52:52.259  3490 32006 D NvOsDebugPrintf: NvMMLiteBlockCreate : Block : BlockType = 261 
+12-05 09:52:52.260  3490 32006 D NvOsDebugPrintf: WARNING! HDRStatic info being set, even for non SMPTE 2084 case
+12-05 09:52:52.260  3490 32006 D NvOsDebugPrintf: WARNING! This media may play as non HDR
+12-05 09:52:52.260   652 32005 I ACodec  : Enable timestamp filtering for Video Decoder
+12-05 09:52:52.260  3490  3554 E OMXNodeInstance: getConfig(0x4b7a7ba0:Nvidia.h264.decode, ConfigAndroidVendorExtension(0x6f100004)) ERROR: UnsupportedIndex(0x8000101a)
+12-05 09:52:52.261   652 32005 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:52:52.261   652 32005 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:52:52.276   652 32005 D SurfaceUtils: set up nativeWindow 0x20a5629010 for 1920x1080, color 0x106, rotation 0, usage 0x2900
+12-05 09:52:52.288  3490 32008 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:52:52.288  3490 32008 D NvOsDebugPrintf: NVMEDIA: bEnableVideoSmootheningbEnable = 0 
+12-05 09:52:52.288  3490 32008 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 169: BeginSequence  1920x1088, bVPR = 0
+12-05 09:52:52.288  3490 32008 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 516: DecodeBuffers = 4, pnvsi->eCodec = 0
+12-05 09:52:52.292  3490 32008 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 595: Display Resolution : (1920x1080) 
+12-05 09:52:52.292  3490 32008 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 596: Display Aspect Ratio : (1920x1080) 
+12-05 09:52:52.292  3490 32008 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 674: ColorFormat : 5 
+12-05 09:52:52.292  3490 32008 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence:685 ColorSpace = NvColorSpace_YCbCr709
+12-05 09:52:52.292  3490 32008 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 804: SurfaceLayout = 3
+12-05 09:52:52.292  3490 32008 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 942: NumOfSurfaces = 10, InteraceStream = 0, InterlaceEnabled = 0, bSecure = 0, MVC = 0 Semiplanar = 1, bReinit = 1, BitDepthForSurface = 8 LumaBitDepth = 8, ChromaBitDepth = 8, ChromaFormat = 5
+12-05 09:52:52.292  3490 32008 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 944: BeginSequence  ColorPrimaries = 1, TransferCharacteristics = 1, MatrixCoefficients = 1
+12-05 09:52:52.292  3490 32008 D NvOsDebugPrintf: Allocating new output: 1920x1088 (x 10), ThumbnailMode = 0
+12-05 09:52:52.292  3490 32008 D NvOsDebugPrintf: 
+12-05 09:52:52.292  3490 32008 D NvOsDebugPrintf:                          bitDepth ========================================> 8 
+12-05 09:52:52.292  3490 32008 D NvOsDebugPrintf:                          NewStreamInfo->bValidMasteringDispData ==========> 0 
+12-05 09:52:52.292  3490 32008 D NvOsDebugPrintf:                          bAllowClientValues ==============================> 0 
+12-05 09:52:52.292  3490 32008 D NvOsDebugPrintf:                          NewStreamInfo->bValidContentLightLevelInfo ======> 0 
+12-05 09:52:52.292  3490 32008 D NvOsDebugPrintf: OPENMAX: HandleNewStreamFormat: 3614: Send OMX_EventPortSettingsChanged: nFrameWidth = 1920, nFrameHeight = 1080 
+12-05 09:52:52.293   652 32005 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:52:52.293   652 32005 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:52:52.295   652 32005 D SurfaceUtils: set up nativeWindow 0x20a5629010 for 1920x1080, color 0x146, rotation 0, usage 0x2900
+12-05 09:52:52.318   652 32005 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:52:52.318   652 32005 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:52:52.323  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate = 59 
+12-05 09:52:52.724  3647  3969 I MediaFocusControl: requestAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086 callingPack=computer.bix.materialious req=1 flags=0x0 sdk=36
+12-05 09:52:52.739  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:53.319 32025 32025 W sh      : type=1400 audit(0.0:206333): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:53.323 32025 32025 W sh      : type=1400 audit(0.0:206334): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:54.696  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:55.259 32046 32046 W sh      : type=1400 audit(0.0:206335): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:56.698  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:57.259 32063 32063 W sh      : type=1400 audit(0.0:206337): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:52:58.715  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:52:59.259 32081 32081 W sh      : type=1400 audit(0.0:206339): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:00.747  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:01.263 32098 32098 W sh      : type=1400 audit(0.0:206341): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:02.703  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:03.263 32115 32115 W sh      : type=1400 audit(0.0:206343): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:04.732  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:05.263 32132 32132 W sh      : type=1400 audit(0.0:206345): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:06.738  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:07.267 32149 32149 W sh      : type=1400 audit(0.0:206347): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:08.722  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:09.263 32171 32171 W sh      : type=1400 audit(0.0:206349): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:10.744  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:11.267 32188 32188 W sh      : type=1400 audit(0.0:206351): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:12.740  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:13.263 32205 32205 W sh      : type=1400 audit(0.0:206353): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:14.707  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:15.263 32222 32222 W sh      : type=1400 audit(0.0:206355): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:16.730  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:17.263 32239 32239 W sh      : type=1400 audit(0.0:206357): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:18.712  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:19.263 32256 32256 W sh      : type=1400 audit(0.0:206359): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:20.719  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:21.267 32273 32273 W sh      : type=1400 audit(0.0:206361): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:22.715  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:23.263 32290 32290 W sh      : type=1400 audit(0.0:206363): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:24.737  3490 32008 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:25.255 32307 32307 W sh      : type=1400 audit(0.0:206365): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:27.255 32329 32329 W sh      : type=1400 audit(0.0:206367): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:29.255 32340 32340 W sh      : type=1400 audit(0.0:206369): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:31.259 32364 32364 W sh      : type=1400 audit(0.0:206371): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:33.259 32381 32381 W sh      : type=1400 audit(0.0:206373): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:35.011   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:53:35.011   652   715 D AudioTrack: stop() called with 1912072 frames delivered
+12-05 09:53:35.259 32398 32398 W sh      : type=1400 audit(0.0:206375): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:37.259 32415 32415 W sh      : type=1400 audit(0.0:206377): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:37.494   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 09:53:39.259 32436 32436 W sh      : type=1400 audit(0.0:206379): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:41.259 32453 32453 W sh      : type=1400 audit(0.0:206381): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:43.259 32470 32470 W sh      : type=1400 audit(0.0:206383): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:45.259 32487 32487 W sh      : type=1400 audit(0.0:206385): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:46.498   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 2 of 4
+12-05 09:53:46.510   652   734 E NodejsPlugin: PLAYBACK stall: picture not updating for 21s while the clock runs (t=62.2, frames=1957, seeking=false)
+12-05 09:53:47.259 32506 32506 W sh      : type=1400 audit(0.0:206387): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:48.400  3647  4872 I MediaFocusControl: abandonAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086
+12-05 09:53:48.401   652   707 W cr_MediaCodecBridge: Releasing: OMX.Nvidia.h264.decode
+12-05 09:53:48.405  3490 32010 D NvOsDebugPrintf: NVMEDIA: NVMEDIAFrameStatusReporting: 2011: Closing NVMEDIA Frame Status Thread -------------
+12-05 09:53:48.406  3490 32011 D NvOsDebugPrintf: NVMEDIA: NVMEDIAVPRFloorSizeSettingThread: 1830: Closing NVMEDIAVPRFloorSizeSettingThread -------------
+12-05 09:53:48.406  3490 32009 D NvOsDebugPrintf: NVMEDIA: NVMEDIAFrameDelivery: 1866: Closing NVMEDIA Frame Delivery Thread -------------
+12-05 09:53:48.409  3490 32006 D NvOsDebugPrintf: NVMEDIA: NvMMLiteTVMRDecBlockClose: 3703: Done 
+12-05 09:53:48.412   652 32004 D SurfaceUtils: disconnecting from surface 0x20a5629010, reason disconnectFromSurface
+12-05 09:53:48.417   652   707 W cr_MediaCodecBridge: Codec released
+12-05 09:53:48.470   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:53:48.709   652   734 E NodejsPlugin: Proxy request error: socket hang up
+12-05 09:53:48.725   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:53:48.725   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:53:48.725   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:53:49.271   652   707 I cr_MediaCodecBridge: create MediaCodec video decoder, mime video/avc, decoder name OMX.Nvidia.h264.decode, block_model=false
+12-05 09:53:49.281   652 32536 I OMXClient: IOmx service obtained
+12-05 09:53:49.282  3490 12010 I OMXMaster: makeComponentInstance(OMX.Nvidia.h264.decode) in omx@1.0-service process
+12-05 09:53:49.303   652 32535 I MediaCodec: MediaCodec will operate in async mode
+12-05 09:53:49.307   652 32535 D SurfaceUtils: connecting to surface 0x20a5629010, reason connectToSurface
+12-05 09:53:49.307   652 32535 I MediaCodec: [OMX.Nvidia.h264.decode] setting surface generation to 667670
+12-05 09:53:49.307   652 32535 D SurfaceUtils: disconnecting from surface 0x20a5629010, reason connectToSurface(reconnect)
+12-05 09:53:49.307   652 32535 D SurfaceUtils: connecting to surface 0x20a5629010, reason connectToSurface(reconnect)
+12-05 09:53:49.310  3490  3490 D NvOsDebugPrintf: NVX_IndexParamAllocateNativeHandle : Using Native Handles
+12-05 09:53:49.311  3490 32537 D NvOsDebugPrintf: NvMMLiteOpen : Block : BlockType = 261 
+12-05 09:53:49.311  3490 32537 D NvOsDebugPrintf: NVMEDIA: NvMMLiteTVMRDecBlockOpen: 3584: NvMMLiteBlockOpen 
+12-05 09:53:49.314  3490 32537 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:53:49.314  3490 32537 D NvOsDebugPrintf: NVMEDIA: Reading vendor.tegra.display-size : status: 0 
+12-05 09:53:49.315  3490 32537 D NvOsDebugPrintf: NVMEDIA: DisplayWidth = 3840, DisplayHeight = 2160 
+12-05 09:53:49.321  3490 32537 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:53:49.319 32545 32545 W sh      : type=1400 audit(0.0:206389): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:49.321  3490 32537 D NvOsDebugPrintf: NvMMLiteBlockCreate : Block : BlockType = 261 
+12-05 09:53:49.321  3490 32537 D NvOsDebugPrintf: WARNING! HDRStatic info being set, even for non SMPTE 2084 case
+12-05 09:53:49.319 32545 32545 W sh      : type=1400 audit(0.0:206390): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:49.321  3490 32537 D NvOsDebugPrintf: WARNING! This media may play as non HDR
+12-05 09:53:49.321   652 32536 I ACodec  : Enable timestamp filtering for Video Decoder
+12-05 09:53:49.322  3490 12010 E OMXNodeInstance: getConfig(0x4b7a7ba0:Nvidia.h264.decode, ConfigAndroidVendorExtension(0x6f100004)) ERROR: UnsupportedIndex(0x8000101a)
+12-05 09:53:49.323   652 32536 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:53:49.323   652 32536 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:53:49.332   652 32536 D SurfaceUtils: set up nativeWindow 0x20a5629010 for 1920x1080, color 0x106, rotation 0, usage 0x2900
+12-05 09:53:49.347  3490 32540 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:53:49.347  3490 32540 D NvOsDebugPrintf: NVMEDIA: bEnableVideoSmootheningbEnable = 0 
+12-05 09:53:49.347  3490 32540 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 169: BeginSequence  1920x1088, bVPR = 0
+12-05 09:53:49.347  3490 32540 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 516: DecodeBuffers = 4, pnvsi->eCodec = 0
+12-05 09:53:49.349  3490 32540 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 595: Display Resolution : (1920x1080) 
+12-05 09:53:49.350  3490 32540 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 596: Display Aspect Ratio : (1920x1080) 
+12-05 09:53:49.350  3490 32540 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 674: ColorFormat : 5 
+12-05 09:53:49.350  3490 32540 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence:685 ColorSpace = NvColorSpace_YCbCr709
+12-05 09:53:49.350  3490 32540 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 804: SurfaceLayout = 3
+12-05 09:53:49.350  3490 32540 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 942: NumOfSurfaces = 10, InteraceStream = 0, InterlaceEnabled = 0, bSecure = 0, MVC = 0 Semiplanar = 1, bReinit = 1, BitDepthForSurface = 8 LumaBitDepth = 8, ChromaBitDepth = 8, ChromaFormat = 5
+12-05 09:53:49.350  3490 32540 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 944: BeginSequence  ColorPrimaries = 1, TransferCharacteristics = 1, MatrixCoefficients = 1
+12-05 09:53:49.350  3490 32540 D NvOsDebugPrintf: Allocating new output: 1920x1088 (x 10), ThumbnailMode = 0
+12-05 09:53:49.350  3490 32540 D NvOsDebugPrintf: 
+12-05 09:53:49.350  3490 32540 D NvOsDebugPrintf:                          bitDepth ========================================> 8 
+12-05 09:53:49.350  3490 32540 D NvOsDebugPrintf:                          NewStreamInfo->bValidMasteringDispData ==========> 0 
+12-05 09:53:49.350  3490 32540 D NvOsDebugPrintf:                          bAllowClientValues ==============================> 0 
+12-05 09:53:49.350  3490 32540 D NvOsDebugPrintf:                          NewStreamInfo->bValidContentLightLevelInfo ======> 0 
+12-05 09:53:49.350  3490 32540 D NvOsDebugPrintf: OPENMAX: HandleNewStreamFormat: 3614: Send OMX_EventPortSettingsChanged: nFrameWidth = 1920, nFrameHeight = 1080 
+12-05 09:53:49.350   652 32536 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:53:49.350   652 32536 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:53:49.352   652 32536 D SurfaceUtils: set up nativeWindow 0x20a5629010 for 1920x1080, color 0x146, rotation 0, usage 0x2900
+12-05 09:53:49.382   652 32536 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:53:49.382   652 32536 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:53:49.386  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate = 59 
+12-05 09:53:49.829  3647  3969 I MediaFocusControl: requestAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086 callingPack=computer.bix.materialious req=1 flags=0x0 sdk=36
+12-05 09:53:49.830  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:51.443 32569 32569 W sh      : type=1400 audit(0.0:206391): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:51.833  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:53.279 32581 32581 W sh      : type=1400 audit(0.0:206393): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:53.788  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:55.271 32593 32593 W sh      : type=1400 audit(0.0:206395): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:55.279 32593 32593 W sh      : type=1400 audit(0.0:206396): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:55.836  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:57.271 32604 32604 W sh      : type=1400 audit(0.0:206397): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:57.275 32604 32604 W sh      : type=1400 audit(0.0:206398): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:57.804  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:53:59.283 32628 32628 W sh      : type=1400 audit(0.0:206399): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:53:59.822  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:01.271 32652 32652 W sh      : type=1400 audit(0.0:206401): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:01.275 32652 32652 W sh      : type=1400 audit(0.0:206402): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:01.806  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:03.275 32673 32673 W sh      : type=1400 audit(0.0:206403): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:03.279 32673 32673 W sh      : type=1400 audit(0.0:206404): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:03.825  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:05.275 32697 32697 W sh      : type=1400 audit(0.0:206405): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:05.793  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:07.267 32727 32727 W sh      : type=1400 audit(0.0:206407): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:07.275 32727 32727 W sh      : type=1400 audit(0.0:206408): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:07.830  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:09.267 32747 32747 W sh      : type=1400 audit(0.0:206409): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:09.812  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:11.271 32764 32764 W sh      : type=1400 audit(0.0:206411): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:11.801  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:13.271   313   313 W sh      : type=1400 audit(0.0:206413): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:13.823  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:15.275   330   330 W sh      : type=1400 audit(0.0:206415): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:15.802  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:17.271   347   347 W sh      : type=1400 audit(0.0:206417): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:17.806  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:19.271   364   364 W sh      : type=1400 audit(0.0:206419): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:19.858  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:21.271   381   381 W sh      : type=1400 audit(0.0:206421): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:21.809  3490 32540 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:23.263   398   398 W sh      : type=1400 audit(0.0:206423): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:25.263   417   417 W sh      : type=1400 audit(0.0:206425): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:27.263   428   428 W sh      : type=1400 audit(0.0:206427): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:29.267   455   455 W sh      : type=1400 audit(0.0:206429): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:31.267   472   472 W sh      : type=1400 audit(0.0:206431): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:32.045   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:54:32.045   652   715 D AudioTrack: stop() called with 1906880 frames delivered
+12-05 09:54:33.267   489   489 W sh      : type=1400 audit(0.0:206433): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:34.597   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 09:54:35.291   509   509 W sh      : type=1400 audit(0.0:206435): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:35.299   509   509 W sh      : type=1400 audit(0.0:206436): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:37.230  3647  3969 I ActivityManager: Killing 31443:com.android.providers.tv/u0a34 (adj 906): empty for 3427s
+12-05 09:54:37.263   549   549 W sh      : type=1400 audit(0.0:206437): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:39.267   566   566 W sh      : type=1400 audit(0.0:206439): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:41.267   583   583 W sh      : type=1400 audit(0.0:206441): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:43.263   604   604 W sh      : type=1400 audit(0.0:206443): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:43.604   652   734 E NodejsPlugin: PLAYBACK stall: picture not updating for 21s while the clock runs (t=62.2, frames=1957, seeking=false)
+12-05 09:54:43.612   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 2 of 4
+12-05 09:54:45.311   625   625 W sh      : type=1400 audit(0.0:206445): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:45.657  3647  4128 I MediaFocusControl: abandonAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086
+12-05 09:54:45.660   652   708 W cr_MediaCodecBridge: Releasing: OMX.Nvidia.h264.decode
+12-05 09:54:45.664  3490 32543 D NvOsDebugPrintf: NVMEDIA: NVMEDIAFrameStatusReporting: 2011: Closing NVMEDIA Frame Status Thread -------------
+12-05 09:54:45.665  3490 32544 D NvOsDebugPrintf: NVMEDIA: NVMEDIAVPRFloorSizeSettingThread: 1830: Closing NVMEDIAVPRFloorSizeSettingThread -------------
+12-05 09:54:45.665  3490 32542 D NvOsDebugPrintf: NVMEDIA: NVMEDIAFrameDelivery: 1866: Closing NVMEDIA Frame Delivery Thread -------------
+12-05 09:54:45.671  3490 32537 D NvOsDebugPrintf: NVMEDIA: NvMMLiteTVMRDecBlockClose: 3703: Done 
+12-05 09:54:45.673   652 32535 D SurfaceUtils: disconnecting from surface 0x20a5629010, reason disconnectFromSurface
+12-05 09:54:45.679   652   708 W cr_MediaCodecBridge: Codec released
+12-05 09:54:45.730   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:54:46.045   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:54:46.050   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:54:46.050   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:54:46.657   652   707 I cr_MediaCodecBridge: create MediaCodec video decoder, mime video/avc, decoder name OMX.Nvidia.h264.decode, block_model=false
+12-05 09:54:46.664   652   645 I OMXClient: IOmx service obtained
+12-05 09:54:46.665  3490 11298 I OMXMaster: makeComponentInstance(OMX.Nvidia.h264.decode) in omx@1.0-service process
+12-05 09:54:46.675   652   644 I MediaCodec: MediaCodec will operate in async mode
+12-05 09:54:46.676   652   644 D SurfaceUtils: connecting to surface 0x20d1d6d010, reason connectToSurface
+12-05 09:54:46.676   652   644 I MediaCodec: [OMX.Nvidia.h264.decode] setting surface generation to 667671
+12-05 09:54:46.676   652   644 D SurfaceUtils: disconnecting from surface 0x20d1d6d010, reason connectToSurface(reconnect)
+12-05 09:54:46.676   652   644 D SurfaceUtils: connecting to surface 0x20d1d6d010, reason connectToSurface(reconnect)
+12-05 09:54:46.677  3490 11298 D NvOsDebugPrintf: NVX_IndexParamAllocateNativeHandle : Using Native Handles
+12-05 09:54:46.690  3490   646 D NvOsDebugPrintf: NvMMLiteOpen : Block : BlockType = 261 
+12-05 09:54:46.690  3490   646 D NvOsDebugPrintf: NVMEDIA: NvMMLiteTVMRDecBlockOpen: 3584: NvMMLiteBlockOpen 
+12-05 09:54:46.693  3490   646 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:54:46.693  3490   646 D NvOsDebugPrintf: NVMEDIA: Reading vendor.tegra.display-size : status: 0 
+12-05 09:54:46.693  3490   646 D NvOsDebugPrintf: NVMEDIA: DisplayWidth = 3840, DisplayHeight = 2160 
+12-05 09:54:46.708  3490   646 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:54:46.708  3490   646 D NvOsDebugPrintf: NvMMLiteBlockCreate : Block : BlockType = 261 
+12-05 09:54:46.708  3490   646 D NvOsDebugPrintf: WARNING! HDRStatic info being set, even for non SMPTE 2084 case
+12-05 09:54:46.709  3490   646 D NvOsDebugPrintf: WARNING! This media may play as non HDR
+12-05 09:54:46.709   652   645 I ACodec  : Enable timestamp filtering for Video Decoder
+12-05 09:54:46.709  3490 11298 E OMXNodeInstance: getConfig(0x4b7a7a20:Nvidia.h264.decode, ConfigAndroidVendorExtension(0x6f100004)) ERROR: UnsupportedIndex(0x8000101a)
+12-05 09:54:46.710   652   645 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:54:46.710   652   645 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:54:46.722   652   645 D SurfaceUtils: set up nativeWindow 0x20d1d6d010 for 1920x1080, color 0x106, rotation 0, usage 0x2900
+12-05 09:54:46.733  3490   648 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:54:46.733  3490   648 D NvOsDebugPrintf: NVMEDIA: bEnableVideoSmootheningbEnable = 0 
+12-05 09:54:46.733  3490   648 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 169: BeginSequence  1920x1088, bVPR = 0
+12-05 09:54:46.734  3490   648 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 516: DecodeBuffers = 4, pnvsi->eCodec = 0
+12-05 09:54:46.738  3490   648 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 595: Display Resolution : (1920x1080) 
+12-05 09:54:46.738  3490   648 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 596: Display Aspect Ratio : (1920x1080) 
+12-05 09:54:46.738  3490   648 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 674: ColorFormat : 5 
+12-05 09:54:46.738  3490   648 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence:685 ColorSpace = NvColorSpace_YCbCr709
+12-05 09:54:46.739  3490   648 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 804: SurfaceLayout = 3
+12-05 09:54:46.739  3490   648 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 942: NumOfSurfaces = 10, InteraceStream = 0, InterlaceEnabled = 0, bSecure = 0, MVC = 0 Semiplanar = 1, bReinit = 1, BitDepthForSurface = 8 LumaBitDepth = 8, ChromaBitDepth = 8, ChromaFormat = 5
+12-05 09:54:46.739  3490   648 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 944: BeginSequence  ColorPrimaries = 1, TransferCharacteristics = 1, MatrixCoefficients = 1
+12-05 09:54:46.739  3490   648 D NvOsDebugPrintf: Allocating new output: 1920x1088 (x 10), ThumbnailMode = 0
+12-05 09:54:46.739  3490   648 D NvOsDebugPrintf: 
+12-05 09:54:46.739  3490   648 D NvOsDebugPrintf:                          bitDepth ========================================> 8 
+12-05 09:54:46.739  3490   648 D NvOsDebugPrintf:                          NewStreamInfo->bValidMasteringDispData ==========> 0 
+12-05 09:54:46.739  3490   648 D NvOsDebugPrintf:                          bAllowClientValues ==============================> 0 
+12-05 09:54:46.739  3490   648 D NvOsDebugPrintf:                          NewStreamInfo->bValidContentLightLevelInfo ======> 0 
+12-05 09:54:46.739  3490   648 D NvOsDebugPrintf: OPENMAX: HandleNewStreamFormat: 3614: Send OMX_EventPortSettingsChanged: nFrameWidth = 1920, nFrameHeight = 1080 
+12-05 09:54:46.739   652   645 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:54:46.739   652   645 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:54:46.742   652   645 D SurfaceUtils: set up nativeWindow 0x20d1d6d010 for 1920x1080, color 0x146, rotation 0, usage 0x2900
+12-05 09:54:46.767   652   645 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:54:46.767   652   645 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:54:46.774  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate = 59 
+12-05 09:54:47.174  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:47.184  3647  4128 I MediaFocusControl: requestAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086 callingPack=computer.bix.materialious req=1 flags=0x0 sdk=36
+12-05 09:54:47.359   682   682 W sh      : type=1400 audit(0.0:206447): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:47.371   682   682 W sh      : type=1400 audit(0.0:206448): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:49.142  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:49.275   772   772 W sh      : type=1400 audit(0.0:206449): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:51.159  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:51.275   795   795 W sh      : type=1400 audit(0.0:206451): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:53.157  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:53.271   813   813 W sh      : type=1400 audit(0.0:206453): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:55.192  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:55.275   831   831 W sh      : type=1400 audit(0.0:206455): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:57.149  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:57.275   851   851 W sh      : type=1400 audit(0.0:206457): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:57.279   851   851 W sh      : type=1400 audit(0.0:206458): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:54:59.181  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:54:59.279   869   869 W sh      : type=1400 audit(0.0:206459): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:01.166  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:01.279   888   888 W sh      : type=1400 audit(0.0:206461): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:03.152  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:03.275   907   907 W sh      : type=1400 audit(0.0:206463): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:05.200  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:05.275   924   924 W sh      : type=1400 audit(0.0:206465): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:07.177  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:07.271   942   942 W sh      : type=1400 audit(0.0:206467): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:09.162  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:09.275   959   959 W sh      : type=1400 audit(0.0:206469): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:11.210  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:11.271   978   978 W sh      : type=1400 audit(0.0:206471): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:13.211  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:13.271   995   995 W sh      : type=1400 audit(0.0:206473): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:13.275   995   995 W sh      : type=1400 audit(0.0:206474): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:15.161  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:15.271  1012  1012 W sh      : type=1400 audit(0.0:206475): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:17.167  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:17.303  1029  1029 W sh      : type=1400 audit(0.0:206477): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:19.188  3490   648 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:19.279  1046  1046 W sh      : type=1400 audit(0.0:206479): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:21.267  1067  1067 W sh      : type=1400 audit(0.0:206481): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:21.271  1067  1067 W sh      : type=1400 audit(0.0:206482): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:23.267  1078  1078 W sh      : type=1400 audit(0.0:206483): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:25.271  1104  1104 W sh      : type=1400 audit(0.0:206485): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:27.271  1122  1122 W sh      : type=1400 audit(0.0:206487): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:29.271  1139  1139 W sh      : type=1400 audit(0.0:206489): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:29.602   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:55:29.602   652   715 D AudioTrack: stop() called with 1916320 frames delivered
+12-05 09:55:31.271  1165  1165 W sh      : type=1400 audit(0.0:206491): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:31.888   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 09:55:33.271  1190  1190 W sh      : type=1400 audit(0.0:206493): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:35.271  1223  1223 W sh      : type=1400 audit(0.0:206495): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:37.271  1241  1241 W sh      : type=1400 audit(0.0:206497): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:39.271  1265  1265 W sh      : type=1400 audit(0.0:206499): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:40.893   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 2 of 4
+12-05 09:55:40.907   652   734 E NodejsPlugin: PLAYBACK stall: picture not updating for 21s while the clock runs (t=62.4, frames=1960, seeking=false)
+12-05 09:55:41.275  1301  1301 W sh      : type=1400 audit(0.0:206501): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:42.813   652   707 W cr_MediaCodecBridge: Releasing: OMX.Nvidia.h264.decode
+12-05 09:55:42.813  3647  3969 I MediaFocusControl: abandonAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086
+12-05 09:55:42.816  3490   650 D NvOsDebugPrintf: NVMEDIA: NVMEDIAFrameStatusReporting: 2011: Closing NVMEDIA Frame Status Thread -------------
+12-05 09:55:42.816  3490   651 D NvOsDebugPrintf: NVMEDIA: NVMEDIAVPRFloorSizeSettingThread: 1830: Closing NVMEDIAVPRFloorSizeSettingThread -------------
+12-05 09:55:42.817  3490   649 D NvOsDebugPrintf: NVMEDIA: NVMEDIAFrameDelivery: 1866: Closing NVMEDIA Frame Delivery Thread -------------
+12-05 09:55:42.820  3490   646 D NvOsDebugPrintf: NVMEDIA: NvMMLiteTVMRDecBlockClose: 3703: Done 
+12-05 09:55:42.822   652   644 D SurfaceUtils: disconnecting from surface 0x20d1d6d010, reason disconnectFromSurface
+12-05 09:55:42.827   652   707 W cr_MediaCodecBridge: Codec released
+12-05 09:55:42.881   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:55:43.147   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:55:43.147   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:55:43.147   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:55:43.395  1331  1331 W sh      : type=1400 audit(0.0:206503): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:43.678   652   707 I cr_MediaCodecBridge: create MediaCodec video decoder, mime video/avc, decoder name OMX.Nvidia.h264.decode, block_model=false
+12-05 09:55:43.683   652  1343 I OMXClient: IOmx service obtained
+12-05 09:55:43.684  3490 12010 I OMXMaster: makeComponentInstance(OMX.Nvidia.h264.decode) in omx@1.0-service process
+12-05 09:55:43.711   652  1341 I MediaCodec: MediaCodec will operate in async mode
+12-05 09:55:43.713   652  1341 D SurfaceUtils: connecting to surface 0x20d1d6d010, reason connectToSurface
+12-05 09:55:43.713   652  1341 I MediaCodec: [OMX.Nvidia.h264.decode] setting surface generation to 667672
+12-05 09:55:43.713   652  1341 D SurfaceUtils: disconnecting from surface 0x20d1d6d010, reason connectToSurface(reconnect)
+12-05 09:55:43.713   652  1341 D SurfaceUtils: connecting to surface 0x20d1d6d010, reason connectToSurface(reconnect)
+12-05 09:55:43.714  3490 12010 D NvOsDebugPrintf: NVX_IndexParamAllocateNativeHandle : Using Native Handles
+12-05 09:55:43.715  3490  1344 D NvOsDebugPrintf: NvMMLiteOpen : Block : BlockType = 261 
+12-05 09:55:43.715  3490  1344 D NvOsDebugPrintf: NVMEDIA: NvMMLiteTVMRDecBlockOpen: 3584: NvMMLiteBlockOpen 
+12-05 09:55:43.722  3490  1344 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:55:43.722  3490  1344 D NvOsDebugPrintf: NVMEDIA: Reading vendor.tegra.display-size : status: 0 
+12-05 09:55:43.722  3490  1344 D NvOsDebugPrintf: NVMEDIA: DisplayWidth = 3840, DisplayHeight = 2160 
+12-05 09:55:43.738  3490  1344 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:55:43.738  3490  1344 D NvOsDebugPrintf: NvMMLiteBlockCreate : Block : BlockType = 261 
+12-05 09:55:43.739  3490  1344 D NvOsDebugPrintf: WARNING! HDRStatic info being set, even for non SMPTE 2084 case
+12-05 09:55:43.739  3490  1344 D NvOsDebugPrintf: WARNING! This media may play as non HDR
+12-05 09:55:43.739   652  1343 I ACodec  : Enable timestamp filtering for Video Decoder
+12-05 09:55:43.741  3490 12010 E OMXNodeInstance: getConfig(0x4b7a7a20:Nvidia.h264.decode, ConfigAndroidVendorExtension(0x6f100004)) ERROR: UnsupportedIndex(0x8000101a)
+12-05 09:55:43.741   652  1343 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:55:43.741   652  1343 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:55:43.748   652  1343 D SurfaceUtils: set up nativeWindow 0x20d1d6d010 for 1920x1080, color 0x106, rotation 0, usage 0x2900
+12-05 09:55:43.761  3490  1346 D NvOsDebugPrintf: NVMEDIA: RefreshRate = 59.940000 
+12-05 09:55:43.761  3490  1346 D NvOsDebugPrintf: NVMEDIA: bEnableVideoSmootheningbEnable = 0 
+12-05 09:55:43.761  3490  1346 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 169: BeginSequence  1920x1088, bVPR = 0
+12-05 09:55:43.761  3490  1346 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 516: DecodeBuffers = 4, pnvsi->eCodec = 0
+12-05 09:55:43.763  3490  1346 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 595: Display Resolution : (1920x1080) 
+12-05 09:55:43.764  3490  1346 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 596: Display Aspect Ratio : (1920x1080) 
+12-05 09:55:43.764  3490  1346 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 674: ColorFormat : 5 
+12-05 09:55:43.764  3490  1346 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence:685 ColorSpace = NvColorSpace_YCbCr709
+12-05 09:55:43.764  3490  1346 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 804: SurfaceLayout = 3
+12-05 09:55:43.764  3490  1346 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 942: NumOfSurfaces = 10, InteraceStream = 0, InterlaceEnabled = 0, bSecure = 0, MVC = 0 Semiplanar = 1, bReinit = 1, BitDepthForSurface = 8 LumaBitDepth = 8, ChromaBitDepth = 8, ChromaFormat = 5
+12-05 09:55:43.764  3490  1346 D NvOsDebugPrintf: NVMEDIA: cbBeginSequence: 944: BeginSequence  ColorPrimaries = 1, TransferCharacteristics = 1, MatrixCoefficients = 1
+12-05 09:55:43.764  3490  1346 D NvOsDebugPrintf: Allocating new output: 1920x1088 (x 10), ThumbnailMode = 0
+12-05 09:55:43.764  3490  1346 D NvOsDebugPrintf: 
+12-05 09:55:43.764  3490  1346 D NvOsDebugPrintf:                          bitDepth ========================================> 8 
+12-05 09:55:43.764  3490  1346 D NvOsDebugPrintf:                          NewStreamInfo->bValidMasteringDispData ==========> 0 
+12-05 09:55:43.764  3490  1346 D NvOsDebugPrintf:                          bAllowClientValues ==============================> 0 
+12-05 09:55:43.764  3490  1346 D NvOsDebugPrintf:                          NewStreamInfo->bValidContentLightLevelInfo ======> 0 
+12-05 09:55:43.764  3490  1346 D NvOsDebugPrintf: OPENMAX: HandleNewStreamFormat: 3614: Send OMX_EventPortSettingsChanged: nFrameWidth = 1920, nFrameHeight = 1080 
+12-05 09:55:43.764   652  1343 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:55:43.764   652  1343 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:55:43.766   652  1343 D SurfaceUtils: set up nativeWindow 0x20d1d6d010 for 1920x1080, color 0x146, rotation 0, usage 0x2900
+12-05 09:55:43.786   652  1343 I ACodec  : Get OMX_IndexConfigScale: 0x10000/0x10000
+12-05 09:55:43.786   652  1343 I ACodec  : Scaled Width is 1920, height is 1080
+12-05 09:55:43.787  3490  1346 D NvOsDebugPrintf: NVMEDIA: FrameRate = 59 
+12-05 09:55:44.146  3490  1346 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:44.178  3647  3675 I MediaFocusControl: requestAudioFocus() from uid/pid 10114/652 clientId=android.media.AudioManager@ee69d61org.chromium.content.browser.AudioFocusDelegate@62ac086 callingPack=computer.bix.materialious req=1 flags=0x0 sdk=36
+12-05 09:55:45.375  1370  1370 W sh      : type=1400 audit(0.0:206505): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:46.128  3490  1346 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:47.307  1395  1395 W sh      : type=1400 audit(0.0:206507): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:47.319  1395  1395 W sh      : type=1400 audit(0.0:206508): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:48.187  3490  1346 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:49.283  1415  1415 W sh      : type=1400 audit(0.0:206509): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:50.154  3490  1346 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:51.279  1432  1432 W sh      : type=1400 audit(0.0:206511): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:52.186  3490  1346 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:53.279  1451  1451 W sh      : type=1400 audit(0.0:206513): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:54.136  3490  1346 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:55.279  1470  1470 W sh      : type=1400 audit(0.0:206515): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:55.283  1470  1470 W sh      : type=1400 audit(0.0:206516): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:56.144  3490  1346 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:57.275  1488  1488 W sh      : type=1400 audit(0.0:206517): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:55:58.159  3490  1346 D NvOsDebugPrintf: NVMEDIA: FrameRate(for last 120 frames) = 59.940180, AvgFrameRate = 59.940180 
+12-05 09:55:59.279  1505  1505 W sh      : type=1400 audit(0.0:206519): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0

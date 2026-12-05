@@ -1,0 +1,185 @@
+2026-12-05T17:37:53.328+00:00 warning No available adapters.
+2026-12-05T17:37:53.770+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:37:53.773+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:37:53.773+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:37:54.473+00:00 debug [SABR] Stream protection status: 1
+2026-12-05T17:37:55.637+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T17:37:55.643+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T17:38:14.216+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T17:38:14.216+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T17:38:14.216+00:00 error [playback] playback paused without a viewer action; checking for a stall
+2026-12-05T17:38:14.216+00:00 warning No available adapters.
+2026-12-05T17:38:14.216+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:38:14.216+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:38:14.216+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:38:14.216+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:38:30.886+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T17:38:30.886+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T17:38:30.886+00:00 warning No available adapters.
+2026-12-05T17:38:35.912+00:00 error [playback] stall: picture not updating for 21s while the clock runs (t=60.7, frames=251, seeking=false)
+2026-12-05T17:38:35.912+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T17:38:35.912+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T17:38:38.076+00:00 warning No available adapters.
+2026-12-05T17:38:38.548+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:38:38.548+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:38:38.548+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:38:38.609+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:38:50.014+00:00 error [playback] playback paused without a viewer action; checking for a stall
+2026-12-05T17:39:00.689+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T17:39:00.689+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T17:39:01.690+00:00 warning No available adapters.
+2026-12-05T17:39:09.689+00:00 error [playback] stall: picture not updating for 21s while the clock runs (t=60.6, frames=297, seeking=false)
+2026-12-05T17:39:09.689+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T17:39:09.689+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T17:39:11.815+00:00 warning No available adapters.
+2026-12-05T17:39:12.244+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:39:12.245+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:39:12.245+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:39:12.316+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:39:19.019+00:00 error [playback] playback paused without a viewer action; checking for a stall
+2026-12-05T17:39:33.528+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T17:39:33.528+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T17:39:34.394+00:00 warning No available adapters.
+2026-12-05T17:39:42.528+00:00 error [playback] stall: picture not updating for 21s while the clock runs (t=60.7, frames=300, seeking=false)
+2026-12-05T17:39:42.528+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T17:39:42.528+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T17:39:44.640+00:00 warning No available adapters.
+2026-12-05T17:39:45.084+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:39:45.087+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:39:45.087+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:39:45.152+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:40:06.240+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T17:40:06.242+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T17:40:07.241+00:00 warning No available adapters.
+2026-12-05T17:40:15.241+00:00 error [playback] stall: picture not updating for 21s while the clock runs (t=60.7, frames=300, seeking=false)
+2026-12-05T17:40:15.241+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T17:40:15.242+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T17:40:17.382+00:00 warning No available adapters.
+2026-12-05T17:40:17.831+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:40:17.832+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:40:17.834+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:40:17.910+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:40:30.337+00:00 warning [Player] Playback stalled, recovery attempt 3
+2026-12-05T17:40:30.337+00:00 error [playback] stall recovery attempt 3 of 4
+2026-12-05T17:40:30.337+00:00 error [playback] stall: lowering the picture to 480p and reloading at the same point
+2026-12-05T17:40:30.337+00:00 error [playback] playback paused without a viewer action; checking for a stall
+2026-12-05T17:40:30.337+00:00 warning No available adapters.
+2026-12-05T17:40:30.337+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:40:30.337+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:40:30.337+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:40:30.337+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:40:48.438+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T17:40:48.442+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T17:40:49.398+00:00 warning No available adapters.
+2026-12-05T17:40:57.439+00:00 error [playback] stall: picture not updating for 21s while the clock runs (t=60.6, frames=247, seeking=false)
+2026-12-05T17:40:57.439+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T17:40:57.441+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T17:40:58.598+00:00 debug [SABR] Stream protection status: 1
+2026-12-05T17:41:00.185+00:00 warning No available adapters.
+2026-12-05T17:41:00.909+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:41:00.909+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:41:00.913+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:41:00.980+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:41:21.064+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T17:41:21.064+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T17:41:22.079+00:00 warning No available adapters.
+2026-12-05T17:41:30.063+00:00 error [playback] stall: picture not updating for 21s while the clock runs (t=60.6, frames=248, seeking=false)
+2026-12-05T17:41:30.064+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T17:41:30.066+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T17:41:32.248+00:00 warning No available adapters.
+2026-12-05T17:41:32.680+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:41:32.682+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:41:32.682+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:41:32.757+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:41:53.825+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T17:41:53.825+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T17:41:54.802+00:00 warning No available adapters.
+2026-12-05T17:42:02.824+00:00 error [playback] stall: picture not updating for 21s while the clock runs (t=60.8, frames=303, seeking=false)
+2026-12-05T17:42:02.824+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T17:42:02.824+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T17:42:04.830+00:00 warning No available adapters.
+2026-12-05T17:42:05.257+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:42:05.259+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:42:05.259+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:42:05.330+00:00 debug [SABR] Stream protection status: 1
+2026-12-05T17:42:24.206+00:00 warning [Player] Playback stalled, recovery attempt 3
+2026-12-05T17:42:24.206+00:00 error [playback] stall recovery attempt 3 of 4
+2026-12-05T17:42:24.206+00:00 error [playback] stall: lowering the picture to 360p and reloading at the same point
+2026-12-05T17:42:24.206+00:00 error [playback] playback paused without a viewer action; checking for a stall
+2026-12-05T17:42:24.206+00:00 warning No available adapters.
+2026-12-05T17:42:24.206+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:42:24.206+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:42:24.206+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:42:24.206+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:42:41.233+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T17:42:41.233+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T17:42:41.233+00:00 warning No available adapters.
+2026-12-05T17:42:46.883+00:00 error [playback] stall: picture not updating for 21s while the clock runs (t=60.6, frames=247, seeking=false)
+2026-12-05T17:42:46.883+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T17:42:46.883+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T17:42:48.494+00:00 warning No available adapters.
+2026-12-05T17:42:48.943+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:42:48.944+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:42:48.944+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:42:49.021+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:43:02.777+00:00 warning [Player] Playback stalled, recovery attempt 3
+2026-12-05T17:43:02.777+00:00 error [playback] stall recovery attempt 3 of 4
+2026-12-05T17:43:02.777+00:00 error [playback] stall: lowering the picture to 480p and reloading at the same point
+2026-12-05T17:43:02.777+00:00 error [playback] playback paused without a viewer action; checking for a stall
+2026-12-05T17:43:02.777+00:00 warning No available adapters.
+2026-12-05T17:43:02.777+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:43:02.778+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:43:02.778+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:43:02.778+00:00 debug [SABR] Stream protection status: 2

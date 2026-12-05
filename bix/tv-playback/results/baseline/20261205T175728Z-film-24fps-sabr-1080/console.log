@@ -1,0 +1,48 @@
+2026-12-05T17:57:38.536+00:00 warning No available adapters.
+2026-12-05T17:57:38.863+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:57:38.864+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:57:38.864+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:57:39.016+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:58:42.046+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T17:58:42.046+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T17:58:43.046+00:00 warning No available adapters.
+2026-12-05T17:58:51.046+00:00 error [playback] stall: picture not updating for 21s while the clock runs (t=63.3, frames=1242, seeking=false)
+2026-12-05T17:58:51.046+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T17:58:51.046+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T17:58:52.835+00:00 warning No available adapters.
+2026-12-05T17:58:53.086+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:58:53.091+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:58:53.091+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:58:53.159+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:59:56.220+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T17:59:56.220+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T17:59:57.218+00:00 warning No available adapters.
+2026-12-05T18:00:05.221+00:00 error [playback] stall: picture not updating for 21s while the clock runs (t=63.3, frames=1242, seeking=false)
+2026-12-05T18:00:05.221+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T18:00:05.221+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T18:00:06.693+00:00 warning No available adapters.
+2026-12-05T18:00:06.902+00:00 error [Player] sabr playback failed: Error: No DASH manifest was provided for this video
+    at Cr (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:12:21135)
+    at async wr (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:12:22418)
+    at async Sr (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:12:20040)
+2026-12-05T18:00:06.902+00:00 error [playback] sabr playback failed: No DASH manifest was provided for this video
+2026-12-05T18:00:06.915+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T18:00:06.924+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T18:00:06.924+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T18:01:00.458+00:00 error Player error: U
+2026-12-05T18:01:00.462+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T18:01:00.462+00:00 error Streaming failure: U
+2026-12-05T18:01:00.464+00:00 error Streaming failure: U
+2026-12-05T18:02:40.913+00:00 error [playback] playback paused without a viewer action; checking for a stall

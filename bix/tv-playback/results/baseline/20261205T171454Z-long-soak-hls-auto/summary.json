@@ -1,0 +1,310 @@
+{
+ "video": "long-soak",
+ "video_id": "ZjWPkOHk_BM",
+ "fresh": true,
+ "mode": "hls-auto",
+ "mode_what": "The current default on Android TV: YouTube's HLS manifest (VOD with an HLS URL), quality Auto",
+ "label": "baseline",
+ "build": "1.18.35-bix.202612051632-webviewdebug",
+ "started_utc": "20261205T171454Z",
+ "start_s": 1.0,
+ "cdp": true,
+ "sponsorblock_segments": {
+  "skipped_categories": [
+   {
+    "category": "intro",
+    "start": 21.26,
+    "end": 26.36
+   },
+   {
+    "category": "sponsor",
+    "start": 628.19,
+    "end": 709.4
+   },
+   {
+    "category": "intro",
+    "start": 740.94,
+    "end": 746.01
+   },
+   {
+    "category": "sponsor",
+    "start": 1421.68,
+    "end": 1539.5
+   },
+   {
+    "category": "sponsor",
+    "start": 3896.95,
+    "end": 4095.09
+   },
+   {
+    "category": "outro",
+    "start": 4479.91,
+    "end": 4487.67
+   }
+  ],
+  "not_skipped_categories": []
+ },
+ "error": null,
+ "playback_log": {
+  "lines": 49,
+  "stall_lines": 5,
+  "recovery_attempts": 3,
+  "jerky_lines": 0,
+  "playback_failed": 1,
+  "paused_without_viewer": 1,
+  "proxy_http_errors": 0
+ },
+ "logcat_lines_kept": 257,
+ "cpu": {
+  "device_busy_avg": 17.8,
+  "device_busy_max": 94.0,
+  "app_avg": 11.3,
+  "renderer_avg": 33.5,
+  "media.codec_avg": 0.0,
+  "mediaserver_avg": 0.0,
+  "surfaceflinger_avg": 3.4,
+  "mem_avail_min_mb": 1093,
+  "max_temp_c": 0
+ },
+ "result": "FAIL",
+ "reasons": [
+  "1 stall(s): 1 buffering episode(s), 0 Shaka stall detection(s)",
+  "1 freeze(s) >= 1.5s seen by the harness (longest 237.0s)",
+  "rebuffering 237.13s >= 1.0s",
+  "error UI shown: refresh Retry",
+  "codec not hardware-decodable on the Shield: av01",
+  "SponsorBlock: 1 missed",
+  "played 62.9s of media in 300.0s of wall time"
+ ],
+ "startup_s": 5.46,
+ "stalls": 1,
+ "buffering_episodes": 1,
+ "shaka_stalls_detected": 0,
+ "freezes": [
+  {
+   "at_ct": 64.07,
+   "length_s": 237.0,
+   "until_end": true
+  }
+ ],
+ "rebuffer_s": 237.13,
+ "max_jump_s": 0.01,
+ "jumps": [],
+ "backwards": [],
+ "unasked_pauses": 0,
+ "screensavers": 0,
+ "dropped_pct": 0.37,
+ "popup_seen": true,
+ "popup_texts": [
+  "refresh Retry",
+  "refresh Retry Playback failed The YouTube SABR stream could not be played. The playback session or video source may have expired. No DASH manifest was provided "
+ ],
+ "video_codecs": [
+  "av01",
+  "avc1"
+ ],
+ "heights": [
+  144,
+  360,
+  480,
+  720,
+  1080
+ ],
+ "variants_seen": [
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 1100645,
+   "frameRate": 30,
+   "height": 720,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.05M.08",
+   "width": 1280
+  },
+  {
+   "audioCodec": "opus",
+   "bandwidth": 1050870,
+   "frameRate": 30,
+   "height": 720,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.05M.08",
+   "width": 1280
+  },
+  {
+   "audioCodec": "opus",
+   "bandwidth": 140597,
+   "frameRate": 30,
+   "height": 144,
+   "mimeType": "video/mp4",
+   "videoCodec": "avc1.4D400C",
+   "width": 256
+  },
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 1100644,
+   "frameRate": 30,
+   "height": 720,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.05M.08",
+   "width": 1280
+  },
+  {
+   "audioCodec": "opus",
+   "bandwidth": 607372,
+   "frameRate": 30,
+   "height": 480,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.04M.08",
+   "width": 854
+  },
+  {
+   "audioCodec": "opus",
+   "bandwidth": 2096372,
+   "frameRate": 30,
+   "height": 1080,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.08M.08",
+   "width": 1920
+  },
+  {
+   "audioCodec": "opus",
+   "bandwidth": 2115076,
+   "frameRate": 30,
+   "height": 1080,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.08M.08",
+   "width": 1920
+  },
+  {
+   "audioCodec": "opus",
+   "bandwidth": 1032170,
+   "frameRate": 30,
+   "height": 720,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.05M.08",
+   "width": 1280
+  },
+  {
+   "audioCodec": "opus",
+   "bandwidth": 307636,
+   "frameRate": 30,
+   "height": 360,
+   "mimeType": "video/mp4",
+   "videoCodec": "avc1.4D401E",
+   "width": 640
+  },
+  {
+   "audioCodec": "opus",
+   "bandwidth": 542272,
+   "frameRate": 30,
+   "height": 480,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.04M.08",
+   "width": 854
+  },
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 209072,
+   "frameRate": 30,
+   "height": 144,
+   "mimeType": "video/mp4",
+   "videoCodec": "avc1.4D400C",
+   "width": 256
+  },
+  {
+   "audioCodec": "opus",
+   "bandwidth": 140593,
+   "frameRate": 30,
+   "height": 144,
+   "mimeType": "video/mp4",
+   "videoCodec": "avc1.4D400C",
+   "width": 256
+  },
+  {
+   "audioCodec": "opus",
+   "bandwidth": 159296,
+   "frameRate": 30,
+   "height": 144,
+   "mimeType": "video/mp4",
+   "videoCodec": "avc1.4D400C",
+   "width": 256
+  },
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 209071,
+   "frameRate": 30,
+   "height": 144,
+   "mimeType": "video/mp4",
+   "videoCodec": "avc1.4D400C",
+   "width": 256
+  },
+  {
+   "audioCodec": "opus",
+   "bandwidth": 542271,
+   "frameRate": 30,
+   "height": 480,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.04M.08",
+   "width": 854
+  },
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 2164850,
+   "frameRate": 30,
+   "height": 1080,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.08M.08",
+   "width": 1920
+  },
+  {
+   "audioCodec": "opus",
+   "bandwidth": 2180176,
+   "frameRate": 30,
+   "height": 1080,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.08M.08",
+   "width": 1920
+  }
+ ],
+ "manifest": [
+  "dash-data (SABR)"
+ ],
+ "media_played_s": 62.9,
+ "measured_wall_s": 300.0,
+ "planned_s": 300,
+ "ended": false,
+ "sponsorblock": {
+  "segments_total": 6,
+  "reached": [
+   {
+    "category": "intro",
+    "start": 21.26,
+    "end": 26.36
+   }
+  ],
+  "missed": [
+   {
+    "category": "intro",
+    "start": 21.26,
+    "end": 26.36
+   }
+  ],
+  "bad_landing": [],
+  "extra_skips": [],
+  "wrong_category_skips": [],
+  "log_skips": [],
+  "log_disagrees": [],
+  "app_segment_counts": [
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   }
+  ],
+  "verdict": "0/1 ok FAIL",
+  "ok": false
+ },
+ "skips_seen": []
+}

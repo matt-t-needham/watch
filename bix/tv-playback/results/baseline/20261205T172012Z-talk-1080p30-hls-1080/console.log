@@ -1,0 +1,45 @@
+2026-12-05T17:20:51.627+00:00 warning No available adapters.
+2026-12-05T17:20:51.960+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:20:51.960+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:20:51.960+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:20:52.274+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:20:53.432+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T17:20:53.432+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T17:20:55.423+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T17:20:55.423+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T17:20:57.356+00:00 warning No available adapters.
+2026-12-05T17:20:57.627+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:20:57.636+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:20:57.636+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:20:57.696+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:21:15.425+00:00 error [Player] Stall recovery failed: Error: Stall recovery step timed out
+    at https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:12:19231
+2026-12-05T17:21:16.762+00:00 warning [Player] Playback stalled, recovery attempt 3
+2026-12-05T17:21:16.762+00:00 error [playback] stall recovery attempt 3 of 4
+2026-12-05T17:21:16.766+00:00 error [playback] stall: lowering the picture to 720p and reloading at the same point
+2026-12-05T17:21:18.901+00:00 warning No available adapters.
+2026-12-05T17:21:19.146+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:21:19.147+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:21:19.147+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:21:19.214+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:21:36.765+00:00 error [Player] Stall recovery failed: Error: Stall recovery step timed out
+    at https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:12:19231
+2026-12-05T17:21:38.261+00:00 warning [Player] Playback stalled, recovery attempt 4
+2026-12-05T17:21:38.264+00:00 error [playback] stall recovery attempt 4 of 4
+2026-12-05T17:21:38.305+00:00 error [Player] stall playback failed: Error: Likely cause: the video server stopped answering the stream. Try Retry, or start the video again from the grid. A lower quality in the player settings can also help.
+    at Sr (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:12:20081)
+    at br (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:12:19163)
+2026-12-05T17:21:38.305+00:00 error [playback] stall playback failed: Likely cause: the video server stopped answering the stream. Try Retry, or start the video again from the grid. A lower quality in the player settings can also help.
+2026-12-05T17:21:53.345+00:00 error [playback] playback paused without a viewer action; checking for a stall

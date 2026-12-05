@@ -142,6 +142,14 @@
 	});
 
 	onMount(async () => {
+		// bix: test builds only (BIX_WEBVIEW_DEBUG=1): the TV playback harness
+		// (bix/tv-playback/) switches playback settings over CDP. Release builds drop this.
+		if (import.meta.env.VITE_BIX_PLAYBACK_DEBUG === '1') {
+			import('#lib/player/bixPlaybackDebug')
+				.then(({ exposeSettings }) => exposeSettings())
+				.catch((error) => console.error('bix playback debug hook failed:', error));
+		}
+
 		await ui();
 
 		if (Capacitor.getPlatform() === 'android') {

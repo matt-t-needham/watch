@@ -25,7 +25,8 @@ input after the start. It passes when:
 |---|---|---|
 | Stalls after first frame | Shaka `stallsDetected` + `buffering` events | 0 |
 | Time spent rebuffering | Shaka `bufferingTime` minus startup | < 1 s |
-| Jumps | `currentTime` against wall clock, sampled every 1 s | no step > 0.5 s, no backwards step |
+| Jumps | `currentTime` against wall clock, sampled every 1 s | no step > 0.5 s, no backwards step, except SponsorBlock skips |
+| SponsorBlock | segments from the SponsorBlock API for the video, against `currentTime` and the app's SponsorBlock log | every sponsor, self-promo, interaction, intro and outro segment the run reaches (those five set to automatic skip on the account; preview, filler and music_offtopic off) is skipped automatically, landing within 1 s of its end; nothing outside a segment is skipped |
 | Dropped frames | `getVideoPlaybackQuality()` | < 0.5 % of decoded frames |
 | Startup (button press to first frame) | harness timestamps | < 8 s |
 | Error popup | DOM check + console | never shown |
@@ -35,9 +36,14 @@ The whole matrix passes when every run passes twice in a row.
 
 ## Test matrix
 
-- **Videos (5):** a 1080p30 talk, a 1080p60 game capture, a 4K source, a 24 fps
-  film trailer and a long (>1 h) video for a seek-free soak. Fixed IDs, kept in
-  the harness config.
+- **Videos:** five categories: a 1080p30 talk, a 1080p60 game capture, a 4K
+  source, a 24 fps film and a long (>1 h) video for a seek-free soak. Each
+  category is a pool of at least 8 IDs in the harness config. Every run uses a
+  video the TV hasn't played yet (tracked in a used-ID log), because something in
+  the pipeline may cache a video and flatter a repeat. "Passes twice in a row"
+  means two different fresh videos.
+- **Cache check:** one video played twice back to back, to measure whether a
+  repeat plays better.
 - **Playback modes:** each mode the app offers (proxied/unproxied video, auto
   vs fixed quality, and any others found while building the harness).
 - **Builds:** current fork (baseline), stock upstream APK of the same version

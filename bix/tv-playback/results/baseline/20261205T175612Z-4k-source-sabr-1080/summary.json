@@ -1,0 +1,117 @@
+{
+ "video": "4k-source",
+ "video_id": "MyKBgrNhHS4",
+ "fresh": true,
+ "mode": "sabr-1080",
+ "mode_what": "SABR/DASH path, default quality fixed at 1080p",
+ "label": "baseline",
+ "build": "1.18.35-bix.202612051632-webviewdebug",
+ "started_utc": "20261205T175612Z",
+ "start_s": 67.0,
+ "cdp": true,
+ "sponsorblock_segments": {
+  "skipped_categories": [
+   {
+    "category": "sponsor",
+    "start": 90.6,
+    "end": 151.26
+   }
+  ],
+  "not_skipped_categories": []
+ },
+ "error": "no first frame within 60s of the press",
+ "playback_log": {
+  "lines": 9,
+  "stall_lines": 6,
+  "recovery_attempts": 4,
+  "jerky_lines": 0,
+  "playback_failed": 1,
+  "paused_without_viewer": 0,
+  "proxy_http_errors": 0
+ },
+ "logcat_lines_kept": 69,
+ "cpu": {
+  "device_busy_avg": 36.2,
+  "device_busy_max": 61.2,
+  "app_avg": 35.0,
+  "renderer_avg": 49.2,
+  "media.codec_avg": 0.0,
+  "mediaserver_avg": 0.0,
+  "surfaceflinger_avg": 12.3,
+  "mem_avail_min_mb": 1193,
+  "max_temp_c": 0
+ },
+ "result": "FAIL",
+ "reasons": [
+  "no first frame within 60s of the press",
+  "no first frame: playback never started",
+  "error UI shown: refresh Retry"
+ ],
+ "startup_s": null,
+ "stalls": 0,
+ "buffering_episodes": 0,
+ "shaka_stalls_detected": 0,
+ "freezes": [],
+ "rebuffer_s": null,
+ "max_jump_s": 0.0,
+ "jumps": [],
+ "backwards": [],
+ "unasked_pauses": 0,
+ "screensavers": 0,
+ "dropped_pct": null,
+ "popup_seen": true,
+ "popup_texts": [
+  "refresh Retry",
+  "refresh Retry Playback failed Playback stopped: the picture stopped updating while the video kept running. Likely cause: the video server stopped answering the "
+ ],
+ "video_codecs": [
+  "vp9"
+ ],
+ "heights": [
+  1080
+ ],
+ "variants_seen": [
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 2582717,
+   "frameRate": 25,
+   "height": 1080,
+   "mimeType": "video/webm",
+   "videoCodec": "vp9",
+   "width": 1920
+  }
+ ],
+ "manifest": [
+  "dash-data (SABR)"
+ ],
+ "media_played_s": 0,
+ "measured_wall_s": 0,
+ "planned_s": 300,
+ "ended": false,
+ "sponsorblock": {
+  "segments_total": 1,
+  "reached": [],
+  "missed": [],
+  "bad_landing": [],
+  "extra_skips": [],
+  "wrong_category_skips": [],
+  "log_skips": [],
+  "log_disagrees": [],
+  "app_segment_counts": [
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   }
+  ],
+  "verdict": "n/a (no playback)"
+ },
+ "skips_seen": []
+}

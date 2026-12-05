@@ -1,0 +1,117 @@
+{
+ "video": "talk-1080p30",
+ "video_id": "ljIjq9KbfMo",
+ "fresh": true,
+ "mode": "hls-auto",
+ "mode_what": "The current default on Android TV: YouTube's HLS manifest (VOD with an HLS URL), quality Auto",
+ "label": "baseline",
+ "build": "1.18.35-bix.202612051632-webviewdebug",
+ "started_utc": "20261205T180410Z",
+ "start_s": 1.0,
+ "cdp": true,
+ "sponsorblock_segments": {
+  "skipped_categories": [],
+  "not_skipped_categories": []
+ },
+ "error": null,
+ "playback_log": {
+  "lines": 5,
+  "stall_lines": 3,
+  "recovery_attempts": 2,
+  "jerky_lines": 0,
+  "playback_failed": 0,
+  "paused_without_viewer": 0,
+  "proxy_http_errors": 0
+ },
+ "logcat_lines_kept": 113,
+ "cpu": {
+  "device_busy_avg": 43.1,
+  "device_busy_max": 93.8,
+  "app_avg": 29.6,
+  "renderer_avg": 94.5,
+  "media.codec_avg": 0.0,
+  "mediaserver_avg": 0.0,
+  "surfaceflinger_avg": 7.0,
+  "mem_avail_min_mb": 1049,
+  "max_temp_c": 0
+ },
+ "result": "FAIL",
+ "reasons": [
+  "1 backwards step(s)",
+  "3 stall(s): 3 buffering episode(s), 0 Shaka stall detection(s)",
+  "1 freeze(s) >= 1.5s seen by the harness (longest 25.0s)",
+  "codec not hardware-decodable on the Shield: av01",
+  "played 36.0s of media in 120.1s of wall time"
+ ],
+ "startup_s": 5.05,
+ "stalls": 3,
+ "buffering_episodes": 3,
+ "shaka_stalls_detected": 0,
+ "freezes": [
+  {
+   "at_ct": 59.65,
+   "length_s": 25.0
+  }
+ ],
+ "rebuffer_s": 0.09,
+ "max_jump_s": 58.58,
+ "jumps": [],
+ "backwards": [
+  {
+   "at_ct": 59.65,
+   "step_s": -58.58
+  }
+ ],
+ "unasked_pauses": 0,
+ "screensavers": 0,
+ "dropped_pct": 0.0,
+ "popup_seen": false,
+ "popup_texts": [],
+ "video_codecs": [
+  "av01"
+ ],
+ "heights": [
+  1080
+ ],
+ "variants_seen": [
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 1365515,
+   "frameRate": 30,
+   "height": 1080,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.08M.08",
+   "width": 1920
+  }
+ ],
+ "manifest": [
+  "dash-data (SABR)"
+ ],
+ "media_played_s": 36.0,
+ "measured_wall_s": 120.1,
+ "planned_s": 120,
+ "ended": false,
+ "sponsorblock": {
+  "segments_total": 0,
+  "reached": [],
+  "missed": [],
+  "bad_landing": [],
+  "extra_skips": [],
+  "wrong_category_skips": [],
+  "log_skips": [],
+  "log_disagrees": [],
+  "app_segment_counts": [
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   }
+  ],
+  "verdict": "n/a (no segment in the run)",
+  "ok": true
+ },
+ "skips_seen": []
+}

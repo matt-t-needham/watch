@@ -1,0 +1,83 @@
+2026-12-05T17:06:41.598+00:00 warning [YOUTUBEJS][Parser]: Q: StructuredDescriptionChannelLockup not found!
+This is a bug, want to help us fix it? Follow the instructions at https://github.com/LuanRT/YouTube.js/blob/main/docs/updating-the-parser.md or report it at https://github.com/LuanRT/YouTube.js/issues!
+Introspected and JIT generated this class in the meantime:
+class StructuredDescriptionChannelLockup extends YTNode {
+  static type = 'StructuredDescriptionChannelLockup';
+
+  thumbnail: Thumbnail[];
+  title: Text;
+  subscriber_count_text: Text;
+  disable_navigation_endpoint: boolean;
+  thumbnail_width: number;
+  max_lines_title: number;
+  max_lines_subscriber_count_text: number;
+  author: Author;
+
+  constructor(data: RawNode) {
+    super();
+    this.thumbnail = Thumbnail.fromResponse(data.thumbnail);
+    this.title = new Text(data.title);
+    this.subscriber_count_text = new Text(data.subscriberCountText);
+    this.disable_navigation_endpoint = data.disableNavigationEndpoint;
+    this.thumbnail_width = data.thumbnailWidth;
+    this.max_lines_title = data.maxLinesTitle;
+    this.max_lines_subscriber_count_text = data.maxLinesSubscriberCountText;
+    this.author = new Author(data.navigationEndpoint, undefined);
+  }
+}
+
+    at hx (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:17:16970)
+    at Nb (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:13:247311)
+    at Pb (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:13:248054)
+    at X (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:17:23932)
+    at new Zf (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:13:91752)
+    at X (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:17:24221)
+    at Z (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:17:24417)
+    at new ud (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:13:50306)
+    at X (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:17:24221)
+    at Z (https://www.youtube.com/_app/immutable/chunks/D675mM7z.js:17:24417)
+2026-12-05T17:06:43.160+00:00 warning No available adapters.
+2026-12-05T17:06:43.545+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:06:43.549+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:06:43.549+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:06:43.779+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:06:44.823+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T17:06:44.823+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T17:06:45.825+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T17:06:45.825+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T17:06:47.747+00:00 warning No available adapters.
+2026-12-05T17:06:48.129+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:06:48.131+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:06:48.131+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:06:48.271+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:07:05.830+00:00 error [Player] Stall recovery failed: Error: Stall recovery step timed out
+    at https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:12:19231
+2026-12-05T17:07:07.347+00:00 warning [Player] Playback stalled, recovery attempt 3
+2026-12-05T17:07:07.348+00:00 error [playback] stall recovery attempt 3 of 4
+2026-12-05T17:07:07.351+00:00 error [playback] stall: lowering the picture to 720p and reloading at the same point
+2026-12-05T17:07:09.575+00:00 warning No available adapters.
+2026-12-05T17:07:09.868+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:07:09.869+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:07:09.869+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:07:09.938+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:07:27.353+00:00 error [Player] Stall recovery failed: Error: Stall recovery step timed out
+    at https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:12:19231
+2026-12-05T17:07:29.004+00:00 warning [Player] Playback stalled, recovery attempt 4
+2026-12-05T17:07:29.004+00:00 error [playback] stall recovery attempt 4 of 4
+2026-12-05T17:07:29.004+00:00 error [Player] stall playback failed: Error: Likely cause: the video server stopped answering the stream. Try Retry, or start the video again from the grid. A lower quality in the player settings can also help.
+    at Sr (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:12:20081)
+    at br (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:12:19163)
+2026-12-05T17:07:29.005+00:00 error [playback] stall playback failed: Likely cause: the video server stopped answering the stream. Try Retry, or start the video again from the grid. A lower quality in the player settings can also help.
+2026-12-05T17:07:43.637+00:00 error [playback] playback paused without a viewer action; checking for a stall

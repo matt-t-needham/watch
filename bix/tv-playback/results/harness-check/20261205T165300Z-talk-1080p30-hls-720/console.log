@@ -1,0 +1,24 @@
+2026-12-05T16:53:13.017+00:00 warning No available adapters.
+2026-12-05T16:53:13.495+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T16:53:13.498+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T16:53:13.500+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T16:53:13.788+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T16:53:14.856+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T16:53:14.856+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T16:53:16.846+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T16:53:16.846+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T16:53:19.084+00:00 warning No available adapters.
+2026-12-05T16:53:19.382+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T16:53:19.383+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T16:53:19.424+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T16:53:19.482+00:00 debug [SABR] Stream protection status: 1
+2026-12-05T16:53:22.469+00:00 error [playback] playback paused without a viewer action; checking for a stall
+2026-12-05T16:54:22.594+00:00 error [playback] playback paused without a viewer action; checking for a stall

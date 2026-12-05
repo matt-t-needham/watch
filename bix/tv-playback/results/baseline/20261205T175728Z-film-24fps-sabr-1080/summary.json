@@ -1,0 +1,176 @@
+{
+ "video": "film-24fps",
+ "video_id": "DkdokuYtsZ8",
+ "fresh": true,
+ "mode": "sabr-1080",
+ "mode_what": "SABR/DASH path, default quality fixed at 1080p",
+ "label": "baseline",
+ "build": "1.18.35-bix.202612051632-webviewdebug",
+ "started_utc": "20261205T175728Z",
+ "start_s": 14.0,
+ "cdp": true,
+ "sponsorblock_segments": {
+  "skipped_categories": [
+   {
+    "category": "sponsor",
+    "start": 34.44,
+    "end": 41.67
+   },
+   {
+    "category": "sponsor",
+    "start": 3631.38,
+    "end": 3720.26
+   },
+   {
+    "category": "outro",
+    "start": 3720.11,
+    "end": 3745.68
+   }
+  ],
+  "not_skipped_categories": [
+   {
+    "category": "preview",
+    "start": 0,
+    "end": 287.29
+   },
+   {
+    "category": "filler",
+    "start": 845.59,
+    "end": 849.92
+   },
+   {
+    "category": "filler",
+    "start": 1686.84,
+    "end": 1704
+   }
+  ]
+ },
+ "error": null,
+ "playback_log": {
+  "lines": 11,
+  "stall_lines": 6,
+  "recovery_attempts": 4,
+  "jerky_lines": 0,
+  "playback_failed": 1,
+  "paused_without_viewer": 0,
+  "proxy_http_errors": 0
+ },
+ "logcat_lines_kept": 207,
+ "cpu": {
+  "device_busy_avg": 21.6,
+  "device_busy_max": 82.9,
+  "app_avg": 13.1,
+  "renderer_avg": 42.2,
+  "media.codec_avg": 0.0,
+  "mediaserver_avg": 0.0,
+  "surfaceflinger_avg": 4.1,
+  "mem_avail_min_mb": 1064,
+  "max_temp_c": 0
+ },
+ "result": "FAIL",
+ "reasons": [
+  "1 backwards step(s)",
+  "4 stall(s): 4 buffering episode(s), 0 Shaka stall detection(s)",
+  "2 freeze(s) >= 1.5s seen by the harness (longest 176.0s)",
+  "rebuffering 176.8s >= 1.0s",
+  "error UI shown: refresh Retry",
+  "codec not hardware-decodable on the Shield: av01",
+  "SponsorBlock: 1 missed",
+  "played 49.1s of media in 300.0s of wall time"
+ ],
+ "startup_s": 4.37,
+ "stalls": 4,
+ "buffering_episodes": 4,
+ "shaka_stalls_detected": 0,
+ "freezes": [
+  {
+   "at_ct": 63.34,
+   "length_s": 24.0
+  },
+  {
+   "at_ct": 63.34,
+   "length_s": 176.0,
+   "until_end": true
+  }
+ ],
+ "rebuffer_s": 176.8,
+ "max_jump_s": 49.34,
+ "jumps": [],
+ "backwards": [
+  {
+   "at_ct": 63.34,
+   "step_s": -49.34
+  }
+ ],
+ "unasked_pauses": 0,
+ "screensavers": 0,
+ "dropped_pct": 0.0,
+ "popup_seen": true,
+ "popup_texts": [
+  "refresh Retry",
+  "refresh Retry Playback failed The YouTube SABR stream could not be played. The playback session or video source may have expired. No DASH manifest was provided "
+ ],
+ "video_codecs": [
+  "av01"
+ ],
+ "heights": [
+  1080
+ ],
+ "variants_seen": [
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 2501792,
+   "frameRate": 24,
+   "height": 1080,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.08M.08",
+   "width": 1920
+  }
+ ],
+ "manifest": [
+  "dash-data (SABR)"
+ ],
+ "media_played_s": 49.1,
+ "measured_wall_s": 300.0,
+ "planned_s": 300,
+ "ended": false,
+ "sponsorblock": {
+  "segments_total": 3,
+  "reached": [
+   {
+    "category": "sponsor",
+    "start": 34.44,
+    "end": 41.67
+   }
+  ],
+  "missed": [
+   {
+    "category": "sponsor",
+    "start": 34.44,
+    "end": 41.67
+   }
+  ],
+  "bad_landing": [],
+  "extra_skips": [],
+  "wrong_category_skips": [],
+  "log_skips": [],
+  "log_disagrees": [],
+  "app_segment_counts": [
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   }
+  ],
+  "verdict": "0/1 ok FAIL",
+  "ok": false
+ },
+ "skips_seen": []
+}

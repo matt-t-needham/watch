@@ -17,6 +17,7 @@ import { getInnertube } from '.';
 import { isUnrestrictedPlatform } from '#lib/backend';
 import { webPoTokenMinter } from '#lib/web/youtube/minter';
 import { associateAvatar } from '#lib/thumbnail';
+import { bixDebugForceSabr } from '#lib/player/sabr';
 
 Platform.shim.eval = async (data: Types.BuildScriptResult) => new Function(data.output)();
 
@@ -333,7 +334,11 @@ export async function continueVideoPlayerYTjs(videoId: string): Promise<{
 			dashUri = video.streaming_data.hls_manifest_url
 				? video.streaming_data.hls_manifest_url
 				: `${video.streaming_data.dash_manifest_url}/mpd_version/7`;
-		} else if (Capacitor.getPlatform() === 'android' && video.streaming_data.hls_manifest_url) {
+		} else if (
+			Capacitor.getPlatform() === 'android' &&
+			video.streaming_data.hls_manifest_url &&
+			!bixDebugForceSabr() // bix: test builds only, see bixDebugForceSabr
+		) {
 			// bix experiment: YouTube's HLS manifest for VOD on the TV (see usesHlsForVod).
 			dashUri = video.streaming_data.hls_manifest_url;
 		} else {

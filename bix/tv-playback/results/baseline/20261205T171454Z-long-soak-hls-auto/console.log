@@ -1,0 +1,288 @@
+2026-12-05T17:15:04.579+00:00 warning No available adapters.
+2026-12-05T17:15:04.976+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:15:04.978+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:15:04.978+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:15:05.177+00:00 debug [SABR] Stream protection status: 2
+2026-12-05T17:15:07.215+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T17:15:07.215+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T17:15:07.270+00:00 error [playback] playback paused without a viewer action; checking for a stall
+2026-12-05T17:16:23.207+00:00 warning [Player] Playback stalled, recovery attempt 1
+2026-12-05T17:16:23.209+00:00 error [playback] stall recovery attempt 1 of 4
+2026-12-05T17:16:24.133+00:00 warning No available adapters.
+2026-12-05T17:16:32.219+00:00 error [playback] stall: picture not updating for 21s while the clock runs (t=64.1, frames=1924, seeking=false)
+2026-12-05T17:16:32.219+00:00 warning [Player] Playback stalled, recovery attempt 2
+2026-12-05T17:16:32.219+00:00 error [playback] stall recovery attempt 2 of 4
+2026-12-05T17:16:33.813+00:00 warning No available adapters.
+2026-12-05T17:16:33.960+00:00 error [Player] sabr playback failed: Error: No DASH manifest was provided for this video
+    at Cr (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:12:21135)
+    at async wr (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:12:22418)
+    at async Sr (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:12:20040)
+2026-12-05T17:16:33.960+00:00 error [playback] sabr playback failed: No DASH manifest was provided for this video
+2026-12-05T17:16:33.982+00:00 error Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-12-05T17:16:33.985+00:00 error Sponsorskip errored with: ResponseError: [SponsorBlock] Status code not 200 (401)
+    at Object.a [as statusCheck] (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:6688)
+    at e.SponsorBlock.<anonymous> (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7861)
+    at Generator.next (<anonymous>)
+    at o (https://www.youtube.com/_app/immutable/chunks/BSbIo2Yo.js:10:7001)
+2026-12-05T17:16:33.985+00:00 error [playback] sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+2026-12-05T17:16:38.334+00:00 error Player error: U
+2026-12-05T17:16:38.334+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:38.334+00:00 error Streaming failure: U
+2026-12-05T17:16:40.284+00:00 error Player error: U
+2026-12-05T17:16:40.284+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:40.286+00:00 error Streaming failure: U
+2026-12-05T17:16:40.286+00:00 error Player error: U
+2026-12-05T17:16:40.288+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:40.288+00:00 error Streaming failure: U
+2026-12-05T17:16:40.327+00:00 error Player error: U
+2026-12-05T17:16:40.327+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:40.327+00:00 error Streaming failure: U
+2026-12-05T17:16:40.327+00:00 error Player error: U
+2026-12-05T17:16:40.327+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:40.327+00:00 error Streaming failure: U
+2026-12-05T17:16:44.861+00:00 error Player error: U
+2026-12-05T17:16:44.862+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:44.862+00:00 error Streaming failure: U
+2026-12-05T17:16:44.863+00:00 error Player error: U
+2026-12-05T17:16:44.863+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:44.866+00:00 error Streaming failure: U
+2026-12-05T17:16:45.679+00:00 error Player error: U
+2026-12-05T17:16:45.679+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:45.679+00:00 error Streaming failure: U
+2026-12-05T17:16:45.682+00:00 error Player error: U
+2026-12-05T17:16:45.682+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:45.682+00:00 error Streaming failure: U
+2026-12-05T17:16:45.728+00:00 error Player error: U
+2026-12-05T17:16:45.728+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:45.728+00:00 error Streaming failure: U
+2026-12-05T17:16:45.731+00:00 error Player error: U
+2026-12-05T17:16:45.731+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:45.734+00:00 error Streaming failure: U
+2026-12-05T17:16:46.178+00:00 error Player error: U
+2026-12-05T17:16:46.179+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:46.181+00:00 error Streaming failure: U
+2026-12-05T17:16:46.183+00:00 error Player error: U
+2026-12-05T17:16:46.184+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:46.191+00:00 error Streaming failure: U
+2026-12-05T17:16:46.211+00:00 error Player error: U
+2026-12-05T17:16:46.211+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:46.211+00:00 error Streaming failure: U
+2026-12-05T17:16:46.211+00:00 error Player error: U
+2026-12-05T17:16:46.212+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:46.212+00:00 error Streaming failure: U
+2026-12-05T17:16:47.171+00:00 error Player error: U
+2026-12-05T17:16:47.171+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:47.174+00:00 error Streaming failure: U
+2026-12-05T17:16:47.174+00:00 error Player error: U
+2026-12-05T17:16:47.174+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:47.175+00:00 error Streaming failure: U
+2026-12-05T17:16:47.703+00:00 error Player error: U
+2026-12-05T17:16:47.703+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:47.706+00:00 error Streaming failure: U
+2026-12-05T17:16:47.706+00:00 error Streaming failure: U
+2026-12-05T17:16:47.979+00:00 error Player error: U
+2026-12-05T17:16:47.980+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:47.983+00:00 error Streaming failure: U
+2026-12-05T17:16:47.983+00:00 error Player error: U
+2026-12-05T17:16:47.984+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:47.984+00:00 error Streaming failure: U
+2026-12-05T17:16:48.185+00:00 error Player error: U
+2026-12-05T17:16:48.186+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:48.186+00:00 error Streaming failure: U
+2026-12-05T17:16:48.188+00:00 error Player error: U
+2026-12-05T17:16:48.188+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:48.189+00:00 error Streaming failure: U
+2026-12-05T17:16:48.242+00:00 error Player error: U
+2026-12-05T17:16:48.242+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:48.242+00:00 error Streaming failure: U
+2026-12-05T17:16:48.242+00:00 error Streaming failure: U
+2026-12-05T17:16:48.754+00:00 error Player error: U
+2026-12-05T17:16:48.754+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:48.755+00:00 error Streaming failure: U
+2026-12-05T17:16:48.755+00:00 error Streaming failure: U
+2026-12-05T17:16:48.831+00:00 error Player error: U
+2026-12-05T17:16:48.831+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:48.831+00:00 error Streaming failure: U
+2026-12-05T17:16:48.832+00:00 error Player error: U
+2026-12-05T17:16:48.832+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:48.832+00:00 error Streaming failure: U
+2026-12-05T17:16:49.066+00:00 error Player error: U
+2026-12-05T17:16:49.066+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:49.068+00:00 error Streaming failure: U
+2026-12-05T17:16:49.069+00:00 error Streaming failure: U
+2026-12-05T17:16:50.289+00:00 error Player error: U
+2026-12-05T17:16:50.289+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:50.290+00:00 error Streaming failure: U
+2026-12-05T17:16:50.290+00:00 error Streaming failure: U
+2026-12-05T17:16:50.690+00:00 error Player error: U
+2026-12-05T17:16:50.690+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:50.692+00:00 error Streaming failure: U
+2026-12-05T17:16:50.693+00:00 error Streaming failure: U
+2026-12-05T17:16:51.582+00:00 error Player error: U
+2026-12-05T17:16:51.582+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:51.582+00:00 error Streaming failure: U
+2026-12-05T17:16:51.583+00:00 error Streaming failure: U
+2026-12-05T17:16:51.910+00:00 error Player error: U
+2026-12-05T17:16:51.911+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:51.912+00:00 error Streaming failure: U
+2026-12-05T17:16:51.912+00:00 error Streaming failure: U
+2026-12-05T17:16:54.006+00:00 error Player error: U
+2026-12-05T17:16:54.007+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:54.007+00:00 error Streaming failure: U
+2026-12-05T17:16:54.008+00:00 error Streaming failure: U
+2026-12-05T17:16:59.824+00:00 error Player error: U
+2026-12-05T17:16:59.828+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:16:59.828+00:00 error Streaming failure: U
+2026-12-05T17:16:59.828+00:00 error Streaming failure: U
+2026-12-05T17:17:00.116+00:00 error Player error: U
+2026-12-05T17:17:00.116+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:00.118+00:00 error Streaming failure: U
+2026-12-05T17:17:00.119+00:00 error Streaming failure: U
+2026-12-05T17:17:00.740+00:00 error Player error: U
+2026-12-05T17:17:00.740+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:00.742+00:00 error Streaming failure: U
+2026-12-05T17:17:00.742+00:00 error Streaming failure: U
+2026-12-05T17:17:08.845+00:00 error Player error: U
+2026-12-05T17:17:08.845+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:08.847+00:00 error Streaming failure: U
+2026-12-05T17:17:10.847+00:00 error Player error: U
+2026-12-05T17:17:10.847+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:10.849+00:00 error Streaming failure: U
+2026-12-05T17:17:10.867+00:00 error Player error: U
+2026-12-05T17:17:10.867+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:10.868+00:00 error Streaming failure: U
+2026-12-05T17:17:10.868+00:00 error Player error: U
+2026-12-05T17:17:10.869+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:10.869+00:00 error Streaming failure: U
+2026-12-05T17:17:11.955+00:00 error Player error: U
+2026-12-05T17:17:11.957+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:11.957+00:00 error Streaming failure: U
+2026-12-05T17:17:11.957+00:00 error Streaming failure: U
+2026-12-05T17:17:14.869+00:00 error Player error: U
+2026-12-05T17:17:14.869+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:14.873+00:00 error Streaming failure: U
+2026-12-05T17:17:16.262+00:00 error Player error: U
+2026-12-05T17:17:16.262+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:16.264+00:00 error Streaming failure: U
+2026-12-05T17:17:16.264+00:00 error Player error: U
+2026-12-05T17:17:16.269+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:16.269+00:00 error Streaming failure: U
+2026-12-05T17:17:20.201+00:00 error Player error: U
+2026-12-05T17:17:20.202+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:20.202+00:00 error Streaming failure: U
+2026-12-05T17:17:20.202+00:00 error Player error: U
+2026-12-05T17:17:20.205+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:20.206+00:00 error Streaming failure: U
+2026-12-05T17:17:22.151+00:00 error Player error: U
+2026-12-05T17:17:22.151+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:22.151+00:00 error Streaming failure: U
+2026-12-05T17:17:22.152+00:00 error Player error: U
+2026-12-05T17:17:22.153+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:22.155+00:00 error Streaming failure: U
+2026-12-05T17:17:23.165+00:00 error Player error: U
+2026-12-05T17:17:23.167+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:23.167+00:00 error Streaming failure: U
+2026-12-05T17:17:23.167+00:00 error Player error: U
+2026-12-05T17:17:23.169+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:23.169+00:00 error Streaming failure: U
+2026-12-05T17:17:24.507+00:00 error Player error: U
+2026-12-05T17:17:24.508+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:24.508+00:00 error Streaming failure: U
+2026-12-05T17:17:24.514+00:00 error Player error: U
+2026-12-05T17:17:24.514+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:24.514+00:00 error Streaming failure: U
+2026-12-05T17:17:24.851+00:00 error Player error: U
+2026-12-05T17:17:24.851+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:24.851+00:00 error Streaming failure: U
+2026-12-05T17:17:24.852+00:00 error Player error: U
+2026-12-05T17:17:24.852+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:24.854+00:00 error Streaming failure: U
+2026-12-05T17:17:25.035+00:00 error Player error: U
+2026-12-05T17:17:25.035+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:25.036+00:00 error Streaming failure: U
+2026-12-05T17:17:25.036+00:00 error Player error: U
+2026-12-05T17:17:25.036+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:25.039+00:00 error Streaming failure: U
+2026-12-05T17:17:26.023+00:00 error Player error: U
+2026-12-05T17:17:26.024+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:26.024+00:00 error Streaming failure: U
+2026-12-05T17:17:26.026+00:00 error Player error: U
+2026-12-05T17:17:26.026+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:26.026+00:00 error Streaming failure: U
+2026-12-05T17:17:26.223+00:00 error Player error: U
+2026-12-05T17:17:26.233+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:26.233+00:00 error Streaming failure: U
+2026-12-05T17:17:26.233+00:00 error Player error: U
+2026-12-05T17:17:26.233+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:26.233+00:00 error Streaming failure: U
+2026-12-05T17:17:27.637+00:00 error Player error: U
+2026-12-05T17:17:27.637+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:27.639+00:00 error Streaming failure: U
+2026-12-05T17:17:27.639+00:00 error Streaming failure: U
+2026-12-05T17:17:28.537+00:00 error Player error: U
+2026-12-05T17:17:28.537+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:28.537+00:00 error Streaming failure: U
+2026-12-05T17:17:28.538+00:00 error Player error: U
+2026-12-05T17:17:28.538+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:28.538+00:00 error Streaming failure: U
+2026-12-05T17:17:28.682+00:00 error Player error: U
+2026-12-05T17:17:28.682+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:28.684+00:00 error Streaming failure: U
+2026-12-05T17:17:28.684+00:00 error Player error: U
+2026-12-05T17:17:28.684+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:28.685+00:00 error Streaming failure: U
+2026-12-05T17:17:28.936+00:00 error Player error: U
+2026-12-05T17:17:28.936+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:28.937+00:00 error Streaming failure: U
+2026-12-05T17:17:28.937+00:00 error Streaming failure: U
+2026-12-05T17:17:29.023+00:00 error Player error: U
+2026-12-05T17:17:29.023+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:29.025+00:00 error Streaming failure: U
+2026-12-05T17:17:29.025+00:00 error Streaming failure: U
+2026-12-05T17:17:29.311+00:00 error Player error: U
+2026-12-05T17:17:29.311+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:29.312+00:00 error Streaming failure: U
+2026-12-05T17:17:29.313+00:00 error Streaming failure: U
+2026-12-05T17:17:29.722+00:00 error Player error: U
+2026-12-05T17:17:29.722+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:29.723+00:00 error Streaming failure: U
+2026-12-05T17:17:29.723+00:00 error Streaming failure: U
+2026-12-05T17:17:30.329+00:00 error Player error: U
+2026-12-05T17:17:30.329+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:30.332+00:00 error Streaming failure: U
+2026-12-05T17:17:30.332+00:00 error Streaming failure: U
+2026-12-05T17:17:30.386+00:00 error Player error: U
+2026-12-05T17:17:30.386+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:30.388+00:00 error Streaming failure: U
+2026-12-05T17:17:30.388+00:00 error Streaming failure: U
+2026-12-05T17:17:30.603+00:00 error Player error: U
+2026-12-05T17:17:30.603+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:30.605+00:00 error Streaming failure: U
+2026-12-05T17:17:30.605+00:00 error Streaming failure: U
+2026-12-05T17:17:31.914+00:00 error Player error: U
+2026-12-05T17:17:31.914+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:31.917+00:00 error Streaming failure: U
+2026-12-05T17:17:31.917+00:00 error Streaming failure: U
+2026-12-05T17:17:32.637+00:00 error Player error: U
+2026-12-05T17:17:32.637+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:32.639+00:00 error Streaming failure: U
+2026-12-05T17:17:32.639+00:00 error Streaming failure: U
+2026-12-05T17:17:41.684+00:00 error Player error: U
+2026-12-05T17:17:41.684+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:41.689+00:00 error Streaming failure: U
+2026-12-05T17:17:41.915+00:00 error Player error: U
+2026-12-05T17:17:41.915+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:41.917+00:00 error Streaming failure: U
+2026-12-05T17:17:41.917+00:00 error Streaming failure: U
+2026-12-05T17:17:43.871+00:00 error Player error: U
+2026-12-05T17:17:43.871+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:43.873+00:00 error Streaming failure: U
+2026-12-05T17:17:43.873+00:00 error Streaming failure: U
+2026-12-05T17:17:50.689+00:00 error Player error: U
+2026-12-05T17:17:50.689+00:00 error [playback] player error code=1006 severity=2 category=1: Shaka Error 1006
+2026-12-05T17:17:50.690+00:00 error Streaming failure: U
+2026-12-05T17:20:07.544+00:00 error [playback] playback paused without a viewer action; checking for a stall

@@ -1,0 +1,349 @@
+{
+ "video": "4k-source",
+ "video_id": "8xRp5TQXbH4",
+ "fresh": true,
+ "mode": "sabr-auto",
+ "mode_what": "SABR/DASH path (YouTube.js), forced with the test build's bixDebugPlaybackPath=sabr, quality Auto",
+ "label": "baseline",
+ "build": "1.18.35-bix.202612051632-webviewdebug",
+ "started_utc": "20261205T173743Z",
+ "start_s": 55.0,
+ "cdp": true,
+ "sponsorblock_segments": {
+  "skipped_categories": [
+   {
+    "category": "sponsor",
+    "start": 74.58,
+    "end": 165.92
+   },
+   {
+    "category": "outro",
+    "start": 1155.1,
+    "end": 1158.2
+   }
+  ],
+  "not_skipped_categories": []
+ },
+ "error": null,
+ "playback_log": {
+  "lines": 51,
+  "stall_lines": 38,
+  "recovery_attempts": 21,
+  "jerky_lines": 0,
+  "playback_failed": 0,
+  "paused_without_viewer": 6,
+  "proxy_http_errors": 0
+ },
+ "logcat_lines_kept": 938,
+ "cpu": {
+  "device_busy_avg": 49.0,
+  "device_busy_max": 99.6,
+  "app_avg": 30.4,
+  "renderer_avg": 80.9,
+  "media.codec_avg": 0.0,
+  "mediaserver_avg": 0.0,
+  "surfaceflinger_avg": 5.1,
+  "mem_avail_min_mb": 1044,
+  "max_temp_c": 0
+ },
+ "result": "FAIL",
+ "reasons": [
+  "2 forward jump(s) > 0.5s (largest 55s)",
+  "8 backwards step(s)",
+  "31 stall(s): 31 buffering episode(s), 0 Shaka stall detection(s)",
+  "17 freeze(s) >= 1.5s seen by the harness (longest 26.0s)",
+  "9 pause(s) without input",
+  "dropped frames 38.752% >= 0.5%",
+  "codec not hardware-decodable on the Shield: av01",
+  "SponsorBlock: 4 extra skips",
+  "played -0.2s of media in 294.1s of wall time"
+ ],
+ "startup_s": 5.82,
+ "stalls": 31,
+ "buffering_episodes": 31,
+ "shaka_stalls_detected": 0,
+ "freezes": [
+  {
+   "at_ct": 58.03,
+   "length_s": 14.7
+  },
+  {
+   "at_ct": 60.38,
+   "length_s": 8.5
+  },
+  {
+   "at_ct": 60.73,
+   "length_s": 15.8
+  },
+  {
+   "at_ct": 0,
+   "length_s": 11.5
+  },
+  {
+   "at_ct": 60.57,
+   "length_s": 24.5
+  },
+  {
+   "at_ct": 60.65,
+   "length_s": 26.0
+  },
+  {
+   "at_ct": 58.47,
+   "length_s": 5.6
+  },
+  {
+   "at_ct": 60.67,
+   "length_s": 22.4
+  },
+  {
+   "at_ct": 55,
+   "length_s": 12.3
+  },
+  {
+   "at_ct": 60.63,
+   "length_s": 23.0
+  },
+  {
+   "at_ct": 55,
+   "length_s": 8.8
+  },
+  {
+   "at_ct": 60.61,
+   "length_s": 22.3
+  },
+  {
+   "at_ct": 0,
+   "length_s": 1.9
+  },
+  {
+   "at_ct": 60.77,
+   "length_s": 26.0
+  },
+  {
+   "at_ct": 58.12,
+   "length_s": 13.7
+  },
+  {
+   "at_ct": 59.17,
+   "length_s": 8.3
+  },
+  {
+   "at_ct": 60.58,
+   "length_s": 16.8
+  }
+ ],
+ "rebuffer_s": 0.21,
+ "max_jump_s": 60.73,
+ "jumps": [
+  {
+   "at_ct": 0,
+   "step_s": 55
+  },
+  {
+   "at_ct": 0,
+   "step_s": 55
+  }
+ ],
+ "backwards": [
+  {
+   "at_ct": 60.73,
+   "step_s": -60.73
+  },
+  {
+   "at_ct": 60.57,
+   "step_s": -5.57
+  },
+  {
+   "at_ct": 60.65,
+   "step_s": -5.65
+  },
+  {
+   "at_ct": 60.67,
+   "step_s": -5.67
+  },
+  {
+   "at_ct": 62.33,
+   "step_s": -7.33
+  },
+  {
+   "at_ct": 60.61,
+   "step_s": -60.61
+  },
+  {
+   "at_ct": 60.77,
+   "step_s": -5.77
+  },
+  {
+   "at_ct": 60.58,
+   "step_s": -5.58
+  }
+ ],
+ "unasked_pauses": 9,
+ "screensavers": 0,
+ "dropped_pct": 38.752,
+ "popup_seen": false,
+ "popup_texts": [],
+ "video_codecs": [
+  "av01",
+  "vp9"
+ ],
+ "heights": [
+  480,
+  720,
+  1080
+ ],
+ "variants_seen": [
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 770341,
+   "frameRate": 30,
+   "height": 480,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.04M.08",
+   "width": 854
+  },
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 1961774,
+   "frameRate": 60,
+   "height": 720,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.08M.08",
+   "width": 1280
+  },
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 2391525,
+   "frameRate": 30,
+   "height": 720,
+   "mimeType": "video/webm",
+   "videoCodec": "vp9",
+   "width": 1280
+  },
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 3550387,
+   "frameRate": 60,
+   "height": 1080,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.09M.08",
+   "width": 1920
+  }
+ ],
+ "manifest": [
+  "dash-data (SABR)"
+ ],
+ "media_played_s": -0.2,
+ "measured_wall_s": 294.1,
+ "planned_s": 300,
+ "ended": false,
+ "sponsorblock": {
+  "segments_total": 2,
+  "reached": [],
+  "missed": [],
+  "bad_landing": [],
+  "extra_skips": [
+   {
+    "from": 0.0,
+    "to": 55,
+    "tv_ms": 1796492311694
+   },
+   {
+    "from": 0.0,
+    "to": 55,
+    "tv_ms": 1796492311697
+   },
+   {
+    "from": 0.0,
+    "to": 55,
+    "tv_ms": 1796492485570
+   },
+   {
+    "from": 0.0,
+    "to": 55,
+    "tv_ms": 1796492485588
+   }
+  ],
+  "wrong_category_skips": [],
+  "log_skips": [],
+  "log_disagrees": [],
+  "app_segment_counts": [
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   }
+  ],
+  "verdict": "0/0 ok FAIL",
+  "ok": false
+ },
+ "skips_seen": [
+  {
+   "from": 0.0,
+   "to": 55,
+   "tv_ms": 1796492311694
+  },
+  {
+   "from": 0.0,
+   "to": 55,
+   "tv_ms": 1796492311697
+  },
+  {
+   "from": 0.0,
+   "to": 55,
+   "tv_ms": 1796492485570
+  },
+  {
+   "from": 0.0,
+   "to": 55,
+   "tv_ms": 1796492485588
+  }
+ ]
+}

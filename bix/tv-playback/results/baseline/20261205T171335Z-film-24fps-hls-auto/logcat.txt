@@ -1,0 +1,105 @@
+12-05 09:13:27.324  3358  4881 D SurfaceFlinger: Connected to Power Manager
+12-05 09:13:28.747   652   751 E libnvcpl_vendor: NvCplGetAppProfileSettingInt failed to get INvCplHalService
+12-05 09:13:28.747   652   751 E libnvcpl_vendor: NvCplGetAppProfileSettingInt failed to get INvCplHalService
+12-05 09:13:28.765  3358  3696 D SurfaceFlinger: Connected to Power Manager
+12-05 09:13:28.862  3358  4881 D SurfaceFlinger: Connected to Power Manager
+12-05 09:13:29.263 10903 10903 W sh      : type=1400 audit(0.0:204039): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:31.271 10914 10914 W sh      : type=1400 audit(0.0:204041): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:33.271 10925 10925 W sh      : type=1400 audit(0.0:204043): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:35.271 10936 10936 W sh      : type=1400 audit(0.0:204045): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:37.271 10950 10950 W sh      : type=1400 audit(0.0:204047): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:39.271 10962 10962 W sh      : type=1400 audit(0.0:204049): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:41.191   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:13:41.311 10981 10981 W sh      : type=1400 audit(0.0:204051): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:41.315 10981 10981 W sh      : type=1400 audit(0.0:204052): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:42.521   652   734 E NodejsPlugin: Proxy request error: socket hang up
+12-05 09:13:42.613   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:13:42.614   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:13:42.614   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:13:43.275 11001 11001 W sh      : type=1400 audit(0.0:204053): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:44.387   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 1 of 4
+12-05 09:13:45.275 11012 11012 W sh      : type=1400 audit(0.0:204055): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:46.392   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 2 of 4
+12-05 09:13:47.279 11025 11025 W sh      : type=1400 audit(0.0:204057): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:48.800   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:13:48.800   652   715 D AudioTrack: stop() called with 270928 frames delivered
+12-05 09:13:49.235   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:13:49.287 11039 11039 W sh      : type=1400 audit(0.0:204059): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:49.291 11039 11039 W sh      : type=1400 audit(0.0:204060): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:49.651   652   734 E NodejsPlugin: Proxy request error: socket hang up
+12-05 09:13:51.275 11062 11062 W sh      : type=1400 audit(0.0:204061): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:53.275 11074 11074 W sh      : type=1400 audit(0.0:204063): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:55.275 11085 11085 W sh      : type=1400 audit(0.0:204065): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:57.275 11098 11098 W sh      : type=1400 audit(0.0:204067): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:59.275 11109 11109 W sh      : type=1400 audit(0.0:204069): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:13:59.695   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:13:59.695   652   715 D AudioTrack: stop() called with 437478 frames delivered
+12-05 09:14:01.275 11120 11120 W sh      : type=1400 audit(0.0:204071): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:03.279 11131 11131 W sh      : type=1400 audit(0.0:204073): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:05.275 11142 11142 W sh      : type=1400 audit(0.0:204075): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:07.275 11154 11154 W sh      : type=1400 audit(0.0:204077): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:07.499   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 3 of 4
+12-05 09:14:07.500   652   734 E NodejsPlugin: PLAYBACK stall: lowering the picture to 720p and reloading at the same point
+12-05 09:14:09.291 11169 11169 W sh      : type=1400 audit(0.0:204079): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:09.295 11169 11169 W sh      : type=1400 audit(0.0:204080): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:09.981   652   734 E NodejsPlugin: PLAYBACK sponsorblock: 0 segments for categories sponsor,selfpromo,interaction,intro,outro
+12-05 09:14:11.279 11182 11182 W sh      : type=1400 audit(0.0:204081): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:13.275 11193 11193 W sh      : type=1400 audit(0.0:204083): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:15.275 11204 11204 W sh      : type=1400 audit(0.0:204085): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:17.275 11215 11215 W sh      : type=1400 audit(0.0:204087): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:17.279 11215 11215 W sh      : type=1400 audit(0.0:204088): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:18.766  3808  3808 V NewAvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.spotify.tv.android : PlaybackState {state=0, position=239578, buffered position=0, speed=0.0, updated=149818140, actions=3125244, custom actions=[Action:mName='Toggle shuffle, mIcon=2131232983, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Add to collection, mIcon=2131232977, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start repeating all tracks, mIcon=2131232979, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start radio, mIcon=2131232991, mExtras=Bundle[EMPTY_PARCEL]], active item id=0, error=null}
+12-05 09:14:18.767  3808  3808 V NewAvrcpMediaPlayerWrapper: Waiting to send update as controller has no playback state
+12-05 09:14:19.275 11230 11230 W sh      : type=1400 audit(0.0:204089): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:20.711  3808  3808 V NewAvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.spotify.tv.android : PlaybackState {state=0, position=241519, buffered position=0, speed=0.0, updated=149820083, actions=3125244, custom actions=[Action:mName='Toggle shuffle, mIcon=2131232983, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Add to collection, mIcon=2131232977, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start repeating all tracks, mIcon=2131232979, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start radio, mIcon=2131232991, mExtras=Bundle[EMPTY_PARCEL]], active item id=0, error=null}
+12-05 09:14:20.713  3808  3808 V NewAvrcpMediaPlayerWrapper: Waiting to send update as controller has no playback state
+12-05 09:14:21.279 11241 11241 W sh      : type=1400 audit(0.0:204091): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:21.738  3808  3808 V NewAvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.spotify.tv.android : PlaybackState {state=0, position=563, buffered position=0, speed=0.0, updated=149821110, actions=3125244, custom actions=[Action:mName='Toggle shuffle, mIcon=2131232983, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Add to collection, mIcon=2131232977, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start repeating all tracks, mIcon=2131232979, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start radio, mIcon=2131232991, mExtras=Bundle[EMPTY_PARCEL]], active item id=0, error=null}
+12-05 09:14:21.749  3808  3808 V NewAvrcpMediaPlayerWrapper: Waiting to send update as controller has no playback state
+12-05 09:14:21.751  3808  3808 V NewAvrcpMediaPlayerWrapper: onMetadataChanged(): com.spotify.tv.android : { mediaId="currsong" title="365" artist="Waxahatchee" album="Tigers Blood" duration=187440 trackPosition=1/1 }
+12-05 09:14:21.755  3808  3808 D NewAvrcpMediaPlayerWrapper: Metadata currently out of sync for com.spotify.tv.android
+12-05 09:14:21.756  3808  3808 D NewAvrcpMediaPlayerWrapper:   └ Current queueItem: { mediaId="NowPlayingId0" title="365" artist="Waxahatchee" album="" duration=187440 trackPosition=1/1 }
+12-05 09:14:21.756  3808  3808 D NewAvrcpMediaPlayerWrapper:   └ Current metadata : { mediaId="currsong" title="365" artist="Waxahatchee" album="Tigers Blood" duration=187440 trackPosition=1/1 }
+12-05 09:14:21.756  3808  3808 D NewAvrcpMediaPlayerWrapper: com.spotify.tv.android: trySendMediaUpdate(): Starting media update timeout
+12-05 09:14:21.757  3808  3808 V NewAvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.spotify.tv.android : PlaybackState {state=0, position=575, buffered position=0, speed=0.0, updated=149821122, actions=3125244, custom actions=[Action:mName='Toggle shuffle, mIcon=2131232983, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Add to collection, mIcon=2131232977, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start repeating all tracks, mIcon=2131232979, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start radio, mIcon=2131232991, mExtras=Bundle[EMPTY_PARCEL]], active item id=0, error=null}
+12-05 09:14:21.757  3808  3808 V NewAvrcpMediaPlayerWrapper: Waiting to send update as controller has no playback state
+12-05 09:14:21.758  3808  3808 V NewAvrcpMediaPlayerWrapper: onQueueChanged(): com.spotify.tv.android
+12-05 09:14:21.759  3808  3808 D NewAvrcpMediaPlayerWrapper:   └ QueueItem(0): { mediaId="NowPlayingId0" title="365" artist="Waxahatchee" album="" duration=187440 trackPosition=1/1 }
+12-05 09:14:21.762  3808  3808 D NewAvrcpMediaPlayerWrapper: Metadata currently out of sync for com.spotify.tv.android
+12-05 09:14:21.762  3808  3808 D NewAvrcpMediaPlayerWrapper:   └ Current queueItem: { mediaId="NowPlayingId0" title="365" artist="Waxahatchee" album="" duration=187440 trackPosition=1/1 }
+12-05 09:14:21.762  3808  3808 D NewAvrcpMediaPlayerWrapper:   └ Current metadata : { mediaId="currsong" title="365" artist="Waxahatchee" album="Tigers Blood" duration=187440 trackPosition=1/1 }
+12-05 09:14:21.762  3808  3808 D NewAvrcpMediaPlayerWrapper: com.spotify.tv.android: trySendMediaUpdate(): Starting media update timeout
+12-05 09:14:23.287 11253 11253 W sh      : type=1400 audit(0.0:204093): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:23.504   652   715 D         : PlayerBase::PlayerBase()
+12-05 09:14:23.504   652   715 D         : TrackPlayerBase::TrackPlayerBase()
+12-05 09:14:23.504   652   715 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+12-05 09:14:23.764  3808  3808 E NewAvrcpMediaPlayerWrapper: Timeout while waiting for metadata to sync for com.spotify.tv.android
+12-05 09:14:23.765  3808  3808 E NewAvrcpMediaPlayerWrapper:   └ Current Metadata: { mediaId="currsong" title="365" artist="Waxahatchee" album="Tigers Blood" duration=187440 trackPosition=1/1 }
+12-05 09:14:23.765  3808  3808 E NewAvrcpMediaPlayerWrapper:   └ Current Playstate: PlaybackState {state=0, position=575, buffered position=0, speed=0.0, updated=149821122, actions=3125244, custom actions=[Action:mName='Toggle shuffle, mIcon=2131232983, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Add to collection, mIcon=2131232977, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start repeating all tracks, mIcon=2131232979, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start radio, mIcon=2131232991, mExtras=Bundle[EMPTY_PARCEL]], active item id=0, error=null}
+12-05 09:14:23.766  3808  3808 E NewAvrcpMediaPlayerWrapper:   └ QueueItem(0): { mediaId="NowPlayingId0" title="365" artist="Waxahatchee" album="" duration=187440 trackPosition=1/1 }
+12-05 09:14:23.767  3808  3808 V NewAvrcpMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.spotify.tv.android
+12-05 09:14:23.767  3808  3808 D NewAvrcpMediaPlayerList: sendMediaUpdate
+12-05 09:14:25.279 11270 11270 W sh      : type=1400 audit(0.0:204095): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:27.279 11281 11281 W sh      : type=1400 audit(0.0:204097): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:27.850  3808  3808 V NewAvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.spotify.tv.android : PlaybackState {state=0, position=5923, buffered position=0, speed=0.0, updated=149827218, actions=3125244, custom actions=[Action:mName='Toggle shuffle, mIcon=2131232983, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Add to collection, mIcon=2131232977, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start repeating all tracks, mIcon=2131232979, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start radio, mIcon=2131232991, mExtras=Bundle[EMPTY_PARCEL]], active item id=0, error=null}
+12-05 09:14:27.852  3808  3808 V NewAvrcpMediaPlayerWrapper: Waiting to send update as controller has no playback state
+12-05 09:14:27.853  3808  3808 V NewAvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.spotify.tv.android : PlaybackState {state=0, position=5923, buffered position=0, speed=0.0, updated=149827219, actions=3125244, custom actions=[Action:mName='Toggle shuffle, mIcon=2131232983, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Add to collection, mIcon=2131232977, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start repeating all tracks, mIcon=2131232979, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start radio, mIcon=2131232991, mExtras=Bundle[EMPTY_PARCEL]], active item id=0, error=null}
+12-05 09:14:27.853  3808  3808 V NewAvrcpMediaPlayerWrapper: Waiting to send update as controller has no playback state
+12-05 09:14:27.855  3808  3808 V NewAvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.spotify.tv.android : PlaybackState {state=0, position=5923, buffered position=0, speed=0.0, updated=149827230, actions=3125244, custom actions=[Action:mName='Toggle shuffle, mIcon=2131232983, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Add to collection, mIcon=2131232977, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start repeating all tracks, mIcon=2131232979, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start radio, mIcon=2131232991, mExtras=Bundle[EMPTY_PARCEL]], active item id=0, error=null}
+12-05 09:14:27.855  3808  3808 V NewAvrcpMediaPlayerWrapper: Waiting to send update as controller has no playback state
+12-05 09:14:27.856  3808  3808 V NewAvrcpMediaPlayerWrapper: onPlaybackStateChanged(): com.spotify.tv.android : PlaybackState {state=0, position=5923, buffered position=0, speed=0.0, updated=149827233, actions=3125244, custom actions=[Action:mName='Toggle shuffle, mIcon=2131232983, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Add to collection, mIcon=2131232977, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start repeating all tracks, mIcon=2131232979, mExtras=Bundle[EMPTY_PARCEL], Action:mName='Start radio, mIcon=2131232991, mExtras=Bundle[EMPTY_PARCEL]], active item id=0, error=null}
+12-05 09:14:27.857  3808  3808 V NewAvrcpMediaPlayerWrapper: Waiting to send update as controller has no playback state
+12-05 09:14:29.288   652   734 E NodejsPlugin: PLAYBACK stall recovery attempt 4 of 4
+12-05 09:14:29.287 11292 11292 W sh      : type=1400 audit(0.0:204099): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:29.291 11292 11292 W sh      : type=1400 audit(0.0:204100): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:29.316   652   734 E NodejsPlugin: PLAYBACK stall playback failed: Likely cause: the video server stopped answering the stream. Try Retry, or start the video again from the grid. A lower quality in the player settings can also help.
+12-05 09:14:31.275 11305 11305 W sh      : type=1400 audit(0.0:204101): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:33.275 11316 11316 W sh      : type=1400 audit(0.0:204103): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:33.448   652   715 D         : PlayerBase::stop() from IPlayer
+12-05 09:14:33.448   652   715 D AudioTrack: stop() called with 436600 frames delivered
+12-05 09:14:35.283 11327 11327 W sh      : type=1400 audit(0.0:204105): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:37.279 11344 11344 W sh      : type=1400 audit(0.0:204107): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:38.700  3647  3969 I ActivityManager: Killing 31527:com.android.defcontainer/u0a14 (adj 906): empty for 1836s
+12-05 09:14:37.283 11344 11344 W sh      : type=1400 audit(0.0:204108): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:39.283 11355 11355 W sh      : type=1400 audit(0.0:204109): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0
+12-05 09:14:41.283 11366 11366 W sh      : type=1400 audit(0.0:204111): avc: denied { read } for name="thermal" dev="sysfs" ino=14604 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_thermal:s0 tclass=dir permissive=0

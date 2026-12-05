@@ -1,0 +1,246 @@
+{
+ "video": "game-1080p60",
+ "video_id": "-f5xLVvvbFU",
+ "fresh": true,
+ "mode": "sabr-1080",
+ "mode_what": "SABR/DASH path, default quality fixed at 1080p",
+ "label": "baseline",
+ "build": "1.18.35-bix.202612051632-webviewdebug",
+ "started_utc": "20261205T175055Z",
+ "start_s": 30.0,
+ "cdp": true,
+ "sponsorblock_segments": {
+  "skipped_categories": [
+   {
+    "category": "intro",
+    "start": 50.48,
+    "end": 65.7
+   },
+   {
+    "category": "selfpromo",
+    "start": 1672.11,
+    "end": 1674.27
+   },
+   {
+    "category": "selfpromo",
+    "start": 1961.91,
+    "end": 1984.34
+   }
+  ],
+  "not_skipped_categories": []
+ },
+ "error": null,
+ "playback_log": {
+  "lines": 21,
+  "stall_lines": 15,
+  "recovery_attempts": 10,
+  "jerky_lines": 0,
+  "playback_failed": 0,
+  "paused_without_viewer": 0,
+  "proxy_http_errors": 0
+ },
+ "logcat_lines_kept": 654,
+ "cpu": {
+  "device_busy_avg": 39.3,
+  "device_busy_max": 96.8,
+  "app_avg": 50.6,
+  "renderer_avg": 37.7,
+  "media.codec_avg": 0.0,
+  "mediaserver_avg": 0.0,
+  "surfaceflinger_avg": 8.9,
+  "mem_avail_min_mb": 1055,
+  "max_temp_c": 0
+ },
+ "result": "FAIL",
+ "reasons": [
+  "1 forward jump(s) > 0.5s (largest 30s)",
+  "5 backwards step(s)",
+  "15 stall(s): 15 buffering episode(s), 0 Shaka stall detection(s)",
+  "11 freeze(s) >= 1.5s seen by the harness (longest 24.0s)",
+  "SponsorBlock: 1 missed, 2 extra skips",
+  "played 15.6s of media in 300.1s of wall time"
+ ],
+ "startup_s": 4.55,
+ "stalls": 15,
+ "buffering_episodes": 15,
+ "shaka_stalls_detected": 0,
+ "freezes": [
+  {
+   "at_ct": 62.2,
+   "length_s": 23.0
+  },
+  {
+   "at_ct": 62.37,
+   "length_s": 22.0
+  },
+  {
+   "at_ct": 62.23,
+   "length_s": 23.0
+  },
+  {
+   "at_ct": 30,
+   "length_s": 8.7
+  },
+  {
+   "at_ct": 37.75,
+   "length_s": 1.8
+  },
+  {
+   "at_ct": 39.55,
+   "length_s": 3.4
+  },
+  {
+   "at_ct": 42.96,
+   "length_s": 1.7
+  },
+  {
+   "at_ct": 44.66,
+   "length_s": 1.6
+  },
+  {
+   "at_ct": 46.44,
+   "length_s": 2.1
+  },
+  {
+   "at_ct": 62.16,
+   "length_s": 24.0
+  },
+  {
+   "at_ct": 62.35,
+   "length_s": 23.0
+  }
+ ],
+ "rebuffer_s": -0.17,
+ "max_jump_s": 62.35,
+ "jumps": [
+  {
+   "at_ct": 0,
+   "step_s": 30
+  }
+ ],
+ "backwards": [
+  {
+   "at_ct": 62.2,
+   "step_s": -32.2
+  },
+  {
+   "at_ct": 62.37,
+   "step_s": -32.37
+  },
+  {
+   "at_ct": 62.23,
+   "step_s": -32.23
+  },
+  {
+   "at_ct": 62.16,
+   "step_s": -32.16
+  },
+  {
+   "at_ct": 62.35,
+   "step_s": -62.35
+  }
+ ],
+ "unasked_pauses": 0,
+ "screensavers": 0,
+ "dropped_pct": 0.0,
+ "popup_seen": false,
+ "popup_texts": [],
+ "video_codecs": [
+  "avc1"
+ ],
+ "heights": [
+  1080
+ ],
+ "variants_seen": [
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 4292610,
+   "frameRate": 60,
+   "height": 1080,
+   "mimeType": "video/mp4",
+   "videoCodec": "avc1.64002A",
+   "width": 1920
+  }
+ ],
+ "manifest": [
+  "dash-data (SABR)",
+  "none"
+ ],
+ "media_played_s": 15.6,
+ "measured_wall_s": 300.1,
+ "planned_s": 300,
+ "ended": false,
+ "sponsorblock": {
+  "segments_total": 3,
+  "reached": [
+   {
+    "category": "intro",
+    "start": 50.48,
+    "end": 65.7
+   }
+  ],
+  "missed": [
+   {
+    "category": "intro",
+    "start": 50.48,
+    "end": 65.7
+   }
+  ],
+  "bad_landing": [],
+  "extra_skips": [
+   {
+    "from": 0.0,
+    "to": 30,
+    "tv_ms": 1796493343093
+   },
+   {
+    "from": 0.0,
+    "to": 30,
+    "tv_ms": 1796493343096
+   }
+  ],
+  "wrong_category_skips": [],
+  "log_skips": [],
+  "log_disagrees": [],
+  "app_segment_counts": [
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   },
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   }
+  ],
+  "verdict": "0/1 ok FAIL",
+  "ok": false
+ },
+ "skips_seen": [
+  {
+   "from": 0.0,
+   "to": 30,
+   "tv_ms": 1796493343093
+  },
+  {
+   "from": 0.0,
+   "to": 30,
+   "tv_ms": 1796493343096
+  }
+ ]
+}

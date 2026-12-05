@@ -1,0 +1,95 @@
+{
+ "video": "talk-1080p30",
+ "video_id": "_bhl8TqDf_I",
+ "mode": "hls-auto",
+ "mode_what": "The current default on Android TV: YouTube's HLS manifest (VOD with an HLS URL), quality Auto",
+ "label": "debug-sanity",
+ "build": "1.18.35-bix.202612051632-webviewdebug",
+ "started_utc": "20261205T164415Z",
+ "start_s": 1.0,
+ "cdp": true,
+ "error": null,
+ "playback_log": {
+  "lines": 19,
+  "stall_lines": 4,
+  "recovery_attempts": 3,
+  "jerky_lines": 0,
+  "playback_failed": 0,
+  "paused_without_viewer": 0,
+  "proxy_http_errors": 12
+ },
+ "logcat_lines_kept": 310,
+ "cpu": {
+  "device_busy_avg": 30.1,
+  "device_busy_max": 82.5,
+  "app_avg": 43.2,
+  "renderer_avg": 30.4,
+  "media.codec_avg": 0.0,
+  "mediaserver_avg": 0.0,
+  "surfaceflinger_avg": 6.9,
+  "mem_avail_min_mb": 977,
+  "max_temp_c": 0
+ },
+ "result": "FAIL",
+ "reasons": [
+  "1 forward jump(s) > 0.5s (largest 59s)",
+  "1 backwards step(s)",
+  "4 stall(s): 4 buffering episode(s), 0 Shaka stall detection(s)",
+  "1 freeze(s) >= 1.5s seen by the harness (longest 30.1s)",
+  "played 88.8s of media in 120.0s of wall time"
+ ],
+ "startup_s": 5.57,
+ "stalls": 4,
+ "buffering_episodes": 4,
+ "shaka_stalls_detected": 0,
+ "freezes": [
+  {
+   "at_ct": 59,
+   "length_s": 30.1
+  }
+ ],
+ "rebuffer_s": -0.63,
+ "max_jump_s": 59,
+ "jumps": [
+  {
+   "at_ct": 0,
+   "step_s": 59
+  }
+ ],
+ "backwards": [
+  {
+   "at_ct": 59,
+   "step_s": -59
+  }
+ ],
+ "unasked_pauses": 0,
+ "dropped_pct": 0.0,
+ "popup_seen": false,
+ "popup_texts": [],
+ "video_codecs": [
+  "avc1"
+ ],
+ "heights": [
+  1080
+ ],
+ "variants_seen": [
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 2746463,
+   "frameRate": 30,
+   "height": 1080,
+   "mimeType": "video/mp4",
+   "videoCodec": "avc1.640028",
+   "width": 1920
+  }
+ ],
+ "manifest": [
+  "dash-data (SABR)",
+  "none"
+ ],
+ "media_played_s": 88.8,
+ "measured_wall_s": 120.0,
+ "planned_s": 120.0,
+ "ended": false,
+ "sponsorblock_skips": 0
+}

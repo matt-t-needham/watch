@@ -1,0 +1,29 @@
+{
+ "video_id": "ljIjq9KbfMo",
+ "mode": "hls-auto",
+ "seconds": 120,
+ "runs": [
+  {
+   "fresh": true,
+   "result": "FAIL",
+   "startup_s": 5.05,
+   "stalls": 3,
+   "rebuffer_s": 0.09,
+   "max_jump_s": 58.58,
+   "dropped_pct": 0.0,
+   "media_played_s": 36.0,
+   "recoveries": 2
+  },
+  {
+   "fresh": false,
+   "result": "FAIL",
+   "startup_s": 4.39,
+   "stalls": 3,
+   "rebuffer_s": 0.18,
+   "max_jump_s": 58.69,
+   "dropped_pct": 0.0,
+   "media_played_s": 36.4,
+   "recoveries": 3
+  }
+ ]
+}

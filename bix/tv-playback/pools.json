@@ -1,0 +1,1671 @@
+{
+ "talk-1080p30": {
+  "what": "a person talking (talk, explainer, interview); best video 1080p, <= 30 fps",
+  "videos": [
+   {
+    "id": "PHFYRSwQcM0",
+    "title": "Gemini 4 Neon Made an 8-Min Explainer (1 Workflow)",
+    "duration": 583,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:49:58Z"
+   },
+   {
+    "id": "ljIjq9KbfMo",
+    "title": "S11E36 - Destiny Altered Zero Negotiation | Video Broadcast",
+    "duration": 6375,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:50:21Z"
+   },
+   {
+    "id": "50lV6-1GfJw",
+    "title": "PODCAST SEGMENT FASHION HEAD-TO-TOE WITH DJ RIN! || Podcast Radio Segment",
+    "duration": 524,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:50:39Z"
+   },
+   {
+    "id": "007DNsuWCtU",
+    "title": "Ain't This About A B!tch Podcast- Sbone interview Clip 3. No filter, raw uncut",
+    "duration": 864,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:50:50Z"
+   },
+   {
+    "id": "jjg_DfaBN18",
+    "title": "Ain't This About A B!tCh Podcast-@sbonecurbsidetv8151  interview Clip",
+    "duration": 613,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:50:53Z"
+   },
+   {
+    "id": "oTZTH-tBXpw",
+    "title": "\ud83c\udf99\ufe0f English Job Interview Simulation | Daily English Podcast for Learners!",
+    "duration": 1585,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:50:58Z"
+   },
+   {
+    "id": "gnav5kgYAkQ",
+    "title": "faux leftists in creator spaces and beyond (Re:Progressive creators, fascist spo",
+    "duration": 2539,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 2505,
+    "segments": [
+     {
+      "category": "intro",
+      "start": 0,
+      "end": 14.04
+     },
+     {
+      "category": "outro",
+      "start": 2524.78,
+      "end": 2538.88
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:51:04Z"
+   },
+   {
+    "id": "xTE5__85gEA",
+    "title": "YouTube's Newest Scam Sponsor",
+    "duration": 2107,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 94,
+    "segments": [
+     {
+      "category": "interaction",
+      "start": 113.77,
+      "end": 132.96
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:51:12Z"
+   },
+   {
+    "id": "8jptVtFd0hc",
+    "title": "Hatfields and McCoys: The Most Notorious Feud in American History #sponsored",
+    "duration": 1457,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 256,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 0,
+      "end": 6.4
+     },
+     {
+      "category": "sponsor",
+      "start": 275.86,
+      "end": 378.96
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:51:28Z"
+   },
+   {
+    "id": "eNcl6yVI9eU",
+    "title": "The Hilarious History of Sponsorship Censorship in NASCAR",
+    "duration": 985,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 195,
+    "segments": [
+     {
+      "category": "selfpromo",
+      "start": 215.15,
+      "end": 217.66
+     },
+     {
+      "category": "outro",
+      "start": 923.59,
+      "end": 928.1
+     },
+     {
+      "category": "selfpromo",
+      "start": 925.85,
+      "end": 973.9
+     },
+     {
+      "category": "outro",
+      "start": 973.53,
+      "end": 985.12
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:51:31Z"
+   },
+   {
+    "id": "skO6vH8TRuc",
+    "title": "Everyone is Wrong About Video Essays",
+    "duration": 2136,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 238,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 257.59,
+      "end": 361.71
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:57:32Z"
+   },
+   {
+    "id": "wwhoCg8bbFM",
+    "title": "The Problem With 'Video Essays'",
+    "duration": 1556,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 625,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 0.21,
+      "end": 2.92
+     },
+     {
+      "category": "sponsor",
+      "start": 644.61,
+      "end": 711.45
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:57:35Z"
+   },
+   {
+    "id": "n3U20CRp_4k",
+    "title": "Just Say You Hate Women",
+    "duration": 4275,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 151,
+    "segments": [
+     {
+      "category": "selfpromo",
+      "start": 0,
+      "end": 8.57
+     },
+     {
+      "category": "sponsor",
+      "start": 170.69,
+      "end": 281.44
+     },
+     {
+      "category": "selfpromo",
+      "start": 4208.68,
+      "end": 4223.5
+     },
+     {
+      "category": "sponsor",
+      "start": 4223.35,
+      "end": 4237.33
+     },
+     {
+      "category": "outro",
+      "start": 4241,
+      "end": 4275.02
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:57:41Z"
+   }
+  ]
+ },
+ "game-1080p60": {
+  "what": "game capture; best video 1080p, 60 fps",
+  "videos": [
+   {
+    "id": "kOossuJ3qUk",
+    "title": "THE NEXT GREAT ROGUELITE!! (1.0 FULL RELEASE) | Let's Play UnderMine | Part 1 | ",
+    "duration": 5321,
+    "height": 1080,
+    "fps": 60.0,
+    "codecs": [
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:51:47Z"
+   },
+   {
+    "id": "asWyBbFdGqc",
+    "title": "Let's Play - Injustice 2",
+    "duration": 1848,
+    "height": 1080,
+    "fps": 60.0,
+    "codecs": [
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:51:50Z"
+   },
+   {
+    "id": "cQtZQ0O5nvI",
+    "title": "Super Mario Party Jamboree - Peach la superstar - [1080P60] - Full HD - Let's Pl",
+    "duration": 4137,
+    "height": 1080,
+    "fps": 60.0,
+    "codecs": [
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:51:52Z"
+   },
+   {
+    "id": "WYasCaqJPho",
+    "title": "The Witcher 1 - Part 1 - Exploring the Keep (Playthrough)  - Let's Play - 1080P ",
+    "duration": 2211,
+    "height": 1080,
+    "fps": 60.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:51:54Z"
+   },
+   {
+    "id": "L8_zfRDBibg",
+    "title": "Let's Play Mouse PI For Hire",
+    "duration": 22089,
+    "height": 1080,
+    "fps": 60.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:51:57Z"
+   },
+   {
+    "id": "9OlJJ2g-zjA",
+    "title": "THE EARLY YEARS -- Let's Play Victoria II -- HFM -- United States -- Part 1",
+    "duration": 2174,
+    "height": 1080,
+    "fps": 60.0,
+    "codecs": [
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:51:59Z"
+   },
+   {
+    "id": "_GP6HOGtvSk",
+    "title": "How speedrunners beat Resident Evil 2 (2019) in 51 minutes (SPEEDRUN EXPLAINED -",
+    "duration": 3886,
+    "height": 1080,
+    "fps": 60.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 115,
+    "segments": [
+     {
+      "category": "intro",
+      "start": 0,
+      "end": 7.21
+     },
+     {
+      "category": "sponsor",
+      "start": 134.81,
+      "end": 225.27
+     },
+     {
+      "category": "selfpromo",
+      "start": 3443.32,
+      "end": 3474.86
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:52:29Z"
+   },
+   {
+    "id": "vt_F6ZSC2Pg",
+    "title": "How speedrunners beat Elden Ring in under 5 minutes (SPEEDRUN EXPLAINED - Any%)",
+    "duration": 2930,
+    "height": 1080,
+    "fps": 60.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 89,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 108.67,
+      "end": 229.68
+     },
+     {
+      "category": "intro",
+      "start": 1119.78,
+      "end": 1165.91
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:52:32Z"
+   },
+   {
+    "id": "S0dW-bZxqsk",
+    "title": "Bully Speedruns Are BUSTED | Speedrun Explained",
+    "duration": 4508,
+    "height": 1080,
+    "fps": 60.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 497,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 516.81,
+      "end": 574.61
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:52:37Z"
+   },
+   {
+    "id": "-f5xLVvvbFU",
+    "title": "The Ultimate Roulette of Speedrunning",
+    "duration": 1984,
+    "height": 1080,
+    "fps": 60.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 30,
+    "segments": [
+     {
+      "category": "intro",
+      "start": 50.48,
+      "end": 65.7
+     },
+     {
+      "category": "selfpromo",
+      "start": 1672.11,
+      "end": 1674.27
+     },
+     {
+      "category": "selfpromo",
+      "start": 1961.91,
+      "end": 1984.34
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:52:40Z"
+   },
+   {
+    "id": "ScD7lAZOiZo",
+    "title": "Baer Plays Darkest Dungeon II (Ep. 1) #sponsored",
+    "duration": 9444,
+    "height": 1080,
+    "fps": 60.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 0,
+      "end": 47.67
+     }
+    ],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:58:03Z"
+   },
+   {
+    "id": "KlpvLOEkhL4",
+    "title": "Let's Play Minecraft: Ep. 134 - Mega Dig",
+    "duration": 3734,
+    "height": 1080,
+    "fps": 60.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [
+     {
+      "category": "selfpromo",
+      "start": 0,
+      "end": 9.64
+     },
+     {
+      "category": "intro",
+      "start": 9.64,
+      "end": 15.68
+     },
+     {
+      "category": "outro",
+      "start": 3723.53,
+      "end": 3733.56
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:58:14Z"
+   },
+   {
+    "id": "vCohhCaxJdM",
+    "title": "What does a Perfect Yu-Gi-Oh! Speedrun Look Like?",
+    "duration": 2310,
+    "height": 1080,
+    "fps": 60.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 487,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 0,
+      "end": 4.06
+     },
+     {
+      "category": "sponsor",
+      "start": 506.79,
+      "end": 598.18
+     },
+     {
+      "category": "sponsor",
+      "start": 2258.19,
+      "end": 2276.35
+     },
+     {
+      "category": "outro",
+      "start": 2294.45,
+      "end": 2310.24
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:58:25Z"
+   },
+   {
+    "id": "dDK7R-IlQ0Q",
+    "title": "How speedrunners beat every boss in Control in under 55 minutes (SPEEDRUN EXPLAI",
+    "duration": 4482,
+    "height": 1080,
+    "fps": 60.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 51,
+    "segments": [
+     {
+      "category": "selfpromo",
+      "start": 71.44,
+      "end": 90.7
+     },
+     {
+      "category": "sponsor",
+      "start": 90.7,
+      "end": 209.17
+     },
+     {
+      "category": "selfpromo",
+      "start": 4375.11,
+      "end": 4466.56
+     },
+     {
+      "category": "outro",
+      "start": 4472.64,
+      "end": 4476.69
+     }
+    ],
+    "segments_in_run": 2,
+    "checked_utc": "2026-12-05T16:58:27Z"
+   }
+  ]
+ },
+ "4k-source": {
+  "what": "a 2160p source (any frame rate)",
+  "videos": [
+   {
+    "id": "qsBU0bcpONA",
+    "title": "[4K HDR] Grand Theft Auto 6: Digital Foundry Tech Review - The Game Of The Gener",
+    "duration": 3440,
+    "height": 2160,
+    "fps": 60.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 83,
+    "segments": [
+     {
+      "category": "intro",
+      "start": 0,
+      "end": 6.22
+     },
+     {
+      "category": "sponsor",
+      "start": 103.41,
+      "end": 194.3
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:52:44Z"
+   },
+   {
+    "id": "90YqkSBTpww",
+    "title": "Apple TV 4K 2026 Review - Why I Ditched Pay TV",
+    "duration": 760,
+    "height": 2160,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 49,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 68.52,
+      "end": 96.81
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:52:49Z"
+   },
+   {
+    "id": "8xRp5TQXbH4",
+    "title": "Rayman Legends Retold - DF Tech Review - PS5/Pro/Xbox Series X|S/Switch 2",
+    "duration": 1158,
+    "height": 2160,
+    "fps": 60.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 55,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 74.58,
+      "end": 165.92
+     },
+     {
+      "category": "outro",
+      "start": 1155.1,
+      "end": 1158.2
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:52:52Z"
+   },
+   {
+    "id": "zDkDRBbdXww",
+    "title": "Resident Evil 4K UHD Review (2026) | Kaleidescape 4K Dolby Vision vs. IMAX Enhan",
+    "duration": 888,
+    "height": 2160,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:52:58Z"
+   },
+   {
+    "id": "MyKBgrNhHS4",
+    "title": "The Ultimate 144Hz 4K Gaming Monitor (Dough Spectrum Review)",
+    "duration": 778,
+    "height": 2160,
+    "fps": 25.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 67,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 87.17,
+      "end": 151.6
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:53:00Z"
+   },
+   {
+    "id": "PLrhvXny3_I",
+    "title": "Native 4K on a CONSOLE - PS4 Pro",
+    "duration": 654,
+    "height": 2160,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 31,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 50.83,
+      "end": 60.41
+     },
+     {
+      "category": "sponsor",
+      "start": 590.49,
+      "end": 627.78
+     },
+     {
+      "category": "interaction",
+      "start": 627.92,
+      "end": 654.39
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:53:14Z"
+   },
+   {
+    "id": "EJOlzcTP4nQ",
+    "title": "You Don't Need a Flagship Phone in 2026.",
+    "duration": 736,
+    "height": 2160,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 195,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 215.3,
+      "end": 280.7
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:53:23Z"
+   },
+   {
+    "id": "O6EWNnErWdg",
+    "title": "Samsung S26 Ultra Review - 6 Months Later",
+    "duration": 895,
+    "height": 2160,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 197,
+    "segments": [
+     {
+      "category": "interaction",
+      "start": 217.15,
+      "end": 236.81
+     },
+     {
+      "category": "sponsor",
+      "start": 381.12,
+      "end": 412.56
+     }
+    ],
+    "segments_in_run": 2,
+    "checked_utc": "2026-12-05T16:53:31Z"
+   },
+   {
+    "id": "kEMmKu4tYWI",
+    "title": "Sony Xperia Z5 Premium: A 4K Smartphone!",
+    "duration": 399,
+    "height": 2160,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [
+     {
+      "category": "intro",
+      "start": 0,
+      "end": 1.89
+     }
+    ],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:53:42Z"
+   },
+   {
+    "id": "Lnjk-ptx-SY",
+    "title": "Samsung Galaxy A56 full review",
+    "duration": 500,
+    "height": 2160,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 466,
+    "segments": [
+     {
+      "category": "intro",
+      "start": 0.01,
+      "end": 30.13
+     },
+     {
+      "category": "outro",
+      "start": 486.29,
+      "end": 499.58
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:53:45Z"
+   },
+   {
+    "id": "mtzEKmiqU7A",
+    "title": "4K HDR Blu Ray - Is it worth it?",
+    "duration": 706,
+    "height": 2160,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 44,
+    "segments": [
+     {
+      "category": "intro",
+      "start": 64.34,
+      "end": 71.94
+     },
+     {
+      "category": "sponsor",
+      "start": 72.99,
+      "end": 85.0
+     },
+     {
+      "category": "sponsor",
+      "start": 638.21,
+      "end": 683.32
+     }
+    ],
+    "segments_in_run": 2,
+    "checked_utc": "2026-12-05T16:58:31Z"
+   },
+   {
+    "id": "pkMURwTCteU",
+    "title": "New Apple TV 4K After 2 Weeks: Don\u2019t Upgrade Unless...",
+    "duration": 1288,
+    "height": 2160,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:58:42Z"
+   }
+  ]
+ },
+ "film-24fps": {
+  "what": "film-like content at 24 fps (short film, film essay, cinematic); best video >= 1080p",
+  "videos": [
+   {
+    "id": "7dT3t2uUbfg",
+    "title": "The Sponsor - Short Film (2025)",
+    "duration": 773,
+    "height": 1080,
+    "fps": 25.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:53:49Z"
+   },
+   {
+    "id": "4crq1A-7QZk",
+    "title": "How I Got My Short Film Funded Using This Pitch Deck (Free Download)",
+    "duration": 1010,
+    "height": 2160,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:53:57Z"
+   },
+   {
+    "id": "kNw8V_Fkw28",
+    "title": "Hair Love | Oscar\u00ae-Winning Short Film (Full) | Sony Pictures Animation",
+    "duration": 408,
+    "height": 1080,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:54:02Z"
+   },
+   {
+    "id": "7vZRx16goZw",
+    "title": "Can't Get Your Short Film Funded? Do This!",
+    "duration": 856,
+    "height": 2160,
+    "fps": 24.0,
+    "codecs": [
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:54:15Z"
+   },
+   {
+    "id": "ya8blp8zs_w",
+    "title": "Sew Into You | a queer short film",
+    "duration": 656,
+    "height": 1080,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 580,
+    "segments": [
+     {
+      "category": "outro",
+      "start": 600.23,
+      "end": 656.36
+     }
+    ],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:54:18Z"
+   },
+   {
+    "id": "SrrcNi6X510",
+    "title": "Hollywood has a serious problem",
+    "duration": 909,
+    "height": 1080,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 849,
+    "segments": [
+     {
+      "category": "selfpromo",
+      "start": 869.04,
+      "end": 909.32
+     }
+    ],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:54:23Z"
+   },
+   {
+    "id": "_XpZNenKLB4",
+    "title": "a measured and appropriately serious video essay about zootopia.",
+    "duration": 6257,
+    "height": 2160,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 632,
+    "segments": [
+     {
+      "category": "intro",
+      "start": 0,
+      "end": 119.2
+     },
+     {
+      "category": "interaction",
+      "start": 651.95,
+      "end": 655.53
+     },
+     {
+      "category": "selfpromo",
+      "start": 736.24,
+      "end": 759.47
+     },
+     {
+      "category": "interaction",
+      "start": 6195.94,
+      "end": 6197.23
+     },
+     {
+      "category": "selfpromo",
+      "start": 6197.23,
+      "end": 6240.53
+     },
+     {
+      "category": "outro",
+      "start": 6240.53,
+      "end": 6256.55
+     }
+    ],
+    "segments_in_run": 2,
+    "checked_utc": "2026-12-05T16:54:26Z"
+   },
+   {
+    "id": "-gitexWSLlg",
+    "title": "There is acting, but then there is also this....",
+    "duration": 1105,
+    "height": 1080,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1022,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 0,
+      "end": 4.69
+     },
+     {
+      "category": "sponsor",
+      "start": 1042.3,
+      "end": 1105
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:54:29Z"
+   },
+   {
+    "id": "ba-CB6wVuvQ",
+    "title": "Whiplash vs. Black Swan \u2014 The Anatomy of the Obsessed Artist",
+    "duration": 997,
+    "height": 1440,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 955,
+    "segments": [
+     {
+      "category": "outro",
+      "start": 975,
+      "end": 996.56
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:54:31Z"
+   },
+   {
+    "id": "DkdokuYtsZ8",
+    "title": "Why Ratatouille is Pixar's Magnum Opus",
+    "duration": 3922,
+    "height": 1080,
+    "fps": 24,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 14,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 34.44,
+      "end": 41.67
+     },
+     {
+      "category": "sponsor",
+      "start": 3631.38,
+      "end": 3720.26
+     },
+     {
+      "category": "outro",
+      "start": 3720.11,
+      "end": 3745.68
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:54:34Z"
+   },
+   {
+    "id": "tK9_QFWI1Fc",
+    "title": "How Obsession Exposed The Nice Guy Delusion",
+    "duration": 1218,
+    "height": 1080,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 832,
+    "segments": [
+     {
+      "category": "interaction",
+      "start": 852.21,
+      "end": 861.5
+     },
+     {
+      "category": "selfpromo",
+      "start": 853.33,
+      "end": 861.58
+     }
+    ],
+    "segments_in_run": 2,
+    "checked_utc": "2026-12-05T16:58:50Z"
+   },
+   {
+    "id": "3drQ9OyW2VE",
+    "title": "Men Writing Women: The Saw Movies",
+    "duration": 2245,
+    "height": 1080,
+    "fps": 25.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 112,
+    "segments": [
+     {
+      "category": "interaction",
+      "start": 132.4,
+      "end": 152.22
+     },
+     {
+      "category": "interaction",
+      "start": 162.31,
+      "end": 169.91
+     }
+    ],
+    "segments_in_run": 2,
+    "checked_utc": "2026-12-05T16:58:53Z"
+   },
+   {
+    "id": "Usm5Ao_j20g",
+    "title": "When Horror meets the Manosphere",
+    "duration": 1587,
+    "height": 1080,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 109,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 129.08,
+      "end": 250.94
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:58:56Z"
+   }
+  ]
+ },
+ "long-soak": {
+  "what": "longer than 1 h; best video >= 1080p",
+  "videos": [
+   {
+    "id": "ZjWPkOHk_BM",
+    "title": "Matt Groening (Full Episode) | Conan O'Brien Needs A Friend",
+    "duration": 4488,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1.0,
+    "segments": [
+     {
+      "category": "intro",
+      "start": 21.26,
+      "end": 26.36
+     },
+     {
+      "category": "sponsor",
+      "start": 628.19,
+      "end": 709.4
+     },
+     {
+      "category": "intro",
+      "start": 740.94,
+      "end": 746.01
+     },
+     {
+      "category": "sponsor",
+      "start": 1421.68,
+      "end": 1539.5
+     },
+     {
+      "category": "sponsor",
+      "start": 3896.95,
+      "end": 4095.09
+     },
+     {
+      "category": "outro",
+      "start": 4479.91,
+      "end": 4487.67
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:54:38Z"
+   },
+   {
+    "id": "XYVRakRo9L8",
+    "title": "Adam Driver (Full Episode) | Conan O'Brien Needs A Friend",
+    "duration": 4014,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1141,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 1160.75,
+      "end": 1290.3
+     },
+     {
+      "category": "sponsor",
+      "start": 3290,
+      "end": 3369.43
+     },
+     {
+      "category": "outro",
+      "start": 4008.74,
+      "end": 4014
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:54:40Z"
+   },
+   {
+    "id": "U8VpE4A6E0w",
+    "title": "A Healthcare Fix w/ Mark Cuban & Wendell Potter | The Weekly Show with Jon Stewa",
+    "duration": 5140,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 887,
+    "segments": [
+     {
+      "category": "intro",
+      "start": 0,
+      "end": 38.42
+     },
+     {
+      "category": "sponsor",
+      "start": 906.66,
+      "end": 999.71
+     },
+     {
+      "category": "sponsor",
+      "start": 2057.33,
+      "end": 2144.32
+     },
+     {
+      "category": "sponsor",
+      "start": 3310.0,
+      "end": 3415.31
+     },
+     {
+      "category": "sponsor",
+      "start": 4610.53,
+      "end": 4681.29
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:54:46Z"
+   },
+   {
+    "id": "mytSSRbZwbg",
+    "title": "THE MOMENT OF TRUTH GAME! -You Should Know Podcast- Episode 245",
+    "duration": 5170,
+    "height": 1080,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1288,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 1308.46,
+      "end": 1390
+     },
+     {
+      "category": "sponsor",
+      "start": 2211,
+      "end": 2301
+     },
+     {
+      "category": "sponsor",
+      "start": 2924.61,
+      "end": 3019
+     },
+     {
+      "category": "sponsor",
+      "start": 4024,
+      "end": 4124.44
+     },
+     {
+      "category": "selfpromo",
+      "start": 4498,
+      "end": 4610
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:54:48Z"
+   },
+   {
+    "id": "G3mxgEZqEdg",
+    "title": "TRUMP: \"I take NO responsibility!\" (FULL EPISODE) | Titus Podcast/Armageddon Upd",
+    "duration": 5498,
+    "height": 1080,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1608,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 1628.37,
+      "end": 1844.2
+     },
+     {
+      "category": "sponsor",
+      "start": 2450.17,
+      "end": 2605.95
+     },
+     {
+      "category": "sponsor",
+      "start": 3039.64,
+      "end": 3211.86
+     },
+     {
+      "category": "sponsor",
+      "start": 3912.45,
+      "end": 4137.54
+     },
+     {
+      "category": "sponsor",
+      "start": 4587.42,
+      "end": 4771.09
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:54:51Z"
+   },
+   {
+    "id": "69lmLakvDdE",
+    "title": "Threat of AI Superintelligence | Lex Fridman Podcast #506",
+    "duration": 13201,
+    "height": 1080,
+    "fps": 30.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1800.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:54:54Z"
+   },
+   {
+    "id": "j0Rsv1U3Q7A",
+    "title": "Oprah\u2019s Favorite Things: Caregivers Get the Surprise of a Lifetime",
+    "duration": 4693,
+    "height": 2160,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1800.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:54:57Z"
+   },
+   {
+    "id": "pXqUOdAiasY",
+    "title": "I Was a Texas Sheriff's Deputy \u2014 Then I Went to Federal Prison",
+    "duration": 9666,
+    "height": 2160,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1800.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:55:02Z"
+   },
+   {
+    "id": "OUP1hPX1pTw",
+    "title": "CONFESSING OUR DARKEST SECRETS! -You Should Know Podcast- Episode 215",
+    "duration": 5159,
+    "height": 1080,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 689,
+    "segments": [
+     {
+      "category": "sponsor",
+      "start": 709,
+      "end": 798
+     },
+     {
+      "category": "sponsor",
+      "start": 1493,
+      "end": 1574
+     },
+     {
+      "category": "sponsor",
+      "start": 2505,
+      "end": 2582
+     },
+     {
+      "category": "sponsor",
+      "start": 3289.01,
+      "end": 3363
+     },
+     {
+      "category": "sponsor",
+      "start": 3892,
+      "end": 3966
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:55:05Z"
+   },
+   {
+    "id": "ovZlxRLgCec",
+    "title": "He Guarded Saddam Hussein at 18, Then Became a Green Beret | Jon Long",
+    "duration": 33072,
+    "height": 2160,
+    "fps": 24.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1800.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:55:07Z"
+   },
+   {
+    "id": "PkcnAB09ZXU",
+    "title": "2 Hours with Earth's Most Extraordinary Animals | BBC Earth",
+    "duration": 7599,
+    "height": 1080,
+    "fps": 25.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 1800.0,
+    "segments": [],
+    "segments_in_run": 0,
+    "checked_utc": "2026-12-05T16:59:05Z"
+   },
+   {
+    "id": "SIm3nKfJnFE",
+    "title": "Two Hours of 4K Nature Scenes | 4K UHD | BBC Earth",
+    "duration": 8418,
+    "height": 2160,
+    "fps": 25.0,
+    "codecs": [
+     "av01",
+     "avc1",
+     "vp09",
+     "vp9"
+    ],
+    "start_s": 8378,
+    "segments": [
+     {
+      "category": "outro",
+      "start": 8397.89,
+      "end": 8417.9
+     }
+    ],
+    "segments_in_run": 1,
+    "checked_utc": "2026-12-05T16:59:08Z"
+   }
+  ]
+ }
+}

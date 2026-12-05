@@ -1,0 +1,201 @@
+{
+ "video": "game-1080p60",
+ "video_id": "S0dW-bZxqsk",
+ "fresh": true,
+ "mode": "sabr-auto",
+ "mode_what": "SABR/DASH path (YouTube.js), forced with the test build's bixDebugPlaybackPath=sabr, quality Auto",
+ "label": "baseline",
+ "build": "1.18.35-bix.202612051632-webviewdebug",
+ "started_utc": "20261205T173224Z",
+ "start_s": 497.0,
+ "cdp": true,
+ "sponsorblock_segments": {
+  "skipped_categories": [
+   {
+    "category": "sponsor",
+    "start": 516.81,
+    "end": 574.61
+   }
+  ],
+  "not_skipped_categories": []
+ },
+ "error": null,
+ "playback_log": {
+  "lines": 2,
+  "stall_lines": 1,
+  "recovery_attempts": 1,
+  "jerky_lines": 0,
+  "playback_failed": 0,
+  "paused_without_viewer": 0,
+  "proxy_http_errors": 0
+ },
+ "logcat_lines_kept": 333,
+ "cpu": {
+  "device_busy_avg": 63.6,
+  "device_busy_max": 97.9,
+  "app_avg": 47.1,
+  "renderer_avg": 145.6,
+  "media.codec_avg": 0.0,
+  "mediaserver_avg": 0.0,
+  "surfaceflinger_avg": 10.4,
+  "mem_avail_min_mb": 1075,
+  "max_temp_c": 0
+ },
+ "result": "FAIL",
+ "reasons": [
+  "1 forward jump(s) > 0.5s (largest 3.81s)",
+  "dropped frames 9.714% >= 0.5%",
+  "codec not hardware-decodable on the Shield: av01",
+  "SponsorBlock: 1 bad landing"
+ ],
+ "startup_s": 5.98,
+ "stalls": 0,
+ "buffering_episodes": 0,
+ "shaka_stalls_detected": 0,
+ "freezes": [],
+ "rebuffer_s": 0.0,
+ "max_jump_s": 3.81,
+ "jumps": [
+  {
+   "at_ct": 557.15,
+   "step_s": 3.81
+  }
+ ],
+ "backwards": [],
+ "unasked_pauses": 0,
+ "screensavers": 0,
+ "dropped_pct": 9.714,
+ "popup_seen": false,
+ "popup_texts": [],
+ "video_codecs": [
+  "av01",
+  "vp9"
+ ],
+ "heights": [
+  144,
+  240,
+  360,
+  480,
+  720,
+  1080
+ ],
+ "variants_seen": [
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 3780823,
+   "frameRate": 60,
+   "height": 1080,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.09M.08",
+   "width": 1920
+  },
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 1688378,
+   "frameRate": 30,
+   "height": 720,
+   "mimeType": "video/webm",
+   "videoCodec": "vp9",
+   "width": 1280
+  },
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 299848,
+   "frameRate": 30,
+   "height": 240,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.00M.08",
+   "width": 426
+  },
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 493500,
+   "frameRate": 30,
+   "height": 360,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.01M.08",
+   "width": 640
+  },
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 1987738,
+   "frameRate": 60,
+   "height": 720,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.08M.08",
+   "width": 1280
+  },
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 241666,
+   "frameRate": 30,
+   "height": 144,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.00M.08",
+   "width": 256
+  },
+  {
+   "audioCodec": "mp4a.40.2",
+   "bandwidth": 784319,
+   "frameRate": 30,
+   "height": 480,
+   "mimeType": "video/mp4",
+   "videoCodec": "av01.0.04M.08",
+   "width": 854
+  }
+ ],
+ "manifest": [
+  "dash-data (SABR)",
+  "none"
+ ],
+ "media_played_s": 302.3,
+ "measured_wall_s": 300.1,
+ "planned_s": 300,
+ "ended": false,
+ "sponsorblock": {
+  "segments_total": 1,
+  "reached": [
+   {
+    "category": "sponsor",
+    "start": 516.81,
+    "end": 574.61
+   }
+  ],
+  "missed": [],
+  "bad_landing": [
+   {
+    "category": "sponsor",
+    "start": 516.81,
+    "end": 574.61,
+    "landed_at": 561.83,
+    "off_by_s": -12.78
+   }
+  ],
+  "extra_skips": [],
+  "wrong_category_skips": [],
+  "log_skips": [],
+  "log_disagrees": [
+   {
+    "category": "sponsor",
+    "start": 516.81,
+    "end": 574.61,
+    "why": "skip seen but no matching PLAYBACK sponsorblock log line"
+   }
+  ],
+  "app_segment_counts": [
+   {
+    "segments": 0,
+    "categories": "sponsor,selfpromo,interaction,intro,outro"
+   }
+  ],
+  "verdict": "0/1 ok FAIL",
+  "ok": false
+ },
+ "skips_seen": [
+  {
+   "from": 557.91,
+   "to": 561.83,
+   "tv_ms": 1796492012312
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "video": "talk-1080p30",
+ "video_id": "_bhl8TqDf_I",
+ "mode": "as-set",
+ "mode_what": "no CDP: whatever the app is set to",
+ "label": "stock-sanity",
+ "build": "1.18.35-bix.202611200400",
+ "started_utc": "20261205T164018Z",
+ "start_s": 1.0,
+ "cdp": false,
+ "error": null,
+ "playback_log": {
+  "lines": 10,
+  "stall_lines": 6,
+  "recovery_attempts": 4,
+  "jerky_lines": 0,
+  "playback_failed": 0,
+  "paused_without_viewer": 0,
+  "proxy_http_errors": 0
+ },
+ "logcat_lines_kept": 409,
+ "cpu": {
+  "device_busy_avg": 29.9,
+  "device_busy_max": 70.1,
+  "app_avg": 33.8,
+  "renderer_avg": 23.9,
+  "media.codec_avg": 0.0,
+  "mediaserver_avg": 0.0,
+  "surfaceflinger_avg": 6.6,
+  "mem_avail_min_mb": 988,
+  "max_temp_c": 0
+ },
+ "result": "FAIL",
+ "reasons": [
+  "stall_lines=6",
+  "recovery_attempts=4"
+ ]
+}
