@@ -39,9 +39,13 @@ RUN npm ci && (cd shared && npm ci) && (cd static/nodejsAndroid && npm ci)
 FROM deps AS build
 ARG VERSION_CODE=1
 ARG VERSION_NAME=dev
+# bix: 1 = test build for bix/tv-playback/: WebView debugging on and the
+# player exposed to the harness. Release builds leave it 0, which changes nothing.
+ARG BIX_WEBVIEW_DEBUG=0
 COPY . .
 # bix: cap sync reads capacitor.config.ts, so it needs the dev dependencies (TypeScript); prune after.
-RUN npm run build && npx cap sync android && npm prune --omit=dev
+RUN if [ "$BIX_WEBVIEW_DEBUG" = 1 ]; then export BIX_WEBVIEW_DEBUG=1 VITE_BIX_PLAYBACK_DEBUG=1; else unset BIX_WEBVIEW_DEBUG; fi \
+ && npm run build && npx cap sync android && npm prune --omit=dev
 WORKDIR /src/android
 # Gradle downloads its wrapper and dependencies here; cache them between builds.
 RUN --mount=type=cache,target=/root/.gradle \
